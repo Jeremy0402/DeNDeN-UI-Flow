@@ -414,7 +414,8 @@
    "type": "grid_column",
    "parent_id": "U5rUdCykroEuWPxP2ZBlRODUgcE",
    "children": [
-    "I76sd8eD5oYLRvxXXb6lDiOLg6g"
+    "I76sd8eD5oYLRvxXXb6lDiOLg6g",
+    "TvzmdnYGMot2lix1i31lEYwNgPe"
    ]
   },
   "I76sd8eD5oYLRvxXXb6lDiOLg6g": {
@@ -436,6 +437,16 @@
     }
    ],
    "seq": "1"
+  },
+  "TvzmdnYGMot2lix1i31lEYwNgPe": {
+   "type": "text",
+   "parent_id": "CSGadkTfroFDN9xFanEluOh4gCf",
+   "children": [],
+   "runs": [
+    {
+     "s": ""
+    }
+   ]
   },
   "V5dadRtpTo0txNxttDYlXzR4gPR": {
    "type": "grid_column",
