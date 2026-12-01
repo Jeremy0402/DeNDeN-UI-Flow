@@ -3601,6 +3601,9 @@
     "E6dWdcPxMohgkuxvbAAlcLM2gTd",
     "Yy6Kd7BTVoHbFxx9KealNKs6gUd",
     "Lp4OdArDvoM8m6xzosnl7He6gGf",
+    "Jeh4dudqbo9p2GxO097l0TOegpg",
+    "Jtk4dFnXGoXTvyxfk8rl4j3BgVd",
+    "ImCqdq8Ngo1EmlxiUeHl4tOfgth",
     "AWmmd3VRyoz8WHxxhwWlHTwngjc",
     "GyNxdjd2toPWIyxo1JAl8bZsg6b",
     "HMHmdcY3joG9cbxMXpflSJuQguf",
@@ -3638,7 +3641,34 @@
    "runs": [
     {
      "s": "點擊【先按我，再插槍】啟動充電後，再插上充電槍。\n"
-    },
+    }
+   ]
+  },
+  "Jeh4dudqbo9p2GxO097l0TOegpg": {
+   "type": "text",
+   "parent_id": "Uf8rd821MoJSkZxGMmYlmJ0hgef",
+   "children": [],
+   "runs": [
+    {
+     "s": ""
+    }
+   ]
+  },
+  "Jtk4dFnXGoXTvyxfk8rl4j3BgVd": {
+   "type": "text",
+   "parent_id": "Uf8rd821MoJSkZxGMmYlmJ0hgef",
+   "children": [],
+   "runs": [
+    {
+     "s": ""
+    }
+   ]
+  },
+  "ImCqdq8Ngo1EmlxiUeHl4tOfgth": {
+   "type": "text",
+   "parent_id": "Uf8rd821MoJSkZxGMmYlmJ0hgef",
+   "children": [],
+   "runs": [
     {
      "s": "適用的充電營運商："
     }
@@ -3716,6 +3746,10 @@
     "LgcZdQKFIowiXtxUkKClemuQgFb",
     "OLMkdd1Kbo27fYxR5lmldd2jgBt",
     "EGcJdVxhNokTU5x5wqDlJkudgZd",
+    "V0eLdIfTOo35XSxi60vlpWQZgwg",
+    "Goy5dIa2Bo7EyDxuXSQlqT2sgbc",
+    "Ur5BdwqqnoDIuDxr634lHJjkgie",
+    "GWZOdNMoloDfftxfyoVlu8IYgwh",
     "JObIdZbh7ojke0xrkTEl2WvLgjc",
     "Ul4PdhROGoY3oOxo24wlhWc6g4f"
    ]
@@ -3749,7 +3783,47 @@
    "children": [],
    "runs": [
     {
-     "s": "插上充電槍後，點擊【確認已插槍】。\n"
+     "s": "插上充電槍後，點擊【確認已插槍】。"
+    }
+   ]
+  },
+  "V0eLdIfTOo35XSxi60vlpWQZgwg": {
+   "type": "text",
+   "parent_id": "KErQdejLGohsmQxHjadlZpwSgHb",
+   "children": [],
+   "runs": [
+    {
+     "s": ""
+    }
+   ]
+  },
+  "Goy5dIa2Bo7EyDxuXSQlqT2sgbc": {
+   "type": "text",
+   "parent_id": "KErQdejLGohsmQxHjadlZpwSgHb",
+   "children": [],
+   "runs": [
+    {
+     "s": ""
+    }
+   ]
+  },
+  "Ur5BdwqqnoDIuDxr634lHJjkgie": {
+   "type": "text",
+   "parent_id": "KErQdejLGohsmQxHjadlZpwSgHb",
+   "children": [],
+   "runs": [
+    {
+     "s": ""
+    }
+   ]
+  },
+  "GWZOdNMoloDfftxfyoVlu8IYgwh": {
+   "type": "text",
+   "parent_id": "KErQdejLGohsmQxHjadlZpwSgHb",
+   "children": [],
+   "runs": [
+    {
+     "s": "\n"
     },
     {
      "s": "適用的充電營運商："
