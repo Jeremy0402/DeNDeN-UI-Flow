@@ -16,25 +16,26 @@
 </head>
 <body>
 <a class="skip" id="skip" href="#/">跳到主要內容</a>
-<div class="banner-m" id="banner-m" hidden></div>
 <header class="topbar">
-  <a class="brand" href="#/">
+  <a class="brand" href="#/" aria-label="DeNDeN UI Flow 首頁">
     <img class="brand-logo" src="img/brand/dendan-logo.svg" alt="電電數位">
     <span class="brand-divider" aria-hidden="true"></span>
-    <span class="brand-text"><span class="brand-title"><span aria-hidden="true">⚡</span><span id="brand-title">DeNDeN UI Flow</span><span class="internal-badge" title="僅限內部人員使用，內容請勿外流"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>內部專用</span></span><span class="brand-sub" id="brand-sub"></span></span>
+    <span class="brand-title" id="brand-title">DeNDeN UI Flow</span>
+    <span class="internal-badge" title="僅限內部人員使用，內容請勿外流"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><span>內部專用</span></span>
   </a>
-  <div class="banner" id="banner" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg><span id="banner-text"></span></div>
-  <div class="search" role="search">
-    <input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="搜尋畫面或問題，例如：拔不出來、發票" aria-label="搜尋">
+  <div class="search" id="search" role="search">
     <span class="s-icon" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
+    <input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="搜尋畫面或問題，例如：拔不出來" aria-label="搜尋" role="combobox" aria-expanded="false" aria-controls="spot" aria-autocomplete="list">
+    <kbd class="s-key" aria-hidden="true">/</kbd>
     <button type="button" class="s-clear" id="q-clear" aria-label="清除搜尋" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    <div class="spot" id="spot" hidden></div>
   </div>
   <nav class="top-nav" aria-label="主要頁面"><a href="#/" data-nav="home">流程總覽</a><a href="#/e" data-nav="e">看畫面找問題</a></nav>
   <div class="top-tools">
     <div class="notices-wrap">
-      <button type="button" class="notices-chip" id="notices-chip" aria-haspopup="dialog" aria-expanded="false" aria-controls="notices-panel" title="近期更新">
+      <button type="button" class="tool" id="notices-chip" aria-haspopup="dialog" aria-expanded="false" aria-controls="notices-panel" title="近期更新">
         <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
-        <span class="notices-label">近期更新</span><span class="notices-badge" id="notices-badge" hidden></span>
+        <span class="notices-label" id="notices-label">近期更新</span><span class="notices-badge" id="notices-badge" hidden></span>
       </button>
       <div class="notices-panel" id="notices-panel" role="dialog" aria-label="近期更新" hidden>
         <div class="notices-head"><span>近期更新</span><button type="button" class="notices-markall" id="notices-markall">全部標為已讀</button></div>
@@ -42,22 +43,18 @@
         <div class="notices-list" id="notices-list"></div>
       </div>
     </div>
-    <span class="sync-chip" id="sync-chip" title="Lark 內容最後一次有變動的時間。內容沒變時，這個時間不會更新。"><span class="dot"></span><span id="sync-text"></span></span>
+    <button type="button" class="tool" id="theme-btn"></button>
   </div>
 </header>
-<nav class="channelbar" id="channelbar" aria-label="通路"></nav>
 <main id="app" tabindex="-1"></main>
+<div class="scrim" id="scrim" hidden></div>
+<div class="menu" id="menu" role="dialog" aria-label="切換流程" hidden></div>
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="放大畫面" hidden>
   <div class="lb-scroll"><img class="lb-img" id="lb-img" alt=""></div>
   <div class="lb-cap" id="lb-cap"></div>
+  <button type="button" class="lb-nav prev" data-lb="-1" aria-label="上一張"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></button>
+  <button type="button" class="lb-nav next" data-lb="1" aria-label="下一張"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button>
   <button type="button" class="lb-close" aria-label="關閉"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
-</div>
-<div class="vsheet" id="vsheet" role="dialog" aria-modal="true" aria-labelledby="vs-title" hidden>
-  <div class="vs-card">
-    <div class="vs-frame" id="vs-frame"></div>
-    <div class="vs-bar"><strong id="vs-title"></strong><span class="vs-acts"><button type="button" class="mini" id="vs-copy"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg> 複製影片連結</button><a class="mini" id="vs-open" href="#" target="_blank" rel="noopener">在 YouTube 開啟</a></span></div>
-  </div>
-  <button type="button" class="lb-close" aria-label="關閉影片"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <noscript>請開啟瀏覽器的 JavaScript 才能使用本頁。</noscript>

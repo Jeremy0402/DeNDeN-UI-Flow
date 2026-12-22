@@ -590,15 +590,17 @@ for (const t of trouble) if (!flows.some((f) => f.id === t)) warn(`content/site.
 
 // 「看畫面找問題」
 const lookups = [];
+const lookupFocus = new Map();   // 縮圖要對準畫面的哪個高度（只影響顯示，不算內容變動）
 for (const item of site.screenLookup || []) {
   const f = flows.find((x) => x.id === item.flow);
   if (!f) { warn(`content/site.json 的 screenLookup 找不到流程「${item.flow}」`); continue; }
-  const picks = item.steps ? item.steps.map((t) => {
-    const k = f.steps.findIndex((st) => plain(st.title).trim() === t);
-    if (k < 0) warn(`screenLookup：流程「${item.flow}」沒有步驟「${t}」`);
-    return k;
-  }).filter((k) => k >= 0) : f.steps.map((_, k) => k);
-  for (const k of picks) {
+  const picks = item.steps ? item.steps.map((x) => {
+    const { title, focus = item.focus } = typeof x === 'string' ? { title: x } : x;
+    const k = f.steps.findIndex((st) => plain(st.title).trim() === title);
+    if (k < 0) warn(`screenLookup：流程「${item.flow}」沒有步驟「${title}」`);
+    return { k, focus };
+  }).filter(({ k }) => k >= 0) : f.steps.map((_, k) => ({ k, focus: item.focus }));
+  for (const { k, focus } of picks) {
     const st = f.steps[k];
     if (!st.imgs.length) continue;
     // 內文若是「原因：… / 建議：…」格式，拆成兩欄
@@ -606,6 +608,7 @@ for (const item of site.screenLookup || []) {
     const cause = paras.find((p) => /^原因[：:]/.test(p));
     const fix = paras.filter((p) => p !== cause).join('\n').replace(/^建議[：:]\s*/, '');
     lookups.push({ flow: f.id, pos: k + 1, title: plain(st.title), img: st.imgs[0], cause: cause ? cause.replace(/^原因[：:]\s*/, '') : null, fix: cause ? fix : null, body: cause ? null : st.body });
+    if (focus !== undefined) lookupFocus.set(lookups.at(-1), focus);
   }
 }
 
@@ -646,21 +649,32 @@ function lastContentCommit() {
   try { return execFileSync('git', ['log', '-1', '--format=%cI', '--', 'content'], { cwd: ROOT, encoding: 'utf8' }).trim() || null; } catch { return null; }
 }
 
-const stepKey = (st, k) => st.id || plain(st.title).trim() || `#${k}`;
-// 圖片只比對檔名（不含副檔名）：png 轉成 webp 不算截圖有變
-const stepSig = (st) => ({ title: plain(st.title), body: hash(st.body), imgs: st.imgs.map((m) => m.src.replace(/\.\w+$/, '')) });
+// 步驟的比對鍵。同一條流程可能有好幾個同名步驟（例如三個「開啟搜尋」），所以加上「第幾個同名」，不然會配錯、誤發更新公告
+const stepKeys = (steps) => {
+  const seen = new Map();
+  return steps.map((st, k) => {
+    const t = st.id || plain(st.title).trim() || `#${k}`;
+    seen.set(t, (seen.get(t) || 0) + 1);
+    return `${t}|${seen.get(t)}`;
+  });
+};
+// 圖片只比對檔名（不含副檔名）：png 轉成 webp 不算截圖有變。
+// 檔名就是 Lark 圖片 token；重複的截圖合併後會指到另一個檔案，先查 images.json 換成合併後的檔名再比，才不會誤發「截圖已更新」
+const sameShot = (src) => (manifest[src.replace(/^img\//, '').replace(/\.\w+$/, '').replace('/', ':')]?.file || src).replace(/\.\w+$/, '');
+const stepSig = (st) => ({ title: plain(st.title), body: hash(st.body), imgs: st.imgs.map((m) => sameShot(m.src)) });
 const stepLabel = (f, k) => `第 ${f.steps[k].label || k + 1} 步「${plain(f.steps[k].title) || `第 ${k + 1} 個畫面`}」`;
 
 function diffFlow(f, prev) {
   if (!prev) return { tag: '新增', note: f.steps.length ? `新增流程，共 ${f.steps.length} 個畫面。` : '新增說明。', pos: f.steps.length ? 1 : 0 };
-  const prevSteps = new Map(prev.steps.map((st, k) => [stepKey(st, k), st]));
-  const matched = f.steps.map((st, k) => prevSteps.get(stepKey(st, k)));
-  matched.forEach((old, k) => old && prevSteps.delete(stepKey(f.steps[k], k)));
+  const keys = stepKeys(f.steps), prevKeys = stepKeys(prev.steps);
+  const prevSteps = new Map(prev.steps.map((st, k) => [prevKeys[k], st]));
+  const matched = keys.map((key) => prevSteps.get(key));
+  matched.forEach((old, k) => old && prevSteps.delete(keys[k]));
   // 人工整理的教學沒有 Lark 區塊 id，步驟改名會對不上：同一位置還沒配對的舊步驟，視為同一步改了內容
   const left = new Set(prevSteps.values());
   matched.forEach((old, k) => {
     const same = prev.steps[k];
-    if (!old && !f.steps[k].id && same && left.has(same)) { matched[k] = same; left.delete(same); prevSteps.delete(stepKey(same, k)); }
+    if (!old && !f.steps[k].id && same && left.has(same)) { matched[k] = same; left.delete(same); prevSteps.delete(prevKeys[k]); }
   });
   const added = [], changed = [];
   f.steps.forEach((st, k) => {
@@ -698,9 +712,28 @@ if (prevData?.contentHash === contentHash) {
     const d = diffFlow(f, prevFlows.get(f.id));
     return d && { id: crypto.createHash('sha1').update(`${f.id}|${updatedAt}`).digest('hex').slice(0, 12), at: updatedAt, tag: d.tag, flow: f.id, title: f.title, note: d.note, href: flowHref(f, d.pos) };
   }).filter(Boolean);
+  // 只是合併重複截圖、讀者看到的內容沒有變：沿用原本的更新時間
+  const removed = prevData.flows.some((f) => !flows.some((x) => x.id === f.id));
+  if (!fresh.length && !removed) updatedAt = prevData.updatedAt;
   notices = [...fresh, ...(prevData.notices || [])].slice(0, MAX_NOTICES);
   if (fresh.length) console.log(`偵測到 ${fresh.length} 條流程有變動，已寫入近期更新公告。`);
 }
+
+/* ---------- 封面與對焦（只影響顯示，放在內容指紋之後） ----------
+   封面：content/site.json 的 covers 指定步驟名稱；沒指定就用第一張「其他流程沒用到」的截圖，
+   不然每條流程的封面都會是同一張「進入會員專區」。 */
+const flowsUsing = new Map();
+for (const f of flows) for (const src of new Set(f.steps.flatMap((st) => st.imgs.map((m) => m.src)))) flowsUsing.set(src, (flowsUsing.get(src) || 0) + 1);
+for (const f of flows) {
+  const want = site.covers?.[f.id];
+  const picked = want && f.steps.find((st) => plain(st.title).trim() === want && st.imgs.length);
+  if (want && !picked) warn(`content/site.json 的 covers：流程「${f.id}」沒有附截圖的步驟「${want}」，改用自動挑選`);
+  const all = f.steps.flatMap((st) => st.imgs);
+  const im = picked?.imgs[0] || all.find((m) => flowsUsing.get(m.src) === 1) || all[0];
+  if (im) f.cover = im.th || im.src;
+}
+for (const id of Object.keys(site.covers || {})) if (!id.startsWith('_') && !flows.some((f) => f.id === id)) warn(`content/site.json 的 covers 找不到流程「${id}」`);
+for (const [l, focus] of lookupFocus) l.focus = focus;
 
 /* ---------- 輸出 ---------- */
 const data = {

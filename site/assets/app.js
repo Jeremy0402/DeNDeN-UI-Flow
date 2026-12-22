@@ -1,11 +1,13 @@
 /* =========================================================================
    DeNDeN UI Flow 圖解（前端）
    不需要建置工具或套件；資料來自 data/flows.js（window.HC_DATA，由 scripts/build.mjs 產生）
-   網址：#/                         首頁（流程總覽）
-         #/f/<教學>/<流程>/<第幾步>   流程播放
-         #/f/<教學>/<流程>/all       整頁看（所有步驟與說明一次列出）
-         #/e/<第幾個>                看畫面找問題
-         #/s/<關鍵字>                搜尋
+   網址：#/                            首頁（所有入口）
+         #/f/<教學>/<流程>/<第幾步>      逐步看
+         #/f/<教學>/<流程>/all          整頁看（所有步驟與說明一次列出）
+         #/f/<教學>/<流程>/video/<第幾支> 實測影片
+         #/f/<教學>/<流程>/faq/<第幾題>   常見問題
+         #/e/<第幾個>                   看畫面找問題
+         #/s/<關鍵字>                   搜尋結果
    ========================================================================= */
 (() => {
   'use strict';
@@ -42,6 +44,11 @@
     list: '<line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/>',
     steps: '<rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="10 9 13 12 10 15"/>',
     alert: '<path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/>',
+    chevL: '<polyline points="15 18 9 12 15 6"/>',
+    chevR: '<polyline points="9 18 15 12 9 6"/>',
+    chevD: '<polyline points="6 9 12 15 18 9"/>',
+    check: '<polyline points="20 6 9 17 4 12"/>',
+    info: '<circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/>',
     clock: '<circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>',
   };
   const ic = (name) => `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS[name]}</svg>`;
@@ -69,17 +76,18 @@
   const touchRecent = (f) => { const k = recent.indexOf(f.id); if (k >= 0) recent.splice(k, 1); recent.unshift(f.id); recent.length = Math.min(recent.length, 6); store.set('uf.recent', JSON.stringify(recent)); };
   // 通路標記：有 emoji 就用 emoji（與其他渲染器一致），沒有才退回色點
   const chMark = (c) => (c.logo ? `<img class="ch-logo" src="${esc(c.logo)}" alt="" width="20" height="20">` : c.emoji ? `<span class="ch-emoji" aria-hidden="true">${c.emoji}</span>` : `<span class="ch-dot" style="--ch:${c.color}"></span>`);
-  const chBadge = (id) => { const c = chMap[id]; return c ? `<span class="badge" style="--ch:${c.color}">${chMark(c)}${esc(c.name)}</span>` : ''; };
   const thumb = (im) => (im ? im.th || im.src : '');
   const stepTitle = (f, i) => plain(f.steps[i].title) || (f.steps.length === 1 ? f.title : `第 ${i + 1} 個畫面`);
   const stepNo = (f, i) => f.steps[i].label || String(i + 1);
-  // 截圖呈現方式：一般手機截圖整張顯示；超長截圖固定寬度可捲動；寬圖不加框
-  const shotMode = (im) => { const r = im.h && im.w ? im.h / im.w : 2; return r > 2.8 ? 'long' : r < 1.3 ? 'wide' : 'phone'; };
+  // 截圖呈現方式：手機截圖固定同樣寬度；比手機螢幕長的，在同樣大小的框裡捲動；寬圖不裁切
+  const shotKind = (im) => { const r = im.h && im.w ? im.h / im.w : 2.165; return r > 2.3 ? 'long' : r < 1.3 ? 'wide' : 'phone'; };
   const KIND = {
-    flow: { h: `${ic('phone')} 操作流程`, hint: '用戶一般使用時會看到的畫面' },
-    trouble: { h: `${ic('wrench')} 異常排解`, hint: '用戶卡住時，對照畫面找原因' },
-    info: { h: `${ic('file')} 說明與常見問題`, hint: '活動規則、FAQ' },
+    trouble: { h: '異常排解', hint: '充電或付款不順時，照步驟處理' },
+    flow: { h: '操作流程', hint: '一般使用時會看到的畫面' },
+    info: { h: '說明與常見問題', hint: '' },
   };
+  const KINDS = ['trouble', 'flow', 'info'];
+  const flowMeta = (f) => [f.steps.length ? `${f.steps.length} 步` : '文字說明', f.videos?.length && '影片', f.faq.length && `${f.faq.length} 題問答`].filter(Boolean).join('・');
 
   /* ---------- 文字 ---------- */
   function inline(text) {
@@ -103,7 +111,7 @@
       const ind = b.ind ? ` class="ind-${Math.min(b.ind, 2)}"` : '';
       if (b.t === 'p') return `<p${ind}>${runsHTML(b.r)}</p>`;
       if (b.t === 'h') return `<h3>${runsHTML(b.r)}</h3>`;
-      if (b.t === 'tip') return `<div class="callout"><span class="callout-ic">${ic('bulb')}</span><div>${runsHTML(b.r)}</div></div>`;
+      if (b.t === 'tip') return `<div class="callout"><span class="callout-ic">${ic('bulb')}</span><div>${runsHTML(b.r.map((x) => ({ ...x, s: x.s.replace(/\n\s*💡\s*/g, '\n') })))}</div></div>`;
       if (b.t === 'warn') return `<div class="callout warn"><span class="callout-ic">${ic('alert')}</span><div>${runsHTML(b.r)}</div></div>`;
       if (b.t === 'ul' || b.t === 'ol') {
         return `<${b.t}${ind}>${b.items.map((it) => `<li${it.n ? ` value="${it.n}"` : ''}>${runsHTML(it.r)}${it.kids ? blocksHTML(it.kids) : ''}</li>`).join('')}</${b.t}>`;
@@ -143,214 +151,210 @@
     return out.join('\n');
   }
 
-  function faqHTML(items) {
+  const faqText = (it) => `Q：${it.q}\nA：${blocksText(it.a)}`;
+  function faqHTML(f, open) {
     let last = null;
-    return items.map((it) => {
+    return f.faq.map((it, k) => {
       const g = it.group && it.group !== last ? `<div class="faq-group">${esc(it.group)}</div>` : '';
       last = it.group || last;
-      return `${g}<details class="faq"><summary><span class="q">Q</span>${inline(it.q)}</summary><div class="qa prose">${blocksHTML(it.a)}</div></details>`;
+      return `${g}<details class="faq" id="q${k + 1}"${k === open ? ' open' : ''}><summary>${inline(it.q)}</summary><div class="qa"><div class="prose">${blocksHTML(it.a)}</div>${copyBtn('data-copyfaq', k, '複製問答')}</div></details>`;
     }).join('');
   }
 
-  /* ---------- 首頁 ---------- */
+  /* ---------- 共用元件 ---------- */
   // 資料更新時間：Lark 內容最後一次有變動的時間（build 時比對內容指紋產生，見 scripts/build.mjs）。
   // 舊版資料沒有 updatedAt 時退回 builtAt
   const UPDATED_AT = new Date(D.updatedAt || D.builtAt);
   const pad2 = (n) => String(n).padStart(2, '0');
   const fmtDay = (d) => `${pad2(d.getMonth() + 1)}/${pad2(d.getDate())}`;
   const fmtStamp = (d) => (isNaN(d) ? '未知' : `${fmtDay(d)} ${pad2(d.getHours())}:${pad2(d.getMinutes())}`);
-  const footer = () => `<div class="footer">資料更新於 ${esc(isNaN(UPDATED_AT) ? '未知' : UPDATED_AT.toLocaleString('zh-TW', { hour12: false }))}（Lark 內容最後一次變動的時間）</div>`;
+  const note = () => (D.site.banner ? `<p class="note">${ic('info')}<span>${esc(D.site.banner)}</span></p>` : '');
+  const footer = () => `<footer class="footer">${note()}<p>資料更新於 ${esc(fmtStamp(UPDATED_AT))}（Lark 內容最後一次變動的時間）</p></footer>`;
   const QUICK = ['無法拔槍', '扣款失敗', '發票', '隨插即充', '抽獎', 'QR Code', '折扣券', '錯誤畫面'];
 
+  const copyBtn = (attr, val, label, cls = 'mini') => `<button type="button" class="${cls}" ${attr}="${esc(val)}">${ic('copy')}<span>${label}</span></button>`;
+  const linkBtn = (href, label = '複製連結', cls = 'mini') => `<button type="button" class="${cls}" data-copy="${esc(href)}">${ic('link')}<span>${label}</span></button>`;
+  const chSeg = () => (D.channels.length > 1 ? `<div class="seg ch-seg" role="group" aria-label="通路">${[{ id: 'all', name: '全部' }, ...D.channels].map((c) => `<button type="button" data-ch="${c.id}" aria-pressed="${channel === c.id}">${c.color ? chMark(c) : ''}<span>${esc(c.name)}</span></button>`).join('')}</div>` : '');
+
+  // 一張截圖。full＝載入原圖（逐步看），否則用縮圖（整頁看）
+  function shotHTML(im, alt, { full = false, no = 0, lazy = true } = {}) {
+    const kind = shotKind(im);
+    const cap = `${alt}${im.caption ? `：${im.caption}` : ''}`;
+    return `<figure class="ph ${kind}"><div class="ph-view"${full ? ` style="background-image:url('${esc(thumb(im))}')"` : ''}><button type="button" data-zoom="${esc(im.src)}" data-cap="${esc(cap)}" aria-label="放大畫面：${esc(cap)}"><img src="${esc(full ? im.src : thumb(im))}" alt="${esc(cap)}"${im.w ? ` width="${im.w}" height="${im.h}"` : ''}${lazy ? ' loading="lazy"' : ''} decoding="async"></button></div>
+      ${kind === 'long' ? `<span class="ph-more">${ic('arrowDown')}往下捲看完整畫面</span>` : ''}${no || im.caption ? `<figcaption>${no ? `<b>${no}</b>` : ''}${esc(im.caption || '')}</figcaption>` : ''}</figure>`;
+  }
+
+  /* ---------- 首頁：所有入口放在同一個畫面 ---------- */
   function flowCard(f) {
-    const n = f.steps.length;
-    let strip;
-    if (n) {
-      const shots = f.steps.flatMap((s) => s.imgs.slice(0, 1)).slice(0, n > 4 ? 3 : 4);
-      strip = `<div class="strip">${shots.map((im) => `<img src="${esc(thumb(im))}" alt="" loading="lazy">`).join('')}${n > 4 ? `<span class="more">+${n - 3} 步</span>` : ''}</div>`;
-    } else strip = `<div class="strip text">${ic(f.faq.length ? 'chat' : f.kind === 'trouble' ? 'wrench' : 'file')}</div>`;
-    const meta = n ? `${n} 個畫面` : f.faq.length ? `${f.faq.length} 題問答` : '文字說明';
-    const desc = plain((f.intro.find((b) => b.r) || (f.blocks || []).find((b) => b.r) || {}).r);
-    return `<a class="fcard ${f.kind}" href="${flowHref(f)}" style="--ch:${chMap[f.channel]?.color}">${strip}
-      <div class="info"><div class="meta">${chBadge(f.channel)}<span>${esc(f.guide)}</span></div>
-        <h3>${esc(f.title)}</h3><div class="meta"><span class="pill">${meta}</span>${f.faq.length && n ? `<span class="pill">${f.faq.length} 題問答</span>` : ''}${f.videos?.length ? `<span class="pill vid">${ic('play')} 影片</span>` : ''}</div>
-        ${desc ? `<div class="desc">${esc(desc)}</div>` : ''}</div></a>`;
+    const desc = plain((f.intro.find((b) => b.r) || (f.blocks || []).find((b) => b.r) || {}).r).split('\n')[0];
+    return `<a class="fcard" href="${flowHref(f)}">
+      <span class="fc-txt"><strong>${esc(f.title)}</strong>${desc ? `<span class="fc-desc">${esc(desc)}</span>` : ''}<span class="fc-meta">${channel === 'all' && D.channels.length > 1 ? chMark(chMap[f.channel]) : ''}${esc(flowMeta(f))}</span></span>
+      <span class="fc-img${f.cover ? '' : ' none'}">${f.cover ? `<img src="${esc(f.cover)}" alt="" loading="lazy">` : ic('file')}</span></a>`;
   }
 
   const lookupsInCh = () => D.lookups.filter((l) => inCh(flows.find((f) => f.id === l.flow)));
+  const lookupTile = (l, k, on) => `<a class="tile${on ? ' on' : ''}" href="#/e/${k}"${on ? ' aria-current="true"' : ''}><span class="tile-img" style="--fy:${l.focus ?? 40}%${l.focus === undefined ? '' : ';--z:1'}"><img src="${esc(thumb(l.img))}" alt="" loading="lazy"></span><span class="tile-t">${esc(l.title.replace(/^【[^】]+】/, ''))}</span></a>`;
 
-  function lookupCard() {
-    const ls = lookupsInCh();
-    if (!ls.length) return '';
-    return `<a class="fcard lookup" href="#/e" style="--ch:var(--blue)"><div class="strip">${ls.slice(0, 4).map((l) => `<img src="${esc(thumb(l.img))}" alt="" loading="lazy">`).join('')}</div>
-      <div class="info"><div class="meta"><span class="pill on">${ls.length} 個畫面</span></div><h3>${ic('search')} 看畫面找問題</h3>
-      <div class="desc">請用戶傳截圖，點選一樣的畫面，就能看到原因和處理方式。</div></div></a>`;
-  }
-
-  function recentHTML() {
-    const list = recent.map((id) => flows.find((f) => f.id === id)).filter((f) => f && inCh(f));
-    if (!list.length) return '';
-    return `<div class="recent"><span class="recent-label">${ic('clock')} 最近看過</span>${list.map((f) => {
-      const im = f.steps[0]?.imgs[0];
-      return `<a href="${flowHref(f)}">${im ? `<img src="${esc(thumb(im))}" alt="" loading="lazy">` : ''}<span>${esc(f.title)}</span>${chMap[f.channel] && channel === 'all' && D.channels.length > 1 ? `<span class="recent-ch">${chMark(chMap[f.channel])}</span>` : ''}</a>`;
-    }).join('')}</div>`;
-  }
+  const recentFlows = () => recent.map((id) => flows.find((f) => f.id === id)).filter((f) => f && inCh(f));
 
   function viewHome() {
-    const fs = flows.filter(inCh);
-    const groups = ['flow', 'trouble', 'info'].map((k) => {
-      const list = fs.filter((f) => f.kind === k);
-      const extra = k === 'trouble' ? lookupCard() : '';
-      if (!list.length && !extra) return '';
-      return `<div class="group"><h2>${KIND[k].h}</h2><span class="hint">${KIND[k].hint}</span></div><div class="cards">${extra}${list.map(flowCard).join('')}</div>`;
+    const ls = lookupsInCh();
+    const rec = recentFlows().slice(0, 4);
+    const sections = KINDS.map((k) => {
+      const list = flows.filter((f) => inCh(f) && f.kind === k);
+      return list.length ? `<section class="sec"><div class="sec-h"><h2>${KIND[k].h}</h2><span>${KIND[k].hint}</span></div><div class="cards">${list.map(flowCard).join('')}</div></section>` : '';
     }).join('');
-    return `<div class="wrap">
-      <div class="hero"><h1>想看哪一個流程？</h1><p>點一個流程，就能像操作 App 一樣一步一步看畫面；遇到問題可以用畫面對照原因。</p>
-        <div class="quick">${QUICK.map((q) => `<a href="#/s/${encodeURIComponent(q)}">${esc(q)}</a>`).join('')}</div>
-        ${recentHTML()}</div>
-      ${groups || `<div class="empty"><div class="big">${ic('inbox')}</div>這個通路目前還沒有流程</div>`}
-      ${footer()}</div>`;
+    return `<div class="wrap home">
+      <div class="home-h"><div><h1>${esc(D.site.subtitle || D.site.title)}</h1>${note()}</div>${chSeg()}</div>
+      <div class="chips"><span class="chips-l">常查</span>${QUICK.map((q) => `<a href="#/s/${encodeURIComponent(q)}">${esc(q)}</a>`).join('')}</div>
+      ${rec.length ? `<div class="chips"><span class="chips-l">最近</span>${rec.map((f) => `<a href="${flowHref(f)}">${esc(f.title)}</a>`).join('')}</div>` : ''}
+      ${ls.length ? `<section class="sec"><div class="sec-h"><h2>用戶停在哪個畫面？</h2><span>點一樣的畫面，直接看原因和處理方式</span></div><div class="tiles">${ls.map((l, k) => lookupTile(l, k)).join('')}</div></section>` : ''}
+      ${sections || `<div class="empty"><div class="big">${ic('inbox')}</div>這個通路目前還沒有流程</div>`}
+      <footer class="footer"><p>資料更新於 ${esc(fmtStamp(UPDATED_AT))}（Lark 內容最後一次變動的時間）</p></footer></div>`;
   }
 
-  /* ---------- 流程頁 ---------- */
-  // 目前畫面是哪一種就標哪一種（不是看偏好）：i 為 null＝整頁看
-  const modeSeg = (f, i) => `<div class="seg" role="group" aria-label="檢視方式">
-      <a href="${flowHref(f, (i ?? 0) + 1)}" data-mode="step" aria-pressed="${i !== null}">${ic('steps')}<span>逐步看</span></a>
-      <a href="${flowHref(f)}/all" data-mode="page" aria-pressed="${i === null}">${ic('list')}<span>整頁看</span></a></div>`;
-  const videoBtn = (f) => (f.videos?.length ? f.videos.map((v) => `<button class="btn vid" type="button" data-video="${esc(v.id)}" data-vname="${esc(`${f.title}・${v.name || '實測影片'}`)}">${ic('play')} ${esc(v.name || '實測影片')}</button>`).join('') : '');
+  /* ---------- 流程頁：左邊步驟目錄，右邊畫面與說明 ---------- */
+  const modeSeg = (f, r) => `<div class="seg mode-seg" role="group" aria-label="檢視方式">
+      <a href="${flowHref(f, typeof r.pos === 'number' ? r.pos : 1)}" data-mode="step" aria-pressed="${r.tab === 'step'}">逐步看</a>
+      <a href="${flowHref(f)}/all${typeof r.pos === 'number' && r.pos > 1 ? `/${r.pos}` : ''}" data-mode="page" aria-pressed="${r.tab === 'all'}">整頁看</a></div>`;
 
-  function viewFlow(f, pos, sub) {
+  function tocHTML(f, r) {
+    const item = (href, on, no, label, key) => `<a class="toc-i${on ? ' on' : ''}" href="${href}" data-toc="${key}"${on ? ' aria-current="step"' : ''}><span class="n">${no}</span><span>${label}</span></a>`;
+    const steps = f.chapters.map((c) => {
+      const rows = [];
+      for (let k = c.start; k <= c.end; k++) rows.push(item(r.tab === 'all' ? `${flowHref(f)}/all/${k + 1}` : flowHref(f, k + 1), r.tab === 'step' && r.pos === k + 1, esc(stepNo(f, k)), esc(stepTitle(f, k)), k + 1));
+      return `${c.title && f.chapters.length > 1 ? `<div class="toc-h">${esc(c.title)}</div>` : ''}${rows.join('')}`;
+    }).join('');
+    const more = [
+      ...(f.steps.length ? f.videos || [] : []).map((v, k) => item(`${flowHref(f)}/video/${k + 1}`, r.tab === 'video' && r.sub === k, ic('play'), esc(v.name || '實測影片'), `v${k}`)),
+      f.steps.length && f.faq.length ? item(`${flowHref(f)}/faq`, r.tab === 'faq', ic('chat'), `常見問題<small>${f.faq.length}</small>`, 'faq') : '',
+    ].join('');
+    return `${steps}${more ? `<div class="toc-h">更多</div>${more}` : ''}`;
+  }
+
+  // 複製、換步驟時只換右半邊，目錄的捲動位置和鍵盤焦點都留著
+  function stepHTML(f, r) {
     const n = f.steps.length;
-    const crumbs = `<div class="crumbs"><a href="#/">流程總覽</a><span class="sep">/</span>${chBadge(f.channel)}<span>${esc(f.guide)}</span></div>`;
-    const siblings = flows.filter((x) => x.gid === f.gid);
-    const sibHTML = `<div class="more-sec"><h2>${esc(f.guide)}的其他流程</h2><div class="siblings">${siblings.map((x) => {
-      const im = x.steps[0]?.imgs[0];
-      return `<a href="${flowHref(x)}" class="${x === f ? 'on' : ''}">${im ? `<img src="${esc(thumb(im))}" alt="" loading="lazy">` : ''}${esc(x.title)}</a>`;
-    }).join('')}</div></div>`;
-    const faq = f.faq.length ? `<div class="more-sec" id="faq"><h2>${ic('chat')} 常見問題</h2>${faqHTML(f.faq)}</div>` : '';
-    const overview = f.overview && D.overviews[f.overview] ? `<a class="btn" href="${esc(D.overviews[f.overview].src)}" target="_blank" rel="noopener">${ic('map')} 一張圖看完整流程</a>` : '';
-    const faqJump = f.faq.length ? `<a class="btn ghost" href="#faq" data-jump="faq">${ic('chat')} 常見問題 ${f.faq.length}</a>` : '';
-
-    // 沒有截圖步驟：直接當文章看
-    if (!n) {
-      return `<div class="wrap">${crumbs}<div class="v-head"><h1>${esc(f.title)}</h1></div>
-        ${f.blocks && f.blocks.length ? `<div class="article prose">${blocksHTML(f.blocks)}</div>` : ''}
-        ${f.faq.length ? `<div class="more-sec">${faqHTML(f.faq)}</div>` : ''}${sibHTML}${footer()}</div>`;
-    }
-
-    // 整頁看：每一步的畫面與說明一次列出，可以直接 Ctrl+F、複製說明給用戶
-    if (pos === 'all') {
-      const sections = f.chapters.map((c) => {
-        const cards = [];
-        for (let k = c.start; k <= c.end; k++) {
-          const s = f.steps[k];
-          const alt = `${stepNo(f, k)}. ${stepTitle(f, k)}`;
-          const im = s.imgs[0];
-          cards.push(`<article class="pg-card" id="s${k + 1}">
-            <div class="pg-shot">${im ? `<button type="button" data-zoom="${esc(im.src)}" data-cap="${esc(alt)}" aria-label="放大畫面：${esc(alt)}"><img src="${esc(thumb(im))}" alt="${esc(alt)}" loading="lazy" decoding="async"></button>` : '<span class="none">沒有截圖</span>'}
-              ${s.imgs.length > 1 ? `<div class="pg-alts">${s.imgs.slice(1).map((m, j) => `<button type="button" data-zoom="${esc(m.src)}" data-cap="${esc(`${alt}（${j + 2}/${s.imgs.length}）${m.caption ? `：${m.caption}` : ''}`)}" aria-label="第 ${j + 2} 張"><img src="${esc(thumb(m))}" alt="" loading="lazy"></button>`).join('')}</div>` : ''}</div>
-            <div class="pg-txt">
-              <div class="pg-head"><span class="n">${esc(stepNo(f, k))}</span><h3>${s.title ? runsHTML(s.title) : esc(stepTitle(f, k))}</h3></div>
-              <div class="prose">${blocksHTML(s.body)}</div>
-              <div class="pg-acts"><button type="button" class="mini" data-copystep="${k}">${ic('copy')} 複製說明</button><a class="mini" href="${flowHref(f, k + 1)}">${ic('steps')} 逐步看</a></div>
-            </div></article>`);
-        }
-        return `<section class="pg-ch">${c.title && f.chapters.length > 1 ? `<h2 class="pg-ch-title" id="c${c.start + 1}">${esc(c.title)}</h2>` : ''}
-          ${c.intro.length ? `<div class="ch-intro prose"><div class="t">先了解</div>${blocksHTML(c.intro)}</div>` : ''}
-          <div class="pg-grid">${cards.join('')}</div>
-          ${c.outro.length ? `<div class="pg-outro prose">${blocksHTML(c.outro)}</div>` : ''}</section>`;
-      }).join('');
-      const toc = f.chapters.length > 1 ? `<nav class="pg-toc" aria-label="章節">${f.chapters.map((c) => `<a href="#c${c.start + 1}" data-jump="c${c.start + 1}">${esc(c.title || '開始')}<small>${c.end - c.start + 1}</small></a>`).join('')}</nav>` : '';
-      return `<div class="wrap">${crumbs}
-        <div class="v-head"><h1>${esc(f.title)}</h1><span class="count">共 ${n} 個畫面</span></div>
-        <div class="v-tools">${modeSeg(f, null)}${videoBtn(f)}${faqJump}<span class="sp"></span><button class="btn" type="button" data-copyall="1">${ic('copy')} 複製全部步驟</button><button class="btn" type="button" data-copy="${flowHref(f)}">${ic('link')} 複製連結</button>${overview}</div>
-        ${f.intro.length ? `<div class="v-intro prose">${blocksHTML(f.intro)}</div>` : ''}
-        ${toc}${sections}${faq}${sibHTML}${footer()}</div>`;
-    }
-
-    const i = Math.min(Math.max(pos, 1), n) - 1;
+    const i = r.pos - 1;
     const st = f.steps[i];
     const ch = f.chapters[st.ch];
-    const im = st.imgs[Math.min(sub, st.imgs.length - 1)] || null;
-    const prev = i > 0 ? flowHref(f, i) : null;
-    const next = i < n - 1 ? flowHref(f, i + 2) : null;
-    const nextFlow = siblings[siblings.indexOf(f) + 1];
     const alt = `${stepNo(f, i)}. ${stepTitle(f, i)}`;
-    // 原文件有自己的步驟編號（例如 1、2、3.1、3.2…13）時，計數也照原文顯示
-    const count = st.label ? `第 ${st.label} / ${f.steps[n - 1].label} 步` : `第 ${i + 1} / ${n} 個畫面`;
-    const nextHint = next
-      ? `<a class="next-hint" href="${next}">${f.steps[i + 1].imgs[0] ? `<img src="${esc(thumb(f.steps[i + 1].imgs[0]))}" alt="">` : ''}<span><small>下一步</small><strong>${esc(stepTitle(f, i + 1))}</strong></span><span class="go">${ic('arrowRight')}</span></a>`
-      : `<div class="next-hint done">${ic('checkCircle')} 這個流程到這裡結束</div>${nextFlow ? `<a class="next-hint" href="${flowHref(nextFlow)}"><span><small>接著看下一個流程</small><strong>${esc(nextFlow.title)}</strong></span><span class="go">${ic('arrowRight')}</span></a>` : ''}`;
-
-    let lastCh = -1;
-    const film = f.steps.map((s, k) => {
-      const gap = s.ch !== lastCh && k ? '<span class="gap"></span>' : k ? `<span class="arr">${ic('arrowRight')}</span>` : '';
-      lastCh = s.ch;
-      return `${gap}<a href="${flowHref(f, k + 1)}" class="${k === i ? 'on' : ''}" title="${esc(stepTitle(f, k))}"><span class="th">${s.imgs[0] ? `<img src="${esc(thumb(s.imgs[0]))}" alt="" loading="lazy">` : ''}</span>${esc(stepNo(f, k))}. ${esc(plain(s.title))}</a>`;
-    }).join('');
-    const chapterPills = f.chapters.length > 1
-      ? `<div class="chapters">${f.chapters.map((c) => `<a class="pill${c === ch ? ' on' : ''}" href="${flowHref(f, c.start + 1)}">${esc(c.title || '開始')}</a>`).join('')}</div>` : '';
-    // 進度條：每一段代表一個章節，目前位置填色
-    const progress = `<div class="progress" aria-hidden="true">${f.chapters.map((c) => `<span style="flex:${c.end - c.start + 1}"><i style="width:${i > c.end ? 100 : i < c.start ? 0 : ((i - c.start + 1) / (c.end - c.start + 1)) * 100}%"></i></span>`).join('')}</div>`;
-
-    return `<div class="wrap">${crumbs}
-      <div class="v-head"><h1>${esc(f.title)}</h1><span class="count">${count}</span></div>
-      <div class="v-tools">${modeSeg(f, i)}${videoBtn(f)}${faqJump}<span class="sp"></span><button class="btn hide-m" type="button" data-copy="${flowHref(f, i + 1)}">${ic('link')} 複製這一步的連結</button>${overview}</div>
-      ${f.intro.length && i === 0 ? `<div class="v-intro prose">${blocksHTML(f.intro)}</div>` : ''}
-      ${progress}
-      <div class="viewer" id="viewer">
-        <div class="stage" id="stage">
-          <div class="stage-box">
-            <a class="arrow prev${prev ? '' : ' off'}" href="${prev || '#'}" aria-label="上一步">‹</a>
-            ${im ? `<div class="shot ${shotMode(im)}" style="background-image:url('${esc(thumb(im))}')">
-              <button class="zoom-btn" type="button" data-zoom="${esc(im.src)}" data-cap="${esc(alt)}" aria-label="放大畫面：${esc(alt)}"><img id="shot-img" src="${esc(im.src)}" alt="${esc(alt)}"${im.w ? ` width="${im.w}" height="${im.h}"` : ''} decoding="async"></button>
-              ${shotMode(im) === 'long' ? `<span class="long-hint">${ic('arrowDown')} 長截圖，可以往下捲</span>` : ''}</div>` : '<div class="shot none">這一步沒有截圖</div>'}
-            <a class="arrow next${next ? '' : ' off'}" href="${next || '#'}" aria-label="下一步">›</a>
-          </div>
-          ${st.imgs.length > 1 ? `<div class="alts">${st.imgs.map((m, k) => `<a href="${flowHref(f, i + 1)}/${k}" class="${m === im ? 'on' : ''}" title="${esc(m.caption || `第 ${k + 1} 張`)}"><img src="${esc(thumb(m))}" alt=""></a>`).join('')}</div>` : ''}
-          ${im ? '<div class="zoom-hint">點圖片可以放大看細節・鍵盤 ← → 換步驟</div>' : ''}
-        </div>
-        <div class="detail">
-          <div class="top-part">
-            ${ch.title ? `<div class="chapter">${esc(ch.title)}</div>` : ''}
-            ${i === ch.start && ch.intro.length ? `<div class="ch-intro prose"><div class="t">先了解</div>${blocksHTML(ch.intro)}</div>` : ''}
-            <div class="step-no"><span class="big-num">${esc(stepNo(f, i))}</span><small>/ ${esc(f.steps[n - 1].label || n)}</small></div>
-            <h2>${st.title ? runsHTML(st.title) : esc(stepTitle(f, i))}</h2>
-          </div>
-          <div class="bottom-part">
-            ${im && im.caption ? `<div class="caption-now">目前畫面：${esc(im.caption)}${st.imgs.length > 1 ? `（${st.imgs.indexOf(im) + 1}/${st.imgs.length}）` : ''}</div>` : ''}
-            <div class="prose">${blocksHTML(st.body)}${i === ch.end ? blocksHTML(ch.outro) : ''}</div>
-            <div class="step-acts"><button type="button" class="mini" data-copystep="${i}">${ic('copy')} 複製這一步的說明</button><button type="button" class="mini" data-copy="${flowHref(f, i + 1)}">${ic('link')} 複製連結</button></div>
-            ${nextHint}
-          </div>
-        </div>
-      </div>
-      <div class="film">${chapterPills}<div class="row" id="film">${film}</div></div>
-      ${faq}${sibHTML}${footer()}
-    </div>
-    <div class="mbar"><a class="btn${prev ? '' : ' off'}" href="${prev || '#'}">‹ 上一步</a><a class="mid" href="${flowHref(f)}/all" data-mode="page">${st.label ? `${esc(st.label)} / ${esc(f.steps[n - 1].label)}` : `${i + 1} / ${n}`}<small>整頁看</small></a>
-      ${next ? `<a class="btn primary" href="${next}">下一步 ›</a>` : nextFlow ? `<a class="btn primary" href="${flowHref(nextFlow)}">下一個流程 ›</a>` : '<a class="btn off" href="#">已完成</a>'}</div>`;
+    const many = st.imgs.length;
+    const count = st.label ? `步驟 ${st.label} / ${f.steps[n - 1].label}` : `步驟 ${i + 1} / ${n}`;
+    const nf = nextFlow(f);
+    const next = i < n - 1
+      ? `<a class="btn primary go" href="${flowHref(f, i + 2)}"><span><small>下一步</small>${esc(stepTitle(f, i + 1))}</span>${ic('chevR')}</a>`
+      : nf ? `<a class="btn go" href="${flowHref(nf)}"><span><small>這個流程看完了，接著看</small>${esc(nf.title)}</span>${ic('chevR')}</a>` : '';
+    return `<article class="stp n${Math.min(many, 3)}" data-kind="${many === 1 ? shotKind(st.imgs[0]) : ''}">
+      ${many ? `<div class="shots" id="stage"${many > 1 ? ' data-many' : ''}>${st.imgs.map((im, k) => shotHTML(im, alt, { full: true, no: many > 1 ? k + 1 : 0, lazy: false })).join('')}</div>` : ''}
+      <header class="stp-h"><div class="eyebrow">${ch.title && f.chapters.length > 1 ? `<b>${esc(ch.title)}</b>` : ''}<span>${count}</span></div><h2>${st.title ? runsHTML(st.title) : esc(stepTitle(f, i))}</h2></header>
+      <div class="stp-b">
+        <div class="prose">${blocksHTML(st.body)}${i === ch.end ? blocksHTML(ch.outro) : ''}</div>
+        <div class="acts">${copyBtn('data-copystep', i, '複製說明', 'mini strong')}${linkBtn(flowHref(f, i + 1))}</div>
+        ${i === 0 && f.intro.length ? `<div class="aside prose"><div class="t">關於這個流程</div>${blocksHTML(f.intro)}</div>` : ''}
+        ${i === ch.start && ch.intro.length ? `<div class="aside prose"><div class="t">先了解</div>${blocksHTML(ch.intro)}</div>` : ''}
+        <nav class="pager" aria-label="換步驟"><a class="btn icon${i ? '' : ' off'}" href="${i ? flowHref(f, i) : '#'}" aria-label="上一步"${i ? '' : ' aria-disabled="true" tabindex="-1"'}>${ic('chevL')}</a>${next}</nav>
+      </div></article>`;
   }
 
+  function boardHTML(f) {
+    const firstUse = new Map();   // 同一條流程裡重複出現的截圖，只在第一次完整顯示
+    const chapters = f.chapters.map((c) => {
+      const cards = [];
+      for (let k = c.start; k <= c.end; k++) {
+        const s = f.steps[k];
+        const alt = `${stepNo(f, k)}. ${stepTitle(f, k)}`;
+        const shots = s.imgs.map((im, j) => {
+          const seen = firstUse.get(im.src);
+          if (seen === undefined) { firstUse.set(im.src, k); return shotHTML(im, alt, { no: s.imgs.length > 1 ? j + 1 : 0 }); }
+          return `<button type="button" class="same" data-zoom="${esc(im.src)}" data-cap="${esc(alt)}">${ic('phone')}<span>畫面和步驟 ${esc(stepNo(f, seen))} 相同，點一下看圖</span></button>`;
+        }).join('');
+        cards.push(`<article class="bd bd-${Math.min(s.imgs.length, 3)}" id="s${k + 1}">
+          ${shots ? `<div class="bd-shots">${shots}</div>` : ''}
+          <div class="bd-txt"><h3><span class="n">${esc(stepNo(f, k))}</span><span>${s.title ? runsHTML(s.title) : esc(stepTitle(f, k))}</span></h3>
+          <div class="prose">${blocksHTML(s.body)}</div>${copyBtn('data-copystep', k, '複製')}</div></article>`);
+      }
+      return `<section class="bd-ch">${c.title && f.chapters.length > 1 ? `<h2>${esc(c.title)}</h2>` : ''}
+        ${c.intro.length ? `<div class="aside prose">${blocksHTML(c.intro)}</div>` : ''}
+        <div class="bd-grid">${cards.join('')}</div>${c.outro.length ? `<div class="prose bd-out">${blocksHTML(c.outro)}</div>` : ''}</section>`;
+    }).join('');
+    return `<div class="board"><div class="acts bar">${copyBtn('data-copyall', 1, `複製全部 ${f.steps.length} 步`, 'mini strong')}${linkBtn(`${flowHref(f)}/all`)}</div>
+      ${f.intro.length ? `<div class="prose lead">${blocksHTML(f.intro)}</div>` : ''}${chapters}
+      ${f.faq.length ? `<section class="bd-ch" id="faq"><h2>常見問題</h2><div class="faqs">${faqHTML(f)}</div></section>` : ''}</div>`;
+  }
+
+  function videoHTML(f, k) {
+    const v = f.videos[k];
+    const name = v.name || '實測影片';
+    return `<article class="stp n1"><div class="shots"><figure class="ph phone video"><div class="ph-view" id="vframe"><button type="button" data-play="${esc(v.id)}" data-name="${esc(`${f.title}・${name}`)}" aria-label="播放：${esc(name)}">${f.cover ? `<img src="${esc(f.cover)}" alt="">` : ''}<span class="play">${ic('play')}</span></button></div></figure></div>
+      <header class="stp-h"><div class="eyebrow"><span>影片</span></div><h2>${esc(name)}</h2></header>
+      <div class="stp-b"><div class="prose"><p>${esc(f.title)}的實際操作錄影，點畫面開始播放。</p></div>
+        <div class="acts"><button type="button" class="mini strong" data-copyurl="https://www.youtube.com/shorts/${esc(v.id)}">${ic('link')}<span>複製影片連結</span></button><a class="mini" href="https://www.youtube.com/shorts/${esc(v.id)}" target="_blank" rel="noopener">在 YouTube 開啟</a></div></div></article>`;
+  }
+
+  // 沒有截圖步驟：直接當文章看
+  const articleHTML = (f, r) => `<article class="article"><h2>${esc(f.title)}</h2><div class="acts bar">${f.blocks?.length ? copyBtn('data-copyarticle', 1, '複製全文', 'mini strong') : ''}${linkBtn(flowHref(f))}</div>
+      ${f.blocks?.length ? `<div class="prose">${blocksHTML(f.blocks)}</div>` : ''}${f.faq.length ? `<div class="faqs">${faqHTML(f, r.tab === 'faq' ? r.sub : -1)}</div>` : ''}</article>`;
+
+  const nextFlow = (f) => { const same = flows.filter((x) => x.gid === f.gid); return same[same.indexOf(f) + 1]; };
+  const mainHTML = (f, r) => (!f.steps.length ? articleHTML(f, r)
+    : r.tab === 'all' ? boardHTML(f)
+      : r.tab === 'video' ? videoHTML(f, r.sub)
+        : r.tab === 'faq' ? `<div class="faqs solo"><h2>常見問題</h2>${faqHTML(f, r.sub)}</div>`
+          : stepHTML(f, r));
+
+  // 手機底部操作列：上一步／目錄／下一步
+  function barHTML(f, r) {
+    if (!f.steps.length) return '';
+    const mid = (label) => `<button type="button" class="mid" data-sheet="1" aria-haspopup="dialog">${label}${ic('list')}</button>`;
+    if (r.tab !== 'step') return mid('步驟目錄');
+    const i = r.pos - 1, n = f.steps.length;
+    const nf = nextFlow(f);
+    return `<a class="btn icon${i ? '' : ' off'}" href="${i ? flowHref(f, i) : '#'}" aria-label="上一步">${ic('chevL')}</a>${mid(`${esc(stepNo(f, i))} / ${esc(f.steps[n - 1].label || n)}`)}
+      ${i < n - 1 ? `<a class="btn primary" href="${flowHref(f, i + 2)}">下一步${ic('chevR')}</a>` : nf ? `<a class="btn primary" href="${flowHref(nf)}">下一個流程${ic('chevR')}</a>` : ''}`;
+  }
+
+  function viewFlow(f, r) {
+    const c = chMap[f.channel];
+    const title = `<button type="button" class="fl-title" data-flowmenu="1" aria-haspopup="dialog" title="切換流程"><span>${esc(f.title)}</span>${ic('chevD')}</button>`;
+    return `<div class="fl${f.steps.length ? '' : ' plain'}" data-flow="${esc(f.id)}" data-tab="${r.tab}">
+      <div class="fl-bar"><a class="back" href="#/" aria-label="回流程總覽">${ic('chevL')}</a>${title}${f.steps.length ? modeSeg(f, r) : ''}</div>
+      <aside class="side" id="side" aria-label="步驟目錄">
+        <div class="side-h"><a class="back" href="#/">${ic('chevL')}流程總覽</a><h1>${title}</h1><div class="side-m">${c ? `${chMark(c)}${esc(c.name)}・` : ''}${esc(flowMeta(f))}</div>${f.steps.length ? modeSeg(f, r) : ''}</div>
+        ${f.steps.length ? `<nav class="toc" id="toc" aria-label="步驟">${tocHTML(f, r)}</nav>` : ''}
+        <div class="side-f">${note()}</div>
+      </aside>
+      <section class="main" id="main">${mainHTML(f, r)}</section>
+      <div class="fl-foot">${footer()}</div>
+      <div class="mbar" id="mbar">${barHTML(f, r)}</div></div>`;
+  }
+
+  // 切換流程的選單（電腦版是下拉選單，手機是底部面板）
+  const menuHTML = (cur) => `<div class="menu-h">切換流程</div>${KINDS.map((k) => {
+    const list = flows.filter((f) => f.kind === k);
+    return list.length ? `<div class="toc-h">${KIND[k].h}</div>${list.map((f) => `<a class="menu-i${f === cur ? ' on' : ''}" href="${flowHref(f)}"${f === cur ? ' aria-current="page"' : ''}>${chMark(chMap[f.channel])}<span>${esc(f.title)}</span><small>${f.steps.length ? `${f.steps.length} 步` : ''}</small></a>`).join('')}` : '';
+  }).join('')}`;
+
   /* ---------- 看畫面找問題 ---------- */
+  const lookupText = (l) => `【${l.title.replace(/^【[^】]+】/, '')}】\n${l.cause ? `原因：${l.cause}\n處理方式：${l.fix}` : blocksText(l.body)}`;
   function viewLookup(sel) {
     const ls = lookupsInCh();
-    if (!ls.length) return `<div class="wrap"><div class="empty"><div class="big">${ic('search')}</div>這個通路目前沒有可以對照的畫面</div></div>`;
+    const head = `<div class="home-h"><div><h1>用戶停在哪個畫面？</h1><p class="sub">請用戶傳截圖，或問畫面上的標題，再點一樣的畫面。</p></div>${chSeg()}</div>`;
+    if (!ls.length) return `<div class="wrap">${head}<div class="empty"><div class="big">${ic('search')}</div>這個通路目前沒有可以對照的畫面</div></div>`;
     const k = Math.min(Math.max(sel, 0), ls.length - 1);
     const l = ls[k];
     const f = flows.find((x) => x.id === l.flow);
+    // 處理方式用流程裡的原文，文件內的連結才點得到（l.fix 是給複製用的純文字）
+    const fix = l.cause && f.steps[l.pos - 1].body.filter((b) => b.t === 'p' && !/^\s*原因[：:]/.test(plain(b.r)))
+      .map((b, j) => runsHTML(j ? b.r : b.r.map((x, i) => (i ? x : { ...x, s: x.s.replace(/^\s*建議[：:]\s*/, '') })))).join('\n');
     const body = l.cause
-      ? `<div class="kv cause"><b>原因</b><p>${inline(l.cause)}</p></div><div class="kv fix"><b>怎麼處理</b><p>${inline(l.fix)}</p></div>`
+      ? `<dl class="kv"><dt>原因</dt><dd>${inline(l.cause)}</dd><dt>怎麼處理</dt><dd>${fix || inline(l.fix)}</dd></dl>`
       : `<div class="prose">${blocksHTML(l.body)}</div>`;
-    return `<div class="wrap">
-      <div class="hero"><h1>${ic('search')} 看畫面找問題</h1><p>請用戶傳截圖，或問他畫面上的標題，點選一樣的畫面就能看到原因和處理方式。</p></div>
-      <div class="e-layout">
-        <div class="e-grid">${ls.map((x, j) => `<a class="e-tile${j === k ? ' on' : ''}" href="#/e/${j}"><span class="th"><img src="${esc(thumb(x.img))}" alt="" loading="lazy"></span>${esc(x.title)}</a>`).join('')}</div>
-        <div class="e-detail" id="e-detail"><button class="shot" type="button" data-zoom="${esc(l.img.src)}" data-cap="${esc(l.title)}" aria-label="放大畫面"><img src="${esc(l.img.src)}" alt="${esc(l.title)}"></button><div>
-          <div class="crumbs" style="margin:0">${chBadge(f.channel)}<span>${esc(f.title)}</span></div>
-          <h2>${esc(l.title)}</h2>${body}
-          <a class="btn" href="${flowHref(f, l.pos)}" style="margin-top:8px">在「${esc(f.title)}」流程中查看 ${ic('arrowRight')}</a>
-        </div></div>
+    return `<div class="wrap">${head}
+      <div class="lk"><div class="tiles">${ls.map((x, j) => lookupTile(x, j, j === k)).join('')}</div>
+        <div class="lk-d" id="lk-d">${shotHTML(l.img, l.title, { full: true, lazy: false })}
+          <div class="lk-t"><h2>${esc(l.title.replace(/^【[^】]+】/, ''))}</h2>${body}
+          <div class="acts">${copyBtn('data-copylookup', k, '複製說明', 'mini strong')}<a class="mini" href="${flowHref(f, l.pos)}"><span>看完整流程：${esc(f.title)}</span>${ic('chevR')}</a></div></div></div>
       </div>${footer()}</div>`;
   }
 
@@ -366,7 +370,7 @@
   flows.forEach((f) => {
     addDoc({ kind: 'flow', f, title: f.title, body: `${f.guide} ${textOf(f.intro)} ${textOf(f.blocks)} ${f.chapters.map((c) => `${c.title || ''} ${textOf(c.intro)} ${textOf(c.outro)}`).join(' ')}`, href: flowHref(f), img: f.steps[0]?.imgs[0] });
     f.steps.forEach((s, k) => addDoc({ kind: 'step', f, k, title: stepTitle(f, k), body: `${textOf(s.body)} ${s.imgs.map((m) => m.caption || '').join(' ')} ${f.chapters[s.ch].title || ''}`, href: flowHref(f, k + 1), img: s.imgs[0] }));
-    f.faq.forEach((q) => addDoc({ kind: 'faq', f, title: q.q, body: textOf(q.a), href: flowHref(f) }));
+    f.faq.forEach((q, k) => addDoc({ kind: 'faq', f, k, title: q.q, body: textOf(q.a), href: `${flowHref(f)}/faq/${k + 1}` }));
   });
 
   function expand(term) {
@@ -377,10 +381,11 @@
   }
   function termScore(d, alts) {
     let best = 0;
-    for (const a of alts) {
-      if (d.nt.includes(a)) best = Math.max(best, d.nt === a ? 16 : 10);
-      else if (d.nb.includes(a)) best = Math.max(best, 3);
-    }
+    // alts[0] 是使用者打的字，其他是同義詞：打的字直接命中時，排在同義詞命中的前面
+    alts.forEach((a, j) => {
+      if (d.nt.includes(a)) best = Math.max(best, d.nt === a ? 18 : j ? 10 : 15);
+      else if (d.nb.includes(a)) best = Math.max(best, j ? 3 : 5);
+    });
     if (best) return best;
     // 模糊比對：去掉口語贅字與疊字（轉圈圈 → 轉圈）後再比，最後才看雙字詞覆蓋率
     const core = alts[0].replace(FILLER, '').replace(/(.)\1+/gu, '$1');
@@ -429,73 +434,157 @@
     const start = Math.max(0, pos - 30);
     return (start > 0 ? '…' : '') + t.slice(start, start + 110) + (t.length > start + 110 ? '…' : '');
   }
+  const hitHTML = (d, words, attrs = '') => {
+    const where = d.kind === 'step' ? `${d.f.title}・步驟 ${stepNo(d.f, d.k)}` : d.kind === 'faq' ? `${d.f.title}・常見問題` : `整個流程・${flowMeta(d.f)}`;
+    const cover = d.kind === 'flow' ? d.f.cover : d.img && thumb(d.img);
+    return `<a class="hit" href="${d.href}"${attrs}><span class="hit-img${cover ? '' : ' none'}">${cover ? `<img src="${esc(cover)}" alt="" loading="lazy">` : ic(d.kind === 'faq' ? 'chat' : 'file')}</span>
+      <span class="hit-t"><strong>${highlight(d.title, words)}</strong><span class="hit-s">${highlight(snippet(d.body, words), words)}</span><span class="hit-w">${chMark(chMap[d.f.channel])}${esc(where)}</span></span></a>`;
+  };
   function viewSearch(q) {
     const { list, words } = search(q);
     const chName = channel === 'all' ? '' : `（只搜尋 ${chMap[channel].name}）`;
-    const item = (d) => {
-      const label = d.kind === 'step' ? `${stepNo(d.f, d.k)}. ${d.title}` : d.title;
-      const where = d.kind === 'step' ? `${esc(d.f.title)} › 第 ${d.k + 1} 個畫面` : d.kind === 'faq' ? `${esc(d.f.title)} › 常見問題` : `${esc(d.f.guide)} › 整個流程`;
-      return `<a class="r-item" href="${d.href}">${d.img ? `<span class="r-thumb"><img src="${esc(thumb(d.img))}" alt="" loading="lazy"></span>` : `<span class="r-thumb icon">${ic(d.kind === 'faq' ? 'chat' : 'file')}</span>`}
-        <span class="r-main"><div class="r-title">${highlight(label, words)}</div><div class="r-path">${chBadge(d.f.channel)}<span>${where}</span></div>
-        <div class="r-snip">${highlight(snippet(d.body, words), words)}</div></span></a>`;
-    };
-    return `<div class="wrap results"><h1>「${esc(q)}」的搜尋結果</h1>
-      <div class="hint">${list.length ? `找到 ${list.length} 個相關畫面或流程${chName}` : ''}</div>
-      ${list.length ? list.map(item).join('') : `<div class="empty"><div class="big">${ic('search')}</div>找不到相關內容${chName}。<br>換個說法試試看，例如：${QUICK.slice(0, 4).map((x) => `<a href="#/s/${encodeURIComponent(x)}">${esc(x)}</a>`).join('、')}${channel !== 'all' ? '<br><br><button class="btn" type="button" data-ch="all">改搜尋全部通路</button>' : ''}</div>`}
+    return `<div class="wrap results"><div class="home-h"><div><h1>「${esc(q)}」</h1><p class="sub">${list.length ? `找到 ${list.length} 個畫面、流程或問答${chName}` : ''}</p></div>${chSeg()}</div>
+      ${list.length ? `<div class="hits">${list.map((d) => hitHTML(d, words)).join('')}</div>` : `<div class="empty"><div class="big">${ic('search')}</div>找不到相關內容${chName}。<br>換個說法試試看，例如：${QUICK.slice(0, 4).map((x) => `<a href="#/s/${encodeURIComponent(x)}">${esc(x)}</a>`).join('、')}${channel !== 'all' ? '<br><br><button class="btn" type="button" data-ch="all">改搜尋全部通路</button>' : ''}</div>`}
       ${footer()}</div>`;
+  }
+
+  /* ---------- 搜尋面板：打字就出現答案，↑↓ 選、Enter 打開 ---------- */
+  let spotAt = 0;
+  function renderSpot() {
+    const v = $('#q').value.trim();
+    spotFor = v;
+    const el = $('#spot');
+    if (!v) {
+      const rec = recentFlows().slice(0, 5);
+      el.innerHTML = `<div class="toc-h">常查</div><div class="chips">${QUICK.map((q) => `<a href="#/s/${encodeURIComponent(q)}">${esc(q)}</a>`).join('')}</div>
+        ${rec.length ? `<div class="toc-h">最近看過</div>${rec.map((f) => `<a class="menu-i" href="${flowHref(f)}">${chMark(chMap[f.channel])}<span>${esc(f.title)}</span><small>${esc(f.steps.length ? `${f.steps.length} 步` : '')}</small></a>`).join('')}` : ''}`;
+      return;
+    }
+    const { list, words } = search(v);
+    spotAt = 0;
+    el.innerHTML = list.length
+      ? `<div class="hits" role="listbox" aria-label="搜尋結果">${list.slice(0, 7).map((d, k) => hitHTML(d, words, ` role="option" id="hit${k}" aria-selected="${k === 0}"`)).join('')}</div>
+        <a class="spot-all" href="#/s/${encodeURIComponent(v)}">看全部 ${list.length} 個結果${ic('chevR')}</a>`
+      : `<div class="spot-none">找不到「${esc(v)}」${channel === 'all' ? '，換個說法試試看' : `<button type="button" class="mini" data-ch="all">改搜尋全部通路</button>`}</div>`;
+    $('#q').setAttribute('aria-activedescendant', list.length ? 'hit0' : '');
+  }
+  let spotFor = null;
+  // 按 Enter 時，面板內容可能還停在上一個字：先補算，已經是最新的就保留目前選到的那一項
+  const renderSpot0 = () => { if (spotFor !== $('#q').value.trim()) renderSpot(); };
+  function openSpot(open) {
+    if (open) renderSpot();
+    $('#spot').hidden = !open;
+    $('#q').setAttribute('aria-expanded', String(open));
+    if (!open) $('#q').removeAttribute('aria-activedescendant');
+  }
+  function moveSpot(delta) {
+    const opts = [...document.querySelectorAll('#spot [role="option"]')];
+    if (!opts.length) return;
+    spotAt = (spotAt + delta + opts.length) % opts.length;
+    opts.forEach((o, k) => o.setAttribute('aria-selected', String(k === spotAt)));
+    opts[spotAt].scrollIntoView({ block: 'nearest' });
+    $('#q').setAttribute('aria-activedescendant', opts[spotAt].id);
   }
 
   /* ---------- 路由 ---------- */
   function parseRoute() {
     const parts = location.hash.replace(/^#\/?/, '').split('/').filter((x) => x !== '').map((x) => { try { return decodeURIComponent(x); } catch { return x; } });
     if (parts[0] === 'f') {
-      const f = findFlow(parts[1], parts[2]);
-      // 沒指定第幾步：照使用者上次選的檢視方式打開
-      if (f) return { view: 'flow', f, pos: parts[3] === 'all' ? 'all' : Number(parts[3]) || (mode === 'page' && f.steps.length ? 'all' : 1), sub: Number(parts[4]) || 0 };
-      const moved = redirectFlow(parts[1], parts[2]);
-      if (moved) { history.replaceState(null, '', flowHref(moved)); return { view: 'flow', f: moved, pos: mode === 'page' && moved.steps.length ? 'all' : 1, sub: 0 }; }
+      let f = findFlow(parts[1], parts[2]);
+      const moved = !f && redirectFlow(parts[1], parts[2]);
+      if (moved) { f = moved; parts.length = 3; history.replaceState(null, '', flowHref(f)); }
+      if (f) {
+        const n = f.steps.length;
+        const sub = Math.max((Number(parts[4]) || 0) - 1, -1);
+        if (parts[3] === 'faq' && f.faq.length) return { view: 'flow', f, tab: 'faq', sub };
+        if (!n) return { view: 'flow', f, tab: 'article', sub: -1 };
+        if (parts[3] === 'video' && f.videos?.length) return { view: 'flow', f, tab: 'video', sub: Math.min(Math.max(sub, 0), f.videos.length - 1) };
+        const at = Math.min(Math.max(Number(parts[3] === 'all' ? parts[4] : parts[3]) || 0, 0), n);
+        // 沒指定第幾步：照使用者上次選的檢視方式打開
+        if (parts[3] === 'all' || (!at && mode === 'page')) return { view: 'flow', f, tab: 'all', pos: at };
+        return { view: 'flow', f, tab: 'step', pos: at || 1 };
+      }
     }
     if (parts[0] === 'e') return { view: 'lookup', sel: Number(parts[1]) || 0, picked: parts.length > 1 };
     if (parts[0] === 's') return { view: 'search', q: parts.slice(1).join('/') };
     return { view: 'home' };
   }
 
-  let lastFlow = null;
+  const titleOf = (r) => (r.view === 'flow' ? (r.tab === 'step' ? `${stepTitle(r.f, r.pos - 1)}（${r.f.title} ${stepNo(r.f, r.pos - 1)}/${r.f.steps.at(-1).label || r.f.steps.length}）` : r.tab === 'faq' ? `${r.f.title}・常見問題` : r.f.title)
+    : r.view === 'lookup' ? '看畫面找問題' : r.view === 'search' ? `搜尋：${r.q}` : null);
+
+  let lastView = null;
   function render() {
     const r = parseRoute();
-    let html, title;
-    if (r.view === 'flow') { touchRecent(r.f); html = viewFlow(r.f, r.pos, r.sub); title = r.pos === 'all' || !r.f.steps.length ? r.f.title : `${r.f.title}（${stepNo(r.f, Math.min(r.pos, r.f.steps.length) - 1)}/${r.f.steps.at(-1).label || r.f.steps.length}）`; }
-    else if (r.view === 'lookup') { html = viewLookup(r.sel); title = '看畫面找問題'; }
-    else if (r.view === 'search') { html = viewSearch(r.q); title = `搜尋：${r.q}`; }
-    else { html = viewHome(); title = null; }
-    $('#app').innerHTML = html;
+    const old = $('.fl');
+    const sameFlow = r.view === 'flow' && old?.dataset.flow === r.f.id;
+    closeMenus();
+    if (r.view === 'flow') touchRecent(r.f);
+    document.body.dataset.view = r.view;
+
+    if (sameFlow && (old.dataset.tab === 'all') === (r.tab === 'all')) {
+      // 同一條流程換步驟：只換畫面與說明，目錄不重畫
+      if (r.tab !== 'all') {
+        $('#main').innerHTML = mainHTML(r.f, r);
+        $('#mbar').innerHTML = barHTML(r.f, r);
+        document.querySelectorAll('.mode-seg').forEach((el) => { el.outerHTML = modeSeg(r.f, r); });
+      }
+      old.dataset.tab = r.tab;
+      markToc(r.tab === 'step' || r.tab === 'all' ? r.pos : r.tab === 'video' ? `v${r.sub}` : r.tab);
+    } else {
+      $('#app').innerHTML = r.view === 'flow' ? viewFlow(r.f, r) : r.view === 'lookup' ? viewLookup(r.sel) : r.view === 'search' ? viewSearch(r.q) : viewHome();
+      if (r.view === 'flow' && r.tab !== 'all') centerToc();
+    }
+
+    const title = titleOf(r);
     document.title = title ? `${title}｜${D.site.title}` : D.site.title;
     document.querySelectorAll('.top-nav a').forEach((a) => a.classList.toggle('on', (a.dataset.nav === 'e' && r.view === 'lookup') || (a.dataset.nav === 'home' && r.view === 'home')));
     const q = $('#q');
     if (document.activeElement !== q) q.value = r.view === 'search' ? r.q : '';
     $('#q-clear').hidden = !q.value;
 
-    // 同一條流程換步驟：停在畫面的位置；換到別頁：回到頂端
-    const stepping = r.view === 'flow' && typeof r.pos === 'number';
-    if (stepping && lastFlow === r.f.id) {
-      const v = $('#viewer');
-      if (v && v.getBoundingClientRect().top < 0) v.scrollIntoView({ block: 'start' });
-    } else if (r.view === 'lookup' && r.picked && innerWidth <= 900) {
-      $('#e-detail')?.scrollIntoView({ block: 'start' });
-    } else window.scrollTo(0, 0);
-    lastFlow = stepping ? r.f.id : null;
+    // 捲動位置：換步驟回到畫面頂端（手機停在流程列，不會再看到頁首）；其他換頁回到最上面
+    if (r.view === 'flow' && r.tab === 'all' && r.pos) document.getElementById(`s${r.pos}`)?.scrollIntoView({ block: 'start' });
+    else if (sameFlow) { const top = $('.fl').offsetTop; if (scrollY > top) scrollTo(0, top); }
+    else if (r.view === 'lookup' && lastView === 'lookup' && r.picked) { if (innerWidth <= 900) $('#lk-d')?.scrollIntoView({ block: 'start' }); }
+    else scrollTo(0, 0);
+    if (r.view === 'flow' && r.tab === 'faq' && r.sub >= 0) document.getElementById(`q${r.sub + 1}`)?.scrollIntoView({ block: 'center' });
+    lastView = r.view;
 
-    const shot = $('#shot-img');
-    if (shot) { const done = () => shot.classList.add('ok'); if (shot.complete && shot.naturalWidth) done(); else shot.addEventListener('load', done, { once: true }); }
-    if (stepping && r.f.steps.length) {
-      const film = $('#film');
-      const on = film && film.querySelector('a.on');
-      if (on) film.scrollLeft = on.offsetLeft - film.clientWidth / 2 + on.clientWidth / 2;
-      // 先載入下一步的圖，按下一步時比較快
-      const nx = r.f.steps[Math.min(r.pos, r.f.steps.length - 1)]?.imgs[0];
-      if (nx) new Image().src = nx.src;
+    spyAt = null;
+    if (r.view === 'flow' && r.tab === 'all' && !r.pos) spyBoard();
+    if (r.view === 'flow' && r.tab === 'step') {
+      // 先載入前後一步的圖，換步驟時不用等
+      for (const k of [r.pos, r.pos - 2]) r.f.steps[k]?.imgs.forEach((im) => { new Image().src = im.src; });
     }
   }
+
+  function markToc(key) {
+    document.querySelectorAll('#toc .toc-i').forEach((a) => {
+      const on = a.dataset.toc === String(key);
+      a.classList.toggle('on', on);
+      if (on) a.setAttribute('aria-current', 'step'); else a.removeAttribute('aria-current');
+    });
+    centerToc();
+  }
+  // 目錄太長時（例如 40 步），讓目前這一步保持在看得到的位置；只捲目錄自己，不動整頁
+  function centerToc() {
+    const toc = $('#toc'), on = toc?.querySelector('.on');
+    if (!on) return;
+    const y = on.offsetTop - toc.offsetTop;
+    if (y < toc.scrollTop + 40 || y + on.offsetHeight > toc.scrollTop + toc.clientHeight - 40) toc.scrollTop = y - toc.clientHeight / 2;
+  }
+  // 整頁看：捲到哪一步，目錄就標到哪一步（第一個還沒完全捲過去的步驟）
+  let spyWait = 0;
+  let spyAt = null;
+  function spyBoard() {
+    spyWait = 0;
+    const cards = [...document.querySelectorAll('.bd')];
+    const line = innerHeight * 0.3;
+    const at = cards.find((el) => el.getBoundingClientRect().bottom > line) || cards.at(-1);
+    if (at && at.id !== spyAt) { spyAt = at.id; markToc(at.id.slice(1)); }
+  }
+  addEventListener('scroll', () => { if (!spyWait && $('.fl')?.dataset.tab === 'all') spyWait = setTimeout(spyBoard, 80); }, { passive: true });
 
   /* ---------- 互動 ---------- */
   function toast(msg) {
@@ -505,7 +594,7 @@
     clearTimeout(toast.timer);
     toast.timer = setTimeout(() => t.classList.remove('show'), 1600);
   }
-  async function copyText(text, msg = '已複製連結，可以直接傳給用戶') {
+  async function copyText(text, btn, msg = '已複製') {
     try { await navigator.clipboard.writeText(text); }
     catch {
       const ta = document.createElement('textarea');
@@ -513,93 +602,136 @@
       document.body.append(ta); ta.select(); document.execCommand('copy'); ta.remove();
     }
     toast(msg);
+    if (!btn?.isConnected || btn.classList.contains('done')) return;
+    const html = btn.innerHTML;
+    btn.classList.add('done');
+    btn.innerHTML = `${ic('check')}<span>已複製</span>`;
+    setTimeout(() => { btn.classList.remove('done'); btn.innerHTML = html; }, 1400);
   }
 
   let zoomTrigger = null;
-  function zoom(src, cap, trigger) {
-    zoomTrigger = trigger;
-    $('#lb-img').src = src;
-    $('#lb-cap').textContent = cap || '';
+  let gallery = [];
+  function zoom(trigger) {
+    if ($('#lightbox').hidden) { zoomTrigger = trigger; gallery = [...document.querySelectorAll('#app [data-zoom]')]; }
+    $('#lb-img').src = trigger.dataset.zoom;
+    $('#lb-img').alt = $('#lb-cap').textContent = trigger.dataset.cap || '';
     $('#lightbox').hidden = false;
+    $('#lightbox').dataset.at = gallery.indexOf(trigger);
+    document.querySelectorAll('.lb-nav').forEach((b) => { b.hidden = gallery.length < 2; });
     $('.lb-scroll').scrollTop = 0;
     document.body.style.overflow = 'hidden';
-    $('.lb-close').focus();
+    if (!$('#lightbox').contains(document.activeElement)) $('.lb-close').focus();
   }
+  const zoomBy = (d) => { if (gallery.length > 1) zoom(gallery[(Number($('#lightbox').dataset.at) + d + gallery.length) % gallery.length]); };
   function unzoom() {
     $('#lightbox').hidden = true;
     document.body.style.overflow = '';
-    if (zoomTrigger) zoomTrigger.focus();
+    zoomTrigger?.focus();
   }
 
-  // 實測影片：開在浮動視窗裡播放，關掉時清掉 iframe 才會停止播放
-  let videoTrigger = null;
-  function openVideo(id, name, trigger) {
-    videoTrigger = trigger;
-    const url = `https://www.youtube.com/shorts/${id}`;
-    $('#vs-frame').innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${esc(id)}?rel=0&playsinline=1&autoplay=1" title="${esc(name)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
-    $('#vs-title').textContent = name;
-    $('#vs-open').href = url;
-    $('#vs-copy').dataset.url = url;
-    $('#vsheet').hidden = false;
-    document.body.style.overflow = 'hidden';
-    $('#vsheet .lb-close').focus();
+  // 切換流程選單、手機步驟面板：同一時間只開一個
+  let menuTrigger = null;
+  function openMenu(btn) {
+    const f = parseRoute().f;
+    const m = $('#menu');
+    m.innerHTML = menuHTML(f);
+    m.hidden = false;
+    $('#scrim').hidden = false;
+    menuTrigger = btn;
+    if (innerWidth > 900) { const b = btn.getBoundingClientRect(); m.style.left = `${b.left - 8}px`; m.style.top = `${b.bottom + 6}px`; } else m.removeAttribute('style');
+    const on = m.querySelector('.on');
+    if (on) { m.scrollTop = on.offsetTop - m.clientHeight / 2; on.focus({ preventScroll: true }); }
   }
-  function closeVideo() {
-    $('#vsheet').hidden = true;
-    $('#vs-frame').innerHTML = '';
-    document.body.style.overflow = '';
-    if (videoTrigger) videoTrigger.focus();
+  function openSheet(btn) {
+    $('#side').classList.add('open');
+    $('#scrim').hidden = false;
+    menuTrigger = btn;
+    centerToc();
+    $('#toc .on')?.focus({ preventScroll: true });
+  }
+  const menusOpen = () => !$('#scrim').hidden;
+  function closeMenus(refocus) {
+    if (!menusOpen()) return;
+    $('#menu').hidden = true;
+    $('#scrim').hidden = true;
+    $('#side')?.classList.remove('open');
+    if (refocus) menuTrigger?.focus();
   }
 
   function step(delta) {
     const r = parseRoute();
-    if (r.view !== 'flow' || typeof r.pos !== 'number' || !r.f.steps.length) return;
+    if (r.view === 'lookup') {
+      const to = r.sel + delta;
+      if (to >= 0 && to < lookupsInCh().length) location.hash = `#/e/${to}`;
+      return;
+    }
+    if (r.view !== 'flow' || r.tab !== 'step') return;
     const to = r.pos + delta;
     if (to >= 1 && to <= r.f.steps.length) location.hash = flowHref(r.f, to);
   }
 
   document.addEventListener('click', (e) => {
-    const t = e.target.closest('[data-ch],[data-copy],[data-copystep],[data-copyall],[data-video],[data-jump],[data-mode],[data-zoom],[data-theme-set],.lb-close,#vs-copy,#q-clear');
+    if (!e.target.closest('#search')) openSpot(false);
+    const t = e.target.closest('[data-ch],[data-copy],[data-copystep],[data-copyall],[data-copyfaq],[data-copylookup],[data-copyarticle],[data-copyurl],[data-play],[data-mode],[data-zoom],[data-lb],[data-flowmenu],[data-sheet],.lb-close,#q-clear,#scrim,#theme-btn,#spot a,#menu a,#toc a');
     if (!t) return;
     const r = parseRoute();
-    if (t.dataset.mode) { mode = t.dataset.mode; store.set('uf.mode', mode); return; }   // 連結照常換頁，只記住偏好
-    if (t.dataset.jump) { e.preventDefault(); document.getElementById(t.dataset.jump)?.scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
-    if (t.dataset.copystep && r.view === 'flow') { copyText(stepText(r.f, Number(t.dataset.copystep)), '已複製這一步的說明，可以直接貼給用戶'); return; }
-    if (t.dataset.copyall && r.view === 'flow') { copyText(flowText(r.f), `已複製「${r.f.title}」全部 ${r.f.steps.length} 個步驟`); return; }
-    if (t.dataset.video) { openVideo(t.dataset.video, t.dataset.vname, t); return; }
-    if (t.id === 'vs-copy') { copyText(t.dataset.url, '已複製影片連結，可以直接傳給用戶'); return; }
-    if (t.closest('#vsheet') && t.classList.contains('lb-close')) { closeVideo(); return; }
-    if (t.dataset.themeSet) {
-      theme = t.dataset.themeSet;
-      store.set('uf.theme', theme);
-      applyTheme();
-      renderChannels();
-    } else if (t.dataset.ch) {
-      channel = t.dataset.ch;
+    const d = t.dataset;
+    if (d.mode) { mode = d.mode; store.set('uf.mode', mode); return; }   // 連結照常換頁，只記住偏好
+    if (t.id === 'scrim') { closeMenus(true); return; }
+    // 點到目前所在的那一項時網址不會變，不會觸發重畫，要自己收起來
+    if (t.matches('#spot a')) { openSpot(false); $('#q').blur(); return; }
+    if (t.matches('#menu a, #toc a')) { if (t.getAttribute('href') === location.hash) render(); closeMenus(); return; }
+    if (d.flowmenu) { if (menusOpen()) closeMenus(true); else openMenu(t); return; }
+    if (d.sheet) { openSheet(t); return; }
+    if (d.copystep) return void copyText(stepText(r.f, Number(d.copystep)), t, '已複製說明，可以直接貼給用戶');
+    if (d.copyall) return void copyText(flowText(r.f), t, `已複製「${r.f.title}」全部 ${r.f.steps.length} 個步驟`);
+    if (d.copyfaq) return void copyText(faqText(r.f.faq[Number(d.copyfaq)]), t, '已複製問答');
+    if (d.copyarticle) return void copyText(`【${r.f.title}】\n${blocksText(r.f.blocks)}`, t, `已複製「${r.f.title}」全文`);
+    if (d.copylookup) return void copyText(lookupText(lookupsInCh()[Number(d.copylookup)]), t, '已複製原因與處理方式');
+    if (d.copyurl) return void copyText(d.copyurl, t, '已複製影片連結');
+    if (d.copy) return void copyText(`${location.href.split('#')[0]}${d.copy}`, t, '已複製連結');
+    if (d.play) {
+      $('#vframe').innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${esc(d.play)}?rel=0&playsinline=1&autoplay=1" title="${esc(d.name)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
+      return;
+    }
+    if (d.ch) {
+      channel = d.ch;
       store.set('uf.channel', channel);
-      renderChannels();
+      if (t.closest('#spot')) { renderSpot(); $('#q').focus(); }
       render();
-    } else if (t.dataset.copy) copyText(`${location.href.split('#')[0]}${t.dataset.copy}`);
-    else if (t.dataset.zoom) zoom(t.dataset.zoom, t.dataset.cap, t);
-    else if (t.classList.contains('lb-close')) unzoom();
-    else if (t.id === 'q-clear') { $('#q').value = ''; $('#q-clear').hidden = true; $('#q').focus(); location.hash = '#/'; }
+      return;
+    }
+    if (d.lb) return void zoomBy(Number(d.lb));
+    if (d.zoom) return void zoom(t);
+    if (t.classList.contains('lb-close')) return void unzoom();
+    if (t.id === 'theme-btn') { theme = THEMES[(THEMES.findIndex(([id]) => id === theme) + 1) % THEMES.length][0]; store.set('uf.theme', theme); applyTheme(); toast(`外觀：${THEMES.find(([id]) => id === theme)[2]}`); return; }
+    if (t.id === 'q-clear') { $('#q').value = ''; t.hidden = true; $('#q').focus(); openSpot(true); }
   });
   $('#lightbox').addEventListener('click', (e) => { if (e.target.id === 'lightbox') unzoom(); });
-  $('#vsheet').addEventListener('click', (e) => { if (e.target.id === 'vsheet') closeVideo(); });
 
   document.addEventListener('keydown', (e) => {
-    if (!$('#lightbox').hidden) { if (e.key === 'Escape') unzoom(); return; }
-    if (!$('#vsheet').hidden) { if (e.key === 'Escape') closeVideo(); return; }
-    const typing = /INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName || '');
-    if (typing) { if (e.key === 'Escape') document.activeElement.blur(); return; }
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); $('#q').focus(); $('#q').select(); return; }
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    if (!$('#lightbox').hidden) {
+      if (e.key === 'Escape') unzoom();
+      else if (e.key === 'ArrowRight') zoomBy(1);
+      else if (e.key === 'ArrowLeft') zoomBy(-1);
+      return;
+    }
+    if (menusOpen()) { if (e.key === 'Escape') closeMenus(true); return; }
+    if (/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName || '')) return;
     if (e.key === '/') { e.preventDefault(); $('#q').focus(); }
     else if (e.key === 'ArrowRight') step(1);
     else if (e.key === 'ArrowLeft') step(-1);
+    else if (e.key.toLowerCase() === 'c') $('#main .strong, #lk-d .strong')?.click();
   });
 
-  // 手機：在畫面上左右滑動換步驟
+  // 長截圖捲動後，把「往下捲」的提示收起來（scroll 事件不會往上傳，所以用 capture）
+  document.addEventListener('scroll', (e) => { if (e.target.classList?.contains('ph-view')) e.target.parentElement.classList.toggle('moved', e.target.scrollTop > 8); }, { capture: true, passive: true });
+
+  // 手機：在畫面上左右滑動換步驟（一步有好幾張圖時，左右滑是看下一張）
   let touch = null;
-  document.addEventListener('touchstart', (e) => { touch = e.target.closest('#stage') ? { x: e.touches[0].clientX, y: e.touches[0].clientY } : null; }, { passive: true });
+  document.addEventListener('touchstart', (e) => { touch = e.target.closest('#stage:not([data-many])') ? { x: e.touches[0].clientX, y: e.touches[0].clientY } : null; }, { passive: true });
   document.addEventListener('touchend', (e) => {
     if (!touch) return;
     const dx = e.changedTouches[0].clientX - touch.x;
@@ -609,16 +741,27 @@
   });
 
   let timer = null;
+  $('#q').addEventListener('focus', () => openSpot(true));
   $('#q').addEventListener('input', () => {
     $('#q-clear').hidden = !$('#q').value;
     clearTimeout(timer);
-    timer = setTimeout(() => {
-      const v = $('#q').value.trim();
-      const h = v ? `#/s/${encodeURIComponent(v)}` : '#/';
-      if (parseRoute().view === 'search') { history.replaceState(null, '', h); render(); } else if (v) location.hash = h;
-    }, 180);
+    timer = setTimeout(() => openSpot(true), 90);
   });
-  $('#q').addEventListener('keydown', (e) => { if (e.key === 'Enter' && $('#q').value.trim()) location.hash = `#/s/${encodeURIComponent($('#q').value.trim())}`; });
+  $('#q').addEventListener('keydown', (e) => {
+    if (e.isComposing || e.keyCode === 229) return;   // 注音選字中的 Enter／方向鍵不處理
+    if (e.key === 'ArrowDown') { e.preventDefault(); moveSpot(1); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); moveSpot(-1); }
+    else if (e.key === 'Escape') { openSpot(false); $('#q').blur(); }
+    else if (e.key === 'Enter' && $('#q').value.trim()) {
+      clearTimeout(timer);
+      renderSpot0();
+      const hit = document.querySelectorAll('#spot [role="option"]')[spotAt];
+      location.hash = hit ? hit.getAttribute('href') : `#/s/${encodeURIComponent($('#q').value.trim())}`;
+      openSpot(false);
+      $('#q').blur();
+    }
+  });
+  $('#search').addEventListener('focusout', (e) => { if (e.relatedTarget && !$('#search').contains(e.relatedTarget)) openSpot(false); });
 
   /* ---------- 近期更新（比照 AI-Knowledge-Base 的公告膠囊） ----------
      公告由 scripts/build.mjs 在 Lark 內容有變動時自動比對產生，這裡只負責顯示。
@@ -637,7 +780,6 @@
     const unread = NOTICES.filter(isUnread).length;
     $('#notices-badge').hidden = !unread;
     $('#notices-badge').textContent = unread > 9 ? '9+' : String(unread);
-    $('#notices-chip').classList.toggle('has-unread', unread > 0);
     $('#notices-markall').hidden = !unread;
     $('#notices-sync').textContent = `資料更新於 ${fmtStamp(UPDATED_AT)}，內容有變動時才會更新這個時間。`;
     let lastDay = '';
@@ -670,22 +812,18 @@
   function applyTheme() {
     if (theme === 'auto') delete document.documentElement.dataset.theme;
     else document.documentElement.dataset.theme = theme;
-  }
-  function renderChannels() {
-    const tabs = [{ id: 'all', name: '全部' }, ...D.channels];
-    $('#channelbar').innerHTML = `<span class="label">通路</span>${tabs.map((c) => `<button type="button" class="ch-tab" data-ch="${c.id}" aria-pressed="${channel === c.id}">${c.color ? chMark(c) : ''}${esc(c.name)}</button>`).join('')}`
-      + `<div class="theme-seg" role="group" aria-label="外觀"><span class="label">外觀</span>${THEMES.map(([id, icon, name]) => `<button type="button" data-theme-set="${id}" aria-pressed="${theme === id}" title="${name}" aria-label="外觀：${name}">${ic(icon)}<span class="t">${name}</span></button>`).join('')}</div>`;
+    const [, icon, name] = THEMES.find(([id]) => id === theme) || THEMES[0];
+    $('#theme-btn').innerHTML = ic(icon);
+    $('#theme-btn').title = `外觀：${name}`;
+    $('#theme-btn').setAttribute('aria-label', `外觀：${name}，點一下切換`);
   }
 
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   if (/[?&]theme=(light|dark)/.test(location.search)) theme = location.search.match(/theme=(\w+)/)[1];
   applyTheme();
   $('#brand-title').textContent = D.site.title;
-  $('#brand-sub').textContent = D.site.subtitle || '';
-  if (D.site.banner) { $('#banner-text').textContent = D.site.banner; $('#banner').hidden = false; $('#banner-m').textContent = D.site.banner; $('#banner-m').hidden = false; }
-  $('#sync-text').textContent = `資料更新於 ${fmtStamp(UPDATED_AT)}`;
+  $('#notices-label').textContent = isNaN(UPDATED_AT) ? '近期更新' : `${fmtDay(UPDATED_AT)} 更新`;
   renderNotices();
-  renderChannels();
   $('#skip').addEventListener('click', (e) => { e.preventDefault(); $('#app').focus(); });
   window.addEventListener('hashchange', render);
   render();

@@ -23,13 +23,24 @@
     "ampgo-roaming/無法拔槍時"
   ],
 
-  "_screenLookup": "「看畫面找問題」要列出的畫面。steps 不寫＝整個段落的步驟都列出；寫了就只列這些步驟標題。",
+  "_screenLookup": "「看畫面找問題」要列出的畫面。steps 不寫＝整個段落的步驟都列出；寫了就只列這些步驟標題。focus＝縮圖要對準畫面的哪個高度（0 最上面、100 最下面，預設 40），讓提示文字露出來。",
   "screenLookup": [
     { "flow": "ampgo-roaming/錯誤畫面說明" },
-    { "flow": "ampgo-roaming/開始充電", "steps": ["QR Code 無法使用時", "充電樁沒有回應時"] },
-    { "flow": "ampgo-roaming/提高啟動充電成功率", "steps": ["【B02】有隨插即充"] },
-    { "flow": "ampgo-roaming/扣款失敗", "steps": ["付款明細顯示扣款失敗", "首頁出現待付款提示"] }
+    { "flow": "ampgo-roaming/開始充電", "steps": [{ "title": "QR Code 無法使用時", "focus": 100 }, { "title": "充電樁沒有回應時", "focus": 46 }] },
+    { "flow": "ampgo-roaming/提高啟動充電成功率", "steps": [{ "title": "【B02】有隨插即充", "focus": 92 }] },
+    { "flow": "ampgo-roaming/扣款失敗", "steps": [{ "title": "付款明細顯示扣款失敗", "focus": 44 }, { "title": "首頁出現待付款提示", "focus": 88 }] }
   ],
+
+  "_covers": "首頁卡片的封面用哪一步的截圖（教學 id/流程標題 → 步驟標題）。不寫就自動挑第一張其他流程沒用到的截圖。",
+  "covers": {
+    "ampgo-roaming/開始充電": "掃描 QR Code",
+    "ampgo-roaming/開通充電漫遊": "開通完成",
+    "ampgo-roaming/查看優惠": "查看票券細節",
+    "ampgo-roaming/AI 充電路徑規劃": "查看建議站點",
+    "ampgo-roaming/充電抽獎": "自動抽獎",
+    "ampgo-roaming/刪除帳號": "申請處理中",
+    "ampgo-roaming/提高啟動充電成功率": "【A02】先啟動後插槍"
+  },
 
   "_publicForbidden": "網站資料出現這些字就中止建置，避免內部資訊外流。",
   "publicForbidden": ["🔒", "對外禁止揭露", "後台", "den-biz", "marketing-admin", "DeNHub", "DenHub", "行銷活動總表", "判斷邏輯", "larksuite.com", "TBC"],
@@ -50,6 +61,7 @@
     ["全支付", "px pay", "pxpay", "全聯"],
     ["驗證碼", "otp", "簡訊"],
     ["抽獎", "轉盤", "免單"],
-    ["qr code", "qrcode", "掃碼", "掃描", "條碼"]
+    ["qr code", "qrcode", "掃碼", "掃描", "條碼"],
+    ["刪除帳號", "刪帳號", "刪帳", "註銷"]
   ]
 }

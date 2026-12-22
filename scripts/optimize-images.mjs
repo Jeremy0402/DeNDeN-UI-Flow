@@ -3,7 +3,8 @@
    整理 site/img 的截圖（只處理還沒整理過的 png / jpg）
    1. 內容完全一樣的圖片只留一張：images.json 裡的每個 token 都指到同一個檔案
    2. 轉成 WebP 並限制尺寸（一般截圖高度最多 1600px；超長截圖寬度最多 750px），原始 png / jpg 刪掉
-   3. 產生 site/thumbs 底下的 WebP 縮圖（最長邊 480px）
+   3. 看起來一樣、但檔案不同的截圖（同一個畫面用不同尺寸重複上傳）也只留最清楚的一張
+   4. 產生 site/thumbs 底下的 WebP 縮圖（寬 360px）
 
    需要 cwebp：macOS `brew install webp`；GitHub Actions 用 apt 安裝 webp。
    沒有 cwebp 時退回舊做法：圖片不轉檔，只用 sips / ImageMagick 做 jpg 縮圖。
@@ -89,7 +90,52 @@ if (cwebp) {
   }
 }
 
-/* 3. 縮圖 */
+/* 3. 看起來一樣的截圖：縮到同樣大小、切成小方格比平均顏色，每一格都幾乎相同才算同一張。
+   只差一行字或一個按鈕的畫面，那一格的差距會遠高於門檻（實測：同畫面最高約 5，不同畫面最低約 40），不會被併掉。 */
+const LOOK = { w: 300, h: 648, cell: 6, max: 8 };
+function webpSize(file) {
+  const b = Buffer.alloc(30);
+  const fd = fs.openSync(file, 'r');
+  fs.readSync(fd, b, 0, 30, 0);
+  fs.closeSync(fd);
+  const kind = b.toString('ascii', 12, 16);
+  if (kind === 'VP8X') return [1 + b.readUIntLE(24, 3), 1 + b.readUIntLE(27, 3)];
+  if (kind === 'VP8 ') return [b.readUInt16LE(26) & 0x3fff, b.readUInt16LE(28) & 0x3fff];
+  const v = b.readUInt32LE(21);
+  return [1 + (v & 0x3fff), 1 + ((v >> 14) & 0x3fff)];
+}
+function lookOf(file) {
+  const { w, h, cell } = LOOK;
+  const ppm = execFileSync('dwebp', ['-quiet', '-scale', String(w), String(h), '-ppm', file, '-o', '-'], { maxBuffer: 1 << 26 });
+  let at = 0;
+  for (let lines = 0; lines < 3; at++) if (ppm[at] === 10) lines++;
+  const cols = w / cell;
+  const grid = new Float32Array(cols * (h / cell) * 3);
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) for (let c = 0; c < 3; c++) {
+    grid[(Math.floor(y / cell) * cols + Math.floor(x / cell)) * 3 + c] += ppm[at + (y * w + x) * 3 + c] / (cell * cell);
+  }
+  return grid;
+}
+let alike = 0;
+if (has('dwebp')) {
+  // 解析度高的排前面，合併時留下最清楚的那張
+  const shots = [...new Set(Object.values(manifest).map((m) => m.file))]
+    .filter((f) => /\.webp$/i.test(f) && fs.existsSync(path.join(SITE, f)))
+    .map((file) => { const abs = path.join(SITE, file); const [w, h] = webpSize(abs); return { file, w, h, look: lookOf(abs) }; })
+    .sort((a, b) => b.w * b.h - a.w * a.h || a.file.localeCompare(b.file));
+  const kept = [];
+  for (const s of shots) {
+    const same = kept.find((k) => Math.abs(k.h / k.w - s.h / s.w) < 0.03 && k.look.every((v, i) => Math.abs(v - s.look[i]) <= LOOK.max));
+    if (!same) { kept.push(s); continue; }
+    const bytes = fs.statSync(path.join(SITE, same.file)).size;
+    for (const m of entriesFor(s.file)) { m.file = same.file; m.bytes = bytes; }
+    fs.rmSync(path.join(SITE, s.file));
+    for (const t of thumbsOf(s.file)) fs.rmSync(t, { force: true });
+    alike++;
+  }
+}
+
+/* 4. 縮圖 */
 const tool = cwebp ? 'cwebp' : has('sips') ? 'sips' : has('magick') ? 'magick' : has('convert') ? 'convert' : null;
 let thumbs = 0;
 for (const rel of fs.readdirSync(path.join(SITE, 'img'), { recursive: true }).filter((f) => /\.(png|jpe?g|webp)$/i.test(f) && !f.startsWith('brand')).map((f) => `img/${f}`)) {
@@ -110,6 +156,7 @@ fs.writeFileSync(MANIFEST, JSON.stringify(manifest, null, 1));
 const mb = (n) => `${(n / 1048576).toFixed(1)} MB`;
 console.log([
   dup && `合併 ${dup} 張重複圖片`,
+  alike && `合併 ${alike} 張看起來一樣的截圖`,
   converted && `轉成 WebP ${converted} 張（${mb(before)} → ${mb(after)}）`,
   thumbs && `新增 ${thumbs} 張縮圖（${tool}）`,
   !cwebp && '沒有 cwebp，圖片沒有轉檔（brew install webp）',
