@@ -229,7 +229,38 @@
     "XpbkdUZnQoxms0xKbmslqcU1gny",
     "QX9NdZgZaoHGhPxOxcPl0yV8gde",
     "GPadd00y9o2lI0xNcnPlCX1pgad",
-    "UpBodI2zRoi68ox8SvelhQQ8gIc",
+    "DutKdzbAWoDfJGxBJuDlxEMDgNg",
+    "MkGud1aeIoHBVOxoFGGlxdjGgse",
+    "PjQgdNwMeoZdlux3JXplvcZIgTf",
+    "KgEydYtL1o9L8vxaV5tlKpvQg3c",
+    "Af9ZdtAtxokW6lx6c5llAfmCgtg",
+    "Rz3cdBfc7olpsGxICnmlJYlFgHc",
+    "AStGdsQfSoKSocx4FqQlm6SmgQg",
+    "UdLpdW8YGop2wqxKoF7l38UCgXg",
+    "INRidOkonoI1FGxIFXvlGlZPgGf",
+    "V5nhdGXLTossW7xIftwlR9Bbgeg",
+    "JQCWdNM7AoiOkgx0rlPlDa4Sgle",
+    "GqFNdIjH7o9jC7x4iSTlCzCygGb",
+    "Y0LCdGDFIoOUG1x2eJjlVwlxgNg",
+    "QdVDdfIo2oBoARxsOqHlJo8Xgvd",
+    "B9tddribdoPzzExl37vld6S0gxg",
+    "FxcvdfGbCot77QxmAQBllCgKguf",
+    "JvfId49xloIyGExFpBDlk3OMgsb",
+    "UneydhuwpoxcGIxNXcElrvBDg1d",
+    "NCYpd7bEwoNYqvx8XJ8lAKgdgYf",
+    "Ueaed7lJIomSYVx5XHRlKn9VgtE",
+    "JVkEdlCe8oR00YxeEPfljLLRgww",
+    "KElldy9EhogfGuxqFx0lew8ZgRf",
+    "MY6QdIXeSoms4yxGLSnlirzCgNd",
+    "OQeRdZLBToG41Mxz3p5lHKifg5f",
+    "AnQRdKC0UohBJuxbjvDl7TR2g6b",
+    "XCV9dvh7JoPxgGxbxOil2HT9gkh",
+    "O0Vjd6ABqoizL3xN7W2lHrj0g0f",
+    "FGTjdfilRoZBFjxbTELlXZSRgvw",
+    "UcuUdq2mSodul6xHzZ1lbJxZgsO",
+    "ZUawdEtTGo5DYKxMAuQlYVaugMc",
+    "Ngl5duLjwoooszx3BhnlkrvQgLc",
+    "NpThd7yoGo5tH2xzWghlOzvngXe",
     "XDzEd7rz2ohCymxHdfClMNrfg5e",
     "VaFUdVFxJoyvULxZWpMlyMVfgAd",
     "Qbn2daUwpofasFxLQtqlL1rAg7b",
@@ -9945,7 +9976,2234 @@
     }
    ]
   },
-  "UpBodI2zRoi68ox8SvelhQQ8gIc": {
+  "DutKdzbAWoDfJGxBJuDlxEMDgNg": {
+   "type": "heading1",
+   "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
+   "children": [],
+   "runs": [
+    {
+     "s": "停車自動扣款"
+    }
+   ]
+  },
+  "MkGud1aeIoHBVOxoFGGlxdjGgse": {
+   "type": "text",
+   "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
+   "children": [],
+   "runs": [
+    {
+     "s": "前往 PARKING ONLINE 合作停車場，可使用車牌辨識入場、離場自動扣款，免取票卡。\n💡 停車自動扣款將隨新版 App 開放，開放時間以 AmpGO 官方公告為準。\n"
+    },
+    {
+     "s": "💡 以下畫面為示意圖，停車場、金額與日期皆為範例，實際內容以 App 顯示為準。"
+    }
+   ]
+  },
+  "PjQgdNwMeoZdlux3JXplvcZIgTf": {
+   "type": "heading2",
+   "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
+   "children": [],
+   "runs": [
+    {
+     "s": "開通停車自動扣款"
+    }
+   ]
+  },
+  "KgEydYtL1o9L8vxaV5tlKpvQg3c": {
+   "type": "text",
+   "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
+   "children": [],
+   "runs": [
+    {
+     "s": "開通前，需同意服務條款，並設定付款方式、發票載具與車牌。\n"
+    },
+    {
+     "s": "💡 也可以依序點擊【會員】>【停車・功能設定與訂單】，在【停車場】分頁完成開通。"
+    }
+   ]
+  },
+  "Af9ZdtAtxokW6lx6c5llAfmCgtg": {
+   "type": "grid",
+   "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
+   "children": [
+    "Llnrd4Ch6oIwxQxLW25lMkchgGe",
+    "FrJVdb6gOocb3vx0bWVldUTpgXc",
+    "HT3Ad67xOoYsadxYsuolCvuRgbh",
+    "D4lZdjWO1ohzrGxPNG1lRCuXgEd"
+   ]
+  },
+  "Llnrd4Ch6oIwxQxLW25lMkchgGe": {
+   "type": "grid_column",
+   "parent_id": "Af9ZdtAtxokW6lx6c5llAfmCgtg",
+   "children": [
+    "GDEodUf83oVBfVxEvRxllJaTgYc",
+    "D4efdtJzkoDhQZxGxMKlxNdjgqf"
+   ]
+  },
+  "GDEodUf83oVBfVxEvRxllJaTgYc": {
+   "type": "ordered",
+   "parent_id": "Llnrd4Ch6oIwxQxLW25lMkchgGe",
+   "children": [],
+   "runs": [
+    {
+     "s": "開始開通：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n點擊下方導覽列的【停車】，畫面會顯示開通步驟。\n"
+    },
+    {
+     "s": "點擊【下一步】即可開始。"
+    }
+   ],
+   "seq": "1"
+  },
+  "D4efdtJzkoDhQZxGxMKlxNdjgqf": {
+   "type": "image",
+   "parent_id": "Llnrd4Ch6oIwxQxLW25lMkchgGe",
+   "children": [],
+   "image": {
+    "token": "JElJbx2nRoWXLJxVcc5lvJQwgPh",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "FrJVdb6gOocb3vx0bWVldUTpgXc": {
+   "type": "grid_column",
+   "parent_id": "Af9ZdtAtxokW6lx6c5llAfmCgtg",
+   "children": [
+    "EcvudMYVPo1PEyxDn9blReQyg6c",
+    "L0zZdqDCZoMCOKxv6XDlcGMIghe"
+   ]
+  },
+  "EcvudMYVPo1PEyxDn9blReQyg6c": {
+   "type": "ordered",
+   "parent_id": "FrJVdb6gOocb3vx0bWVldUTpgXc",
+   "children": [],
+   "runs": [
+    {
+     "s": "同意條款：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n閱讀服務條款、隱私權政策與臺北市公有停車場使用條款。\n"
+    },
+    {
+     "s": "確認後點擊【以上皆已同意】。"
+    }
+   ],
+   "seq": "2"
+  },
+  "L0zZdqDCZoMCOKxv6XDlcGMIghe": {
+   "type": "image",
+   "parent_id": "FrJVdb6gOocb3vx0bWVldUTpgXc",
+   "children": [],
+   "image": {
+    "token": "NKIDbREn3ohNabxrd1MlaAiGgqe",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "HT3Ad67xOoYsadxYsuolCvuRgbh": {
+   "type": "grid_column",
+   "parent_id": "Af9ZdtAtxokW6lx6c5llAfmCgtg",
+   "children": [
+    "KXJ6dwri9oEaoWxutcblh9A3gpb",
+    "WxQEdvjZgooLTVxgA45lKC8Kg9g"
+   ]
+  },
+  "KXJ6dwri9oEaoWxutcblh9A3gpb": {
+   "type": "ordered",
+   "parent_id": "HT3Ad67xOoYsadxYsuolCvuRgbh",
+   "children": [],
+   "runs": [
+    {
+     "s": "設定付款方式：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n可綁定信用卡、簽帳金融卡，或選擇全支付。\n"
+    },
+    {
+     "s": "系統會優先以你勾選的方式扣款；無法使用時，會依畫面由上至下改用下一個已綁定的付款方式。"
+    }
+   ],
+   "seq": "3"
+  },
+  "WxQEdvjZgooLTVxgA45lKC8Kg9g": {
+   "type": "image",
+   "parent_id": "HT3Ad67xOoYsadxYsuolCvuRgbh",
+   "children": [],
+   "image": {
+    "token": "AxbKbTflOovUg7xoFjdlrUV4gKd",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "D4lZdjWO1ohzrGxPNG1lRCuXgEd": {
+   "type": "grid_column",
+   "parent_id": "Af9ZdtAtxokW6lx6c5llAfmCgtg",
+   "children": [
+    "WdpxdywCGoMYP6x6WQxlEBjkgwe",
+    "R3RudMdS7oDR30xMX5jlvYELgDe"
+   ]
+  },
+  "WdpxdywCGoMYP6x6WQxlEBjkgwe": {
+   "type": "ordered",
+   "parent_id": "D4lZdjWO1ohzrGxPNG1lRCuXgEd",
+   "children": [],
+   "runs": [
+    {
+     "s": "設定發票載具：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n可選擇會員載具、手機條碼載具或統編發票，填寫資料後點擊【儲存】。\n"
+    },
+    {
+     "s": "公有停車場屬政府規費，不會開立發票。"
+    }
+   ],
+   "seq": "4"
+  },
+  "R3RudMdS7oDR30xMX5jlvYELgDe": {
+   "type": "image",
+   "parent_id": "D4lZdjWO1ohzrGxPNG1lRCuXgEd",
+   "children": [],
+   "image": {
+    "token": "H3WSbWjIgoERz8xlRwYlsUpZgsg",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "Rz3cdBfc7olpsGxICnmlJYlFgHc": {
+   "type": "grid",
+   "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
+   "children": [
+    "STv8dOyaqostEPxyOAElFnIigdh",
+    "GKsFdmZaQogKCRxHRYelncm8gJf",
+    "B8SKdA12Soo34fxRprMlFCSTgdU",
+    "KJ4Pd9e6Jof42rxzxeYlUzw3gwb"
+   ]
+  },
+  "STv8dOyaqostEPxyOAElFnIigdh": {
+   "type": "grid_column",
+   "parent_id": "Rz3cdBfc7olpsGxICnmlJYlFgHc",
+   "children": [
+    "ZgeNdPtnjotjFLxdCOVl97JPgVe",
+    "EsfzdLNzkoZqtMxtn7AlwI3dgOd"
+   ]
+  },
+  "ZgeNdPtnjotjFLxdCOVl97JPgVe": {
+   "type": "ordered",
+   "parent_id": "STv8dOyaqostEPxyOAElFnIigdh",
+   "children": [],
+   "runs": [
+    {
+     "s": "設定車牌：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n輸入車牌號碼後，點擊【確認啟用】。\n"
+    },
+    {
+     "s": "啟用後，合作停車場的費用會由你的帳號支付，請確認你有權為此車輛支付停車費。"
+    }
+   ],
+   "seq": "5"
+  },
+  "EsfzdLNzkoZqtMxtn7AlwI3dgOd": {
+   "type": "image",
+   "parent_id": "STv8dOyaqostEPxyOAElFnIigdh",
+   "children": [],
+   "image": {
+    "token": "Xeo4b7xrWoLSLMxMwGalWMBIgIg",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "GKsFdmZaQogKCRxHRYelncm8gJf": {
+   "type": "grid_column",
+   "parent_id": "Rz3cdBfc7olpsGxICnmlJYlFgHc",
+   "children": [
+    "QpazdDsIFoGundx680KleZaHgme",
+    "GVmhd5Hu8octMJxeIVBlbDtdg2c"
+   ]
+  },
+  "QpazdDsIFoGundx680KleZaHgme": {
+   "type": "ordered",
+   "parent_id": "GKsFdmZaQogKCRxHRYelncm8gJf",
+   "children": [],
+   "runs": [
+    {
+     "s": "等待車牌同步：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n"
+    },
+    {
+     "s": "畫面顯示「車牌同步中」時，請稍候。"
+    }
+   ],
+   "seq": "6"
+  },
+  "GVmhd5Hu8octMJxeIVBlbDtdg2c": {
+   "type": "image",
+   "parent_id": "GKsFdmZaQogKCRxHRYelncm8gJf",
+   "children": [],
+   "image": {
+    "token": "LxTBbhq3xo6ewvxyPzBlQTSugdc",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "B8SKdA12Soo34fxRprMlFCSTgdU": {
+   "type": "grid_column",
+   "parent_id": "Rz3cdBfc7olpsGxICnmlJYlFgHc",
+   "children": [
+    "Zc2ZdrJ7voX9KJxP4QXld2o1gZf",
+    "OoqXdop6poLJsCxAoN0lyA1PgKe"
+   ]
+  },
+  "Zc2ZdrJ7voX9KJxP4QXld2o1gZf": {
+   "type": "ordered",
+   "parent_id": "B8SKdA12Soo34fxRprMlFCSTgdU",
+   "children": [],
+   "runs": [
+    {
+     "s": "開通完成：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n"
+    },
+    {
+     "s": "畫面顯示「已啟用停車自動扣款」，即表示開通完成。"
+    }
+   ],
+   "seq": "7"
+  },
+  "OoqXdop6poLJsCxAoN0lyA1PgKe": {
+   "type": "image",
+   "parent_id": "B8SKdA12Soo34fxRprMlFCSTgdU",
+   "children": [],
+   "image": {
+    "token": "V4S0bF8Azo052IxT6tRlDRbGgDh",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "KJ4Pd9e6Jof42rxzxeYlUzw3gwb": {
+   "type": "grid_column",
+   "parent_id": "Rz3cdBfc7olpsGxICnmlJYlFgHc",
+   "children": [
+    "UjAEdX3H3oteanxuuIzljarqgSd",
+    "LoPOdGHQDo8VDOxDesPlyThAgdf"
+   ]
+  },
+  "UjAEdX3H3oteanxuuIzljarqgSd": {
+   "type": "text",
+   "parent_id": "KJ4Pd9e6Jof42rxzxeYlUzw3gwb",
+   "children": [],
+   "runs": [
+    {
+     "s": "車牌無法啟用時：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n請核對車牌，需要更正時點擊【修改車牌】。\n"
+    },
+    {
+     "s": "車牌正確但仍無法啟用時，點擊【聯絡客服】。"
+    }
+   ]
+  },
+  "LoPOdGHQDo8VDOxDesPlyThAgdf": {
+   "type": "image",
+   "parent_id": "KJ4Pd9e6Jof42rxzxeYlUzw3gwb",
+   "children": [],
+   "image": {
+    "token": "ElqxbteW9od797xDLtXlS9sOgEb",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "AStGdsQfSoKSocx4FqQlm6SmgQg": {
+   "type": "heading2",
+   "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
+   "children": [],
+   "runs": [
+    {
+     "s": "找到合作停車場"
+    }
+   ]
+  },
+  "UdLpdW8YGop2wqxKoF7l38UCgXg": {
+   "type": "grid",
+   "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
+   "children": [
+    "YUlidukOxozHewxdwvRlAVO7gPe",
+    "FXuydm1NOophf4xLLGil39ktgad",
+    "WaZgdLUk5o6pXox4bisloPnGg9g",
+    "JsgJdK256oG45KxUyx6lg1BRg1g"
+   ]
+  },
+  "YUlidukOxozHewxdwvRlAVO7gPe": {
+   "type": "grid_column",
+   "parent_id": "UdLpdW8YGop2wqxKoF7l38UCgXg",
+   "children": [
+    "P2lodIRAqonYaQxVczWlBWLQgLd",
+    "ChXBd0rkAovQu4x6O8clm70xgRd"
+   ]
+  },
+  "P2lodIRAqonYaQxVczWlBWLQgLd": {
+   "type": "ordered",
+   "parent_id": "YUlidukOxozHewxdwvRlAVO7gPe",
+   "children": [],
+   "runs": [
+    {
+     "s": "進入停車地圖：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n點擊下方導覽列的【停車】，地圖會顯示附近停車場的費率與空位。\n"
+    },
+    {
+     "s": "帶有綠色圖示的停車場支援自動扣款，灰色圖示則不支援。"
+    }
+   ],
+   "seq": "1"
+  },
+  "ChXBd0rkAovQu4x6O8clm70xgRd": {
+   "type": "image",
+   "parent_id": "YUlidukOxozHewxdwvRlAVO7gPe",
+   "children": [],
+   "image": {
+    "token": "A6tbbDUcQoCR7lxYlCelkF3Bg1S",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "FXuydm1NOophf4xLLGil39ktgad": {
+   "type": "grid_column",
+   "parent_id": "UdLpdW8YGop2wqxKoF7l38UCgXg",
+   "children": [
+    "Dh1zdVmCtolsyPxTjiHlku5mg8Q",
+    "KSPwdQXNno1G4pxqm9MloFOvgSd"
+   ]
+  },
+  "Dh1zdVmCtolsyPxTjiHlku5mg8Q": {
+   "type": "ordered",
+   "parent_id": "FXuydm1NOophf4xLLGil39ktgad",
+   "children": [],
+   "runs": [
+    {
+     "s": "篩選停車場：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n點擊【篩選】，選擇「自動扣款」、「有空位」等條件後，點擊【確認篩選】。\n"
+    },
+    {
+     "s": "費率篩選僅供參考，實際費用以現場公告及離場時計費為準。"
+    }
+   ],
+   "seq": "2"
+  },
+  "KSPwdQXNno1G4pxqm9MloFOvgSd": {
+   "type": "image",
+   "parent_id": "FXuydm1NOophf4xLLGil39ktgad",
+   "children": [],
+   "image": {
+    "token": "UfWAbjuZook6iVx6mUrltb5TgSb",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "WaZgdLUk5o6pXox4bisloPnGg9g": {
+   "type": "grid_column",
+   "parent_id": "UdLpdW8YGop2wqxKoF7l38UCgXg",
+   "children": [
+    "LSvAdKDNRoAgstxybNwlb2orgWe",
+    "OqkZddWCsocVaGx6SUflz81Sg5e"
+   ]
+  },
+  "LSvAdKDNRoAgstxybNwlb2orgWe": {
+   "type": "ordered",
+   "parent_id": "WaZgdLUk5o6pXox4bisloPnGg9g",
+   "children": [],
+   "runs": [
+    {
+     "s": "搜尋停車場：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n點擊地圖上方的搜尋列，輸入停車場或地點名稱。\n"
+    },
+    {
+     "s": "搜尋結果會標示「支援自動扣款」或「不支援自動扣款」。"
+    }
+   ],
+   "seq": "3"
+  },
+  "OqkZddWCsocVaGx6SUflz81Sg5e": {
+   "type": "image",
+   "parent_id": "WaZgdLUk5o6pXox4bisloPnGg9g",
+   "children": [],
+   "image": {
+    "token": "WoWHb2KkNo54DJxeXnHlRvKqgtf",
+    "width": 1125,
+    "height": 2766
+   }
+  },
+  "JsgJdK256oG45KxUyx6lg1BRg1g": {
+   "type": "grid_column",
+   "parent_id": "UdLpdW8YGop2wqxKoF7l38UCgXg",
+   "children": [
+    "ETDvdrgMHoBtbRxqAh1lDNOmg4c",
+    "F4Q5djgjioTINuxNVZwl4RWagme",
+    "V23PduDXyoWa4HxFJxDl9d3FgDf"
+   ]
+  },
+  "ETDvdrgMHoBtbRxqAh1lDNOmg4c": {
+   "type": "ordered",
+   "parent_id": "JsgJdK256oG45KxUyx6lg1BRg1g",
+   "children": [],
+   "runs": [
+    {
+     "s": "查看停車場資訊：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n點擊地圖上的停車場，即可查看空位與費率；點擊【導航】可前往停車場。\n"
+    },
+    {
+     "s": "點擊資訊卡，可查看剩餘車位與各時段費率。"
+    }
+   ],
+   "seq": "4"
+  },
+  "F4Q5djgjioTINuxNVZwl4RWagme": {
+   "type": "image",
+   "parent_id": "JsgJdK256oG45KxUyx6lg1BRg1g",
+   "children": [],
+   "image": {
+    "token": "FubGbAbWPo7y4TxCC0QlxzdrgZf",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "V23PduDXyoWa4HxFJxDl9d3FgDf": {
+   "type": "image",
+   "parent_id": "JsgJdK256oG45KxUyx6lg1BRg1g",
+   "children": [],
+   "image": {
+    "token": "CV2gbKo18oQGpRx8ntnlXFmYghh",
+    "width": 1125,
+    "height": 1726
+   }
+  },
+  "INRidOkonoI1FGxIFXvlGlZPgGf": {
+   "type": "heading2",
+   "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
+   "children": [],
+   "runs": [
+    {
+     "s": "停車中與離場"
+    }
+   ]
+  },
+  "V5nhdGXLTossW7xIftwlR9Bbgeg": {
+   "type": "text",
+   "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
+   "children": [],
+   "runs": [
+    {
+     "s": "開通後，前往支援自動扣款的停車場，車牌辨識後即可入場。"
+    }
+   ]
+  },
+  "JQCWdNM7AoiOkgx0rlPlDa4Sgle": {
+   "type": "grid",
+   "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
+   "children": [
+    "WqX5dtdTvoeVz9xTE7BlrBh8g9e",
+    "PvGedzuopoAFjUxCmxVlCC0xgif",
+    "GPrzdht6hoJ4sqxwUEIlS3k7goe",
+    "AtEGdDzGHoJVwKxGGeTlsh2jgGd"
+   ]
+  },
+  "WqX5dtdTvoeVz9xTE7BlrBh8g9e": {
+   "type": "grid_column",
+   "parent_id": "JQCWdNM7AoiOkgx0rlPlDa4Sgle",
+   "children": [
+    "JYqrdeozloiG4fxcKfqlySdJgHf",
+    "M313dzAFVoio4dxTqTDlRAopg2e"
+   ]
+  },
+  "JYqrdeozloiG4fxcKfqlySdJgHf": {
+   "type": "ordered",
+   "parent_id": "WqX5dtdTvoeVz9xTE7BlrBh8g9e",
+   "children": [],
+   "runs": [
+    {
+     "s": "查看停車狀態：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n"
+    },
+    {
+     "s": "停車期間，停車地圖下方會顯示入場時間與已停時間，點擊【詳細狀態】即可查看。"
+    }
+   ],
+   "seq": "1"
+  },
+  "M313dzAFVoio4dxTqTDlRAopg2e": {
+   "type": "image",
+   "parent_id": "WqX5dtdTvoeVz9xTE7BlrBh8g9e",
+   "children": [],
+   "image": {
+    "token": "T95Tb5wA3oEEwUxb4SmlNIS9gDf",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "PvGedzuopoAFjUxCmxVlCC0xgif": {
+   "type": "grid_column",
+   "parent_id": "JQCWdNM7AoiOkgx0rlPlDa4Sgle",
+   "children": [
+    "GWYEdvbN8oPJg9xCbQllImKQgob",
+    "E5cmdTR65o5JnRxKlwXlzAtAgSh"
+   ]
+  },
+  "GWYEdvbN8oPJg9xCbQllImKQgob": {
+   "type": "ordered",
+   "parent_id": "PvGedzuopoAFjUxCmxVlCC0xgif",
+   "children": [],
+   "runs": [
+    {
+     "s": "停車中畫面：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n可查看已停時間、入場時間與停車費率表。\n"
+    },
+    {
+     "s": "點擊【返回停車地圖】即可回到地圖。"
+    }
+   ],
+   "seq": "2"
+  },
+  "E5cmdTR65o5JnRxKlwXlzAtAgSh": {
+   "type": "image",
+   "parent_id": "PvGedzuopoAFjUxCmxVlCC0xgif",
+   "children": [],
+   "image": {
+    "token": "RD4bbHFOLo7Ramxsn8QlNNHmgce",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "GPrzdht6hoJ4sqxwUEIlS3k7goe": {
+   "type": "grid_column",
+   "parent_id": "JQCWdNM7AoiOkgx0rlPlDa4Sgle",
+   "children": [
+    "Frard33sWo8UMExysf7leflkgXf",
+    "P3PQd3LbYoPs7dxCBXUlLxiMgDe"
+   ]
+  },
+  "Frard33sWo8UMExysf7leflkgXf": {
+   "type": "ordered",
+   "parent_id": "GPrzdht6hoJ4sqxwUEIlS3k7goe",
+   "children": [],
+   "runs": [
+    {
+     "s": "離場自動扣款：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n離場後，系統會以你設定的付款方式自動扣款。\n"
+    },
+    {
+     "s": "付款狀態顯示「付款處理中」時，請勿重複繳費。"
+    }
+   ],
+   "seq": "3"
+  },
+  "P3PQd3LbYoPs7dxCBXUlLxiMgDe": {
+   "type": "image",
+   "parent_id": "GPrzdht6hoJ4sqxwUEIlS3k7goe",
+   "children": [],
+   "image": {
+    "token": "Gv5QbmoXDoXYg0xU4B8ldfFBg7Z",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "AtEGdDzGHoJVwKxGGeTlsh2jgGd": {
+   "type": "grid_column",
+   "parent_id": "JQCWdNM7AoiOkgx0rlPlDa4Sgle",
+   "children": [
+    "Nrj6dh0fYo8JOgx6Ld7lrzuNg0f",
+    "DVsXdZ6cwoBbODxwWSqlUSASgzk"
+   ]
+  },
+  "Nrj6dh0fYo8JOgx6Ld7lrzuNg0f": {
+   "type": "text",
+   "parent_id": "AtEGdDzGHoJVwKxGGeTlsh2jgGd",
+   "children": [],
+   "runs": [
+    {
+     "s": "同時充電與停車時：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n"
+    },
+    {
+     "s": "找電地圖下方會同時顯示充電與停車狀態，左右滑動即可切換。（圖片待補）"
+    }
+   ]
+  },
+  "DVsXdZ6cwoBbODxwWSqlUSASgzk": {
+   "type": "text",
+   "parent_id": "AtEGdDzGHoJVwKxGGeTlsh2jgGd",
+   "children": [],
+   "runs": [
+    {
+     "s": ""
+    }
+   ]
+  },
+  "GqFNdIjH7o9jC7x4iSTlCzCygGb": {
+   "type": "heading2",
+   "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
+   "children": [],
+   "runs": [
+    {
+     "s": "查看停車訂單"
+    }
+   ]
+  },
+  "Y0LCdGDFIoOUG1x2eJjlVwlxgNg": {
+   "type": "text",
+   "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
+   "children": [],
+   "runs": [
+    {
+     "s": "離場後，你可以在【會員】查看每一筆停車紀錄與付款明細。"
+    }
+   ]
+  },
+  "QdVDdfIo2oBoARxsOqHlJo8Xgvd": {
+   "type": "grid",
+   "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
+   "children": [
+    "N07Nd1tmyoJWJMx2BShlslaagGd",
+    "RpHRdfsyXou2HDxHImalnrtogZb",
+    "TJjIdvxhMomFsXx2B5SlixOZggb",
+    "ZMEDdotrToMQMfxxc9Qli0Iagje"
+   ]
+  },
+  "N07Nd1tmyoJWJMx2BShlslaagGd": {
+   "type": "grid_column",
+   "parent_id": "QdVDdfIo2oBoARxsOqHlJo8Xgvd",
+   "children": [
+    "JgPMdSWpdoErYvxHsGcl5U5Jgfe",
+    "VI9zdgrnyocrJ4xseDVlMZQPgAc"
+   ]
+  },
+  "JgPMdSWpdoErYvxHsGcl5U5Jgfe": {
+   "type": "ordered",
+   "parent_id": "N07Nd1tmyoJWJMx2BShlslaagGd",
+   "children": [],
+   "runs": [
+    {
+     "s": "前往停車訂單：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n依序點擊【會員】>【停車・功能設定與訂單】。\n"
+    },
+    {
+     "s": "在【停車場】分頁，可查看「進行中訂單」與「一年內使用紀錄」。"
+    }
+   ],
+   "seq": "1"
+  },
+  "VI9zdgrnyocrJ4xseDVlMZQPgAc": {
+   "type": "image",
+   "parent_id": "N07Nd1tmyoJWJMx2BShlslaagGd",
+   "children": [],
+   "image": {
+    "token": "XvH5bf64UoWKOsx5QAblUpBcgRb",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "RpHRdfsyXou2HDxHImalnrtogZb": {
+   "type": "grid_column",
+   "parent_id": "QdVDdfIo2oBoARxsOqHlJo8Xgvd",
+   "children": [
+    "QvIcdi5n9owmlmx1iOZlTie4gZe",
+    "FYXbdw1jIoFQ8uxGvv4lxbvTgZf"
+   ]
+  },
+  "QvIcdi5n9owmlmx1iOZlTie4gZe": {
+   "type": "ordered",
+   "parent_id": "RpHRdfsyXou2HDxHImalnrtogZb",
+   "children": [],
+   "runs": [
+    {
+     "s": "查看付款明細：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n"
+    },
+    {
+     "s": "點擊訂單的【付款明細】，可查看停車時數、停車優惠折抵與實際付款金額。"
+    }
+   ],
+   "seq": "2"
+  },
+  "FYXbdw1jIoFQ8uxGvv4lxbvTgZf": {
+   "type": "image",
+   "parent_id": "RpHRdfsyXou2HDxHImalnrtogZb",
+   "children": [],
+   "image": {
+    "token": "W33mbEVAtouwC6xmpyqlznhWgPf",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "TJjIdvxhMomFsXx2B5SlixOZggb": {
+   "type": "grid_column",
+   "parent_id": "QdVDdfIo2oBoARxsOqHlJo8Xgvd",
+   "children": [
+    "QgcidGTYgoFvdExH66Alco7Bgzg",
+    "Bygyd3ftsoegYYxGLnalSzuHgrb"
+   ]
+  },
+  "QgcidGTYgoFvdExH66Alco7Bgzg": {
+   "type": "ordered",
+   "parent_id": "TJjIdvxhMomFsXx2B5SlixOZggb",
+   "children": [],
+   "runs": [
+    {
+     "s": "查看發票：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n發票開立後，「發票開立」欄位會顯示發票號碼。\n"
+    },
+    {
+     "s": "公有停車場屬政府規費，會顯示「政府規費免開」。"
+    }
+   ],
+   "seq": "3"
+  },
+  "Bygyd3ftsoegYYxGLnalSzuHgrb": {
+   "type": "image",
+   "parent_id": "TJjIdvxhMomFsXx2B5SlixOZggb",
+   "children": [],
+   "image": {
+    "token": "JHhubVu1eokVi2xBYm5laNWwg3f",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "ZMEDdotrToMQMfxxc9Qli0Iagje": {
+   "type": "grid_column",
+   "parent_id": "QdVDdfIo2oBoARxsOqHlJo8Xgvd",
+   "children": [
+    "DlHIdqhLnoYaJHxAzv2lfayKgWb",
+    "VfcVdvqO4oUNgWxBvUQlZx5DgSc",
+    "SZ3Vd9hNWoCoIExsfFHlB2gJgGh"
+   ]
+  },
+  "DlHIdqhLnoYaJHxAzv2lfayKgWb": {
+   "type": "text",
+   "parent_id": "ZMEDdotrToMQMfxxc9Qli0Iagje",
+   "children": [],
+   "runs": [
+    {
+     "s": "查看退款進度：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n退款申請受理後，付款狀態會顯示「退款處理中」。\n"
+    },
+    {
+     "s": "退款完成後會顯示「已退款」，並列出退款時間與金額。"
+    }
+   ]
+  },
+  "VfcVdvqO4oUNgWxBvUQlZx5DgSc": {
+   "type": "image",
+   "parent_id": "ZMEDdotrToMQMfxxc9Qli0Iagje",
+   "children": [],
+   "image": {
+    "token": "K2pmbLuTLosnZ2xKMR6l2yGAgfh",
+    "width": 1125,
+    "height": 2658
+   }
+  },
+  "SZ3Vd9hNWoCoIExsfFHlB2gJgGh": {
+   "type": "image",
+   "parent_id": "ZMEDdotrToMQMfxxc9Qli0Iagje",
+   "children": [],
+   "image": {
+    "token": "Wg98bcVNdomUGWxSSxAlfXrTgph",
+    "width": 1125,
+    "height": 2676
+   }
+  },
+  "B9tddribdoPzzExl37vld6S0gxg": {
+   "type": "heading2",
+   "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
+   "children": [],
+   "runs": [
+    {
+     "s": "停車費扣款失敗"
+    }
+   ]
+  },
+  "FxcvdfGbCot77QxmAQBllCgKguf": {
+   "type": "text",
+   "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
+   "children": [],
+   "runs": [
+    {
+     "s": "停車費扣款失敗時，自動扣款會暫停。\n"
+    },
+    {
+     "s": "完成補繳前，前往合作停車場請依現場指示繳費。"
+    }
+   ]
+  },
+  "JvfId49xloIyGExFpBDlk3OMgsb": {
+   "type": "grid",
+   "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
+   "children": [
+    "C6lsdwyeYoz8kGxExr6lzLBOgMh",
+    "HJk3dWE4ZogaN7x2nv0lNZ9jghg",
+    "KSjNdTTIyo02Czx51anlnhTTgUb",
+    "HFw5dGzmlokriMxneyglOscQgle"
+   ]
+  },
+  "C6lsdwyeYoz8kGxExr6lzLBOgMh": {
+   "type": "grid_column",
+   "parent_id": "JvfId49xloIyGExFpBDlk3OMgsb",
+   "children": [
+    "UpCZd1qxUoD5PBx8tHLlpEdlgbt",
+    "Iprgd2dUco8sIfxxwDmlWHeUgkY"
+   ]
+  },
+  "UpCZd1qxUoD5PBx8tHLlpEdlgbt": {
+   "type": "ordered",
+   "parent_id": "C6lsdwyeYoz8kGxExr6lzLBOgMh",
+   "children": [],
+   "runs": [
+    {
+     "s": "出現待繳提示：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n"
+    },
+    {
+     "s": "停車地圖與【會員】頁會顯示停車費待繳提醒，點擊【查看訂單】。"
+    }
+   ],
+   "seq": "1"
+  },
+  "Iprgd2dUco8sIfxxwDmlWHeUgkY": {
+   "type": "image",
+   "parent_id": "C6lsdwyeYoz8kGxExr6lzLBOgMh",
+   "children": [],
+   "image": {
+    "token": "SX4wbDrUYotT7KxgSailD0gLgAg",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "HJk3dWE4ZogaN7x2nv0lNZ9jghg": {
+   "type": "grid_column",
+   "parent_id": "JvfId49xloIyGExFpBDlk3OMgsb",
+   "children": [
+    "YS2LdBcamo1kmsxRAUclE90fgXY",
+    "N3BNdwPIHo6eQKxrHUul2JcZg7c"
+   ]
+  },
+  "YS2LdBcamo1kmsxRAUclE90fgXY": {
+   "type": "ordered",
+   "parent_id": "HJk3dWE4ZogaN7x2nv0lNZ9jghg",
+   "children": [],
+   "runs": [
+    {
+     "s": "前往待付款帳單：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n"
+    },
+    {
+     "s": "在「待付款帳單」點擊【補繳】。"
+    }
+   ],
+   "seq": "2"
+  },
+  "N3BNdwPIHo6eQKxrHUul2JcZg7c": {
+   "type": "image",
+   "parent_id": "HJk3dWE4ZogaN7x2nv0lNZ9jghg",
+   "children": [],
+   "image": {
+    "token": "DUg3bGhkzoUFBDxjKD5luYE9gXg",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "KSjNdTTIyo02Czx51anlnhTTgUb": {
+   "type": "grid_column",
+   "parent_id": "JvfId49xloIyGExFpBDlk3OMgsb",
+   "children": [
+    "Y66udjQXrocMCGxJwzYlR2ChgMb",
+    "HcGCdL1qboyEYQxRTuqlRlmIgpB"
+   ]
+  },
+  "Y66udjQXrocMCGxJwzYlR2ChgMb": {
+   "type": "ordered",
+   "parent_id": "KSjNdTTIyo02Czx51anlnhTTgUb",
+   "children": [],
+   "runs": [
+    {
+     "s": "確認付款方式：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n"
+    },
+    {
+     "s": "付款狀態顯示「扣款失敗」時，點擊【付款方式】，改用可正常扣款的付款方式。"
+    }
+   ],
+   "seq": "3"
+  },
+  "HcGCdL1qboyEYQxRTuqlRlmIgpB": {
+   "type": "image",
+   "parent_id": "KSjNdTTIyo02Czx51anlnhTTgUb",
+   "children": [],
+   "image": {
+    "token": "PfTPb7IloopraNxcP63ln0yIgxc",
+    "width": 1125,
+    "height": 2610
+   }
+  },
+  "HFw5dGzmlokriMxneyglOscQgle": {
+   "type": "grid_column",
+   "parent_id": "JvfId49xloIyGExFpBDlk3OMgsb",
+   "children": [
+    "Vc7NdCfyloDVylxWl4rl7n3Jgxe",
+    "PHk5dbQIto0R2fxhEFbl6dSugcG"
+   ]
+  },
+  "Vc7NdCfyloDVylxWl4rl7n3Jgxe": {
+   "type": "ordered",
+   "parent_id": "HFw5dGzmlokriMxneyglOscQgle",
+   "children": [],
+   "runs": [
+    {
+     "s": "完成補繳：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n"
+    },
+    {
+     "s": "補繳成功後，付款狀態會顯示「已付款」。"
+    }
+   ],
+   "seq": "4"
+  },
+  "PHk5dbQIto0R2fxhEFbl6dSugcG": {
+   "type": "image",
+   "parent_id": "HFw5dGzmlokriMxneyglOscQgle",
+   "children": [],
+   "image": {
+    "token": "YyS4becnpolcsQxqc9dl9nYCgyb",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "UneydhuwpoxcGIxNXcElrvBDg1d": {
+   "type": "grid",
+   "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
+   "children": [
+    "SCtNdBcYWoRd6nxhZ5rlll2Gghn",
+    "Qpgld6bZloeEdbxYz7YlwNCcg5b",
+    "BkDOd1MxYoDFpWx3SXmlfY9VgLf",
+    "AuxjdsUc0oS17IxodwllIy2Lgth"
+   ]
+  },
+  "SCtNdBcYWoRd6nxhZ5rlll2Gghn": {
+   "type": "grid_column",
+   "parent_id": "UneydhuwpoxcGIxNXcElrvBDg1d",
+   "children": [
+    "OhjXdKkybohKnMxSf2Gl8tRTgKV",
+    "S5lgdRojlonk3jxyp6KlHkAvgYb",
+    "OdmadLVABofR8lxMtBElIUqSgwh"
+   ]
+  },
+  "OhjXdKkybohKnMxSf2Gl8tRTgKV": {
+   "type": "ordered",
+   "parent_id": "SCtNdBcYWoRd6nxhZ5rlll2Gghn",
+   "children": [],
+   "runs": [
+    {
+     "s": "恢復自動扣款：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n所有待付款帳單繳清後，系統會自動恢復自動扣款。\n"
+    },
+    {
+     "s": "恢復期間會顯示「正在恢復自動扣款中」，完成後顯示「已啟用」。"
+    }
+   ],
+   "seq": "5"
+  },
+  "S5lgdRojlonk3jxyp6KlHkAvgYb": {
+   "type": "image",
+   "parent_id": "SCtNdBcYWoRd6nxhZ5rlll2Gghn",
+   "children": [],
+   "image": {
+    "token": "Y9O5baP6tos0kDxPeALl22Ywgdb",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "OdmadLVABofR8lxMtBElIUqSgwh": {
+   "type": "image",
+   "parent_id": "SCtNdBcYWoRd6nxhZ5rlll2Gghn",
+   "children": [],
+   "image": {
+    "token": "FMFVbPoCcowiz7xl1v5l9QqXg18",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "Qpgld6bZloeEdbxYz7YlwNCcg5b": {
+   "type": "grid_column",
+   "parent_id": "UneydhuwpoxcGIxNXcElrvBDg1d",
+   "children": [
+    "EnKwdK1YJofkCJxzmiWluCungsb",
+    "DEKZdkKzlooVAxxookolZFDjgGh"
+   ]
+  },
+  "EnKwdK1YJofkCJxzmiWluCungsb": {
+   "type": "text",
+   "parent_id": "Qpgld6bZloeEdbxYz7YlwNCcg5b",
+   "children": [],
+   "runs": [
+    {
+     "s": "恢復失敗時：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n"
+    },
+    {
+     "s": "畫面顯示「自動扣款恢復失敗」時，點擊【重試】。"
+    }
+   ]
+  },
+  "DEKZdkKzlooVAxxookolZFDjgGh": {
+   "type": "image",
+   "parent_id": "Qpgld6bZloeEdbxYz7YlwNCcg5b",
+   "children": [],
+   "image": {
+    "token": "UXqwbZVnsooor3xzlYJlQFprgKc",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "BkDOd1MxYoDFpWx3SXmlfY9VgLf": {
+   "type": "grid_column",
+   "parent_id": "UneydhuwpoxcGIxNXcElrvBDg1d",
+   "children": [
+    "B4rKdL3wdolisNxrc7llNenKgLf",
+    "UliZd7S7HomoFDxvtIylwSjigUh"
+   ]
+  },
+  "B4rKdL3wdolisNxrc7llNenKgLf": {
+   "type": "text",
+   "parent_id": "BkDOd1MxYoDFpWx3SXmlfY9VgLf",
+   "children": [],
+   "runs": [
+    {
+     "s": "付款方式失效時：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n"
+    },
+    {
+     "s": "畫面顯示「付款方式已失效」時，點擊【重新設定】。"
+    }
+   ]
+  },
+  "UliZd7S7HomoFDxvtIylwSjigUh": {
+   "type": "image",
+   "parent_id": "BkDOd1MxYoDFpWx3SXmlfY9VgLf",
+   "children": [],
+   "image": {
+    "token": "QDTTbzhRzoKGPLx5INRlcNrigZd",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "AuxjdsUc0oS17IxodwllIy2Lgth": {
+   "type": "grid_column",
+   "parent_id": "UneydhuwpoxcGIxNXcElrvBDg1d",
+   "children": [
+    "HQD2dshNAokOQnxHNmWlOLlugAb",
+    "KiAidzrdVoCj9rxzvP4l8ED0gFb"
+   ]
+  },
+  "HQD2dshNAokOQnxHNmWlOLlugAb": {
+   "type": "text",
+   "parent_id": "AuxjdsUc0oS17IxodwllIy2Lgth",
+   "children": [],
+   "runs": [
+    {
+     "s": "連續補繳失敗時：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n"
+    },
+    {
+     "s": "連續補繳失敗 2 次後，點擊【聯絡客服】，我們會協助你處理。"
+    }
+   ]
+  },
+  "KiAidzrdVoCj9rxzvP4l8ED0gFb": {
+   "type": "image",
+   "parent_id": "AuxjdsUc0oS17IxodwllIy2Lgth",
+   "children": [],
+   "image": {
+    "token": "SWVbbekNFohXrbxK0DilP6vng6c",
+    "width": 1125,
+    "height": 2640
+   }
+  },
+  "NCYpd7bEwoNYqvx8XJ8lAKgdgYf": {
+   "type": "text",
+   "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
+   "children": [],
+   "runs": [
+    {
+     "s": "💡 若你原先已關閉自動扣款，繳清後會維持關閉。"
+    }
+   ]
+  },
+  "Ueaed7lJIomSYVx5XHRlKn9VgtE": {
+   "type": "heading2",
+   "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
+   "children": [],
+   "runs": [
+    {
+     "s": "更換車牌"
+    }
+   ]
+  },
+  "JVkEdlCe8oR00YxeEPfljLLRgww": {
+   "type": "text",
+   "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
+   "children": [],
+   "runs": [
+    {
+     "s": "💡 也可以在【停車場】分頁點擊已綁定的車牌，直接前往修改。"
+    }
+   ]
+  },
+  "KElldy9EhogfGuxqFx0lew8ZgRf": {
+   "type": "grid",
+   "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
+   "children": [
+    "X5UJdo63goIQYZxGxyUl3pP6gjg",
+    "L5vkdJqiYo9ndjxyrszliEymgoh",
+    "Z189dvADqo3BNrx2bEVlXYu3gUe",
+    "Ui9edJ8nzo3vjCxH0hulRv1Rgdc"
+   ]
+  },
+  "X5UJdo63goIQYZxGxyUl3pP6gjg": {
+   "type": "grid_column",
+   "parent_id": "KElldy9EhogfGuxqFx0lew8ZgRf",
+   "children": [
+    "PDbidDXhmo54GgxzUbmlWLVcgNf",
+    "Eyh2drWXUorDAkxcfrllovwKg6c"
+   ]
+  },
+  "PDbidDXhmo54GgxzUbmlWLVcgNf": {
+   "type": "ordered",
+   "parent_id": "X5UJdo63goIQYZxGxyUl3pP6gjg",
+   "children": [],
+   "runs": [
+    {
+     "s": "前往車輛資訊：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n依序點擊【會員】>【車輛資訊】。\n"
+    },
+    {
+     "s": "點擊車輛卡片右上角的編輯圖示，再點擊【編輯資訊】。"
+    }
+   ],
+   "seq": "1"
+  },
+  "Eyh2drWXUorDAkxcfrllovwKg6c": {
+   "type": "image",
+   "parent_id": "X5UJdo63goIQYZxGxyUl3pP6gjg",
+   "children": [],
+   "image": {
+    "token": "RknGbPLeWoAgmQxpWO7lNpZHgac",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "L5vkdJqiYo9ndjxyrszliEymgoh": {
+   "type": "grid_column",
+   "parent_id": "KElldy9EhogfGuxqFx0lew8ZgRf",
+   "children": [
+    "DAqDdzesAowUYfxedk6lkurpgOb",
+    "XJ3Wd173tolDsdxGP3klRYIOgEd"
+   ]
+  },
+  "DAqDdzesAowUYfxedk6lkurpgOb": {
+   "type": "ordered",
+   "parent_id": "L5vkdJqiYo9ndjxyrszliEymgoh",
+   "children": [],
+   "runs": [
+    {
+     "s": "修改車牌：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n"
+    },
+    {
+     "s": "輸入新的車牌號碼後，點擊【儲存】。"
+    }
+   ],
+   "seq": "2"
+  },
+  "XJ3Wd173tolDsdxGP3klRYIOgEd": {
+   "type": "image",
+   "parent_id": "L5vkdJqiYo9ndjxyrszliEymgoh",
+   "children": [],
+   "image": {
+    "token": "DdDgbvNCloeHgrx1tf6lu2ozggg",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "Z189dvADqo3BNrx2bEVlXYu3gUe": {
+   "type": "grid_column",
+   "parent_id": "KElldy9EhogfGuxqFx0lew8ZgRf",
+   "children": [
+    "TF9hdn7M9oQtw3x1hTnlTKF2g3c",
+    "FLZMdO91soM2Zzxy4FZll7ILgwc"
+   ]
+  },
+  "TF9hdn7M9oQtw3x1hTnlTKF2g3c": {
+   "type": "ordered",
+   "parent_id": "Z189dvADqo3BNrx2bEVlXYu3gUe",
+   "children": [],
+   "runs": [
+    {
+     "s": "確認更換：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n核對車牌無誤後，點擊【確認換牌】。\n"
+    },
+    {
+     "s": "需要修改時，點擊【返回修改】。"
+    }
+   ],
+   "seq": "3"
+  },
+  "FLZMdO91soM2Zzxy4FZll7ILgwc": {
+   "type": "image",
+   "parent_id": "Z189dvADqo3BNrx2bEVlXYu3gUe",
+   "children": [],
+   "image": {
+    "token": "Vyr6bLWcLoPvpVxVGExljItVgwd",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "Ui9edJ8nzo3vjCxH0hulRv1Rgdc": {
+   "type": "grid_column",
+   "parent_id": "KElldy9EhogfGuxqFx0lew8ZgRf",
+   "children": [
+    "OtCId6eHIo2dGfxzEB1lxxfkgZd",
+    "DqODdUroco6RQFxhUwXlaoBzgNa"
+   ]
+  },
+  "OtCId6eHIo2dGfxzEB1lxxfkgZd": {
+   "type": "ordered",
+   "parent_id": "Ui9edJ8nzo3vjCxH0hulRv1Rgdc",
+   "children": [],
+   "runs": [
+    {
+     "s": "更換完成：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n畫面會顯示「車輛資訊儲存成功」。\n"
+    },
+    {
+     "s": "自動扣款會維持換牌前的狀態。"
+    }
+   ],
+   "seq": "4"
+  },
+  "DqODdUroco6RQFxhUwXlaoBzgNa": {
+   "type": "image",
+   "parent_id": "Ui9edJ8nzo3vjCxH0hulRv1Rgdc",
+   "children": [],
+   "image": {
+    "token": "Vm2Hb35yGonalJxXNQWlLtGRgma",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "MY6QdIXeSoms4yxGLSnlirzCgNd": {
+   "type": "grid",
+   "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
+   "children": [
+    "QFIGdzxh5oNUGSxPQFUloZNGgSe",
+    "XGMadahIFoOciVxUGHelLWBLg6e",
+    "SxfIdE9JMoLhlsxrpgPllvgZgXc",
+    "DwcXdviKdoZYX7xM8kMlepmXgKg"
+   ]
+  },
+  "QFIGdzxh5oNUGSxPQFUloZNGgSe": {
+   "type": "grid_column",
+   "parent_id": "MY6QdIXeSoms4yxGLSnlirzCgNd",
+   "children": [
+    "QCI2dicqNoiMmExyJijlBIzuguf",
+    "XvC1dA4TboToCmxdOMdlr85hg8b"
+   ]
+  },
+  "QCI2dicqNoiMmExyJijlBIzuguf": {
+   "type": "text",
+   "parent_id": "QFIGdzxh5oNUGSxPQFUloZNGgSe",
+   "children": [],
+   "runs": [
+    {
+     "s": "換牌失敗（原車牌仍有效）：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n新車牌未能更換，原車牌仍會自動扣款。\n"
+    },
+    {
+     "s": "點擊【重新換牌】，或點擊【聯絡客服】。"
+    }
+   ]
+  },
+  "XvC1dA4TboToCmxdOMdlr85hg8b": {
+   "type": "image",
+   "parent_id": "QFIGdzxh5oNUGSxPQFUloZNGgSe",
+   "children": [],
+   "image": {
+    "token": "CwPyblh0JojhOHxPBdalcrcfg8b",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "XGMadahIFoOciVxUGHelLWBLg6e": {
+   "type": "grid_column",
+   "parent_id": "MY6QdIXeSoms4yxGLSnlirzCgNd",
+   "children": [
+    "XO5sdZAdpod4IFxA05vlwEepg4e",
+    "YYcRdXOzjoNtJHxCbYzlMMVag2d"
+   ]
+  },
+  "XO5sdZAdpod4IFxA05vlwEepg4e": {
+   "type": "text",
+   "parent_id": "XGMadahIFoOciVxUGHelLWBLg6e",
+   "children": [],
+   "runs": [
+    {
+     "s": "換牌失敗（自動扣款已暫停）：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n原車牌已移除，但新車牌尚未啟用。\n"
+    },
+    {
+     "s": "點擊【重新設定車牌】，或點擊【聯絡客服】。"
+    }
+   ]
+  },
+  "YYcRdXOzjoNtJHxCbYzlMMVag2d": {
+   "type": "image",
+   "parent_id": "XGMadahIFoOciVxUGHelLWBLg6e",
+   "children": [],
+   "image": {
+    "token": "Mf5WbniZNocz26x5PSqlZgMagwY",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "SxfIdE9JMoLhlsxrpgPllvgZgXc": {
+   "type": "grid_column",
+   "parent_id": "MY6QdIXeSoms4yxGLSnlirzCgNd",
+   "children": [
+    "CrLZd0txRo0RCkxgPXflWoJigxd"
+   ]
+  },
+  "CrLZd0txRo0RCkxgPXflWoJigxd": {
+   "type": "text",
+   "parent_id": "SxfIdE9JMoLhlsxrpgPllvgZgXc",
+   "children": [],
+   "runs": [
+    {
+     "s": ""
+    }
+   ]
+  },
+  "DwcXdviKdoZYX7xM8kMlepmXgKg": {
+   "type": "grid_column",
+   "parent_id": "MY6QdIXeSoms4yxGLSnlirzCgNd",
+   "children": [
+    "WwnOd20OUomEFLxN8yFl70Wegqg"
+   ]
+  },
+  "WwnOd20OUomEFLxN8yFl70Wegqg": {
+   "type": "text",
+   "parent_id": "DwcXdviKdoZYX7xM8kMlepmXgKg",
+   "children": [],
+   "runs": [
+    {
+     "s": ""
+    }
+   ]
+  },
+  "OQeRdZLBToG41Mxz3p5lHKifg5f": {
+   "type": "heading2",
+   "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
+   "children": [],
+   "runs": [
+    {
+     "s": "關閉停車自動扣款"
+    }
+   ]
+  },
+  "AnQRdKC0UohBJuxbjvDl7TR2g6b": {
+   "type": "text",
+   "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
+   "children": [],
+   "runs": [
+    {
+     "s": "關閉後，停車費不再自動扣款，停車時請依現場指示繳費。"
+    }
+   ]
+  },
+  "XCV9dvh7JoPxgGxbxOil2HT9gkh": {
+   "type": "grid",
+   "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
+   "children": [
+    "TfMpdzFzOo5zHsxjCKzlqN6fgYc",
+    "VPLrd6eUDoK9aAxVtvcl9TGTgKg",
+    "RMV9dOviPosPGnxqnAvlXepwgSh",
+    "MfSXdxvgRosCY2xY8q3l993ngOb"
+   ]
+  },
+  "TfMpdzFzOo5zHsxjCKzlqN6fgYc": {
+   "type": "grid_column",
+   "parent_id": "XCV9dvh7JoPxgGxbxOil2HT9gkh",
+   "children": [
+    "QRQydkkvAok936xMI4Sla9migBg",
+    "RvQ7dDapPofFp8xHBqvlgtOigKg"
+   ]
+  },
+  "QRQydkkvAok936xMI4Sla9migBg": {
+   "type": "ordered",
+   "parent_id": "TfMpdzFzOo5zHsxjCKzlqN6fgYc",
+   "children": [],
+   "runs": [
+    {
+     "s": "前往停車設定：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n依序點擊【會員】>【停車・功能設定與訂單】。\n"
+    },
+    {
+     "s": "在【停車場】分頁，點擊右側的啟用狀態。"
+    }
+   ],
+   "seq": "1"
+  },
+  "RvQ7dDapPofFp8xHBqvlgtOigKg": {
+   "type": "image",
+   "parent_id": "TfMpdzFzOo5zHsxjCKzlqN6fgYc",
+   "children": [],
+   "image": {
+    "token": "XOVUbWlmloGWhfxXMfVlIffJg0e",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "VPLrd6eUDoK9aAxVtvcl9TGTgKg": {
+   "type": "grid_column",
+   "parent_id": "XCV9dvh7JoPxgGxbxOil2HT9gkh",
+   "children": [
+    "NH6ZdTenFojYHLxJED1lhVHcgIY",
+    "IQQIddCypoFASlx1icGlvIkhgxo"
+   ]
+  },
+  "NH6ZdTenFojYHLxJED1lhVHcgIY": {
+   "type": "ordered",
+   "parent_id": "VPLrd6eUDoK9aAxVtvcl9TGTgKg",
+   "children": [],
+   "runs": [
+    {
+     "s": "確認關閉：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n"
+    },
+    {
+     "s": "在確認視窗點擊【確認關閉】。"
+    }
+   ],
+   "seq": "2"
+  },
+  "IQQIddCypoFASlx1icGlvIkhgxo": {
+   "type": "image",
+   "parent_id": "VPLrd6eUDoK9aAxVtvcl9TGTgKg",
+   "children": [],
+   "image": {
+    "token": "C6MPbnZWMoIHidxthTQlOYhcgzc",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "RMV9dOviPosPGnxqnAvlXepwgSh": {
+   "type": "grid_column",
+   "parent_id": "XCV9dvh7JoPxgGxbxOil2HT9gkh",
+   "children": [
+    "EFK0dHoQ7oc7NRx0xBnlRRIkgke",
+    "WRzFdRfKJocFYSxLmfXlzBTUg1e"
+   ]
+  },
+  "EFK0dHoQ7oc7NRx0xBnlRRIkgke": {
+   "type": "ordered",
+   "parent_id": "RMV9dOviPosPGnxqnAvlXepwgSh",
+   "children": [],
+   "runs": [
+    {
+     "s": "等待關閉：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n"
+    },
+    {
+     "s": "畫面顯示「關閉中」時，仍可能自動扣款，請等待結果確認。"
+    }
+   ],
+   "seq": "3"
+  },
+  "WRzFdRfKJocFYSxLmfXlzBTUg1e": {
+   "type": "image",
+   "parent_id": "RMV9dOviPosPGnxqnAvlXepwgSh",
+   "children": [],
+   "image": {
+    "token": "LsgKbAPA6ozBLwxatggl9UeygOe",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "MfSXdxvgRosCY2xY8q3l993ngOb": {
+   "type": "grid_column",
+   "parent_id": "XCV9dvh7JoPxgGxbxOil2HT9gkh",
+   "children": [
+    "I0vLdW6vdoWt5wx1jAglgFwVgrg",
+    "Vo6bdyIckoR9Qdxspx5lsIc3gvb"
+   ]
+  },
+  "I0vLdW6vdoWt5wx1jAglgFwVgrg": {
+   "type": "ordered",
+   "parent_id": "MfSXdxvgRosCY2xY8q3l993ngOb",
+   "children": [],
+   "runs": [
+    {
+     "s": "完成關閉：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n"
+    },
+    {
+     "s": "狀態會顯示為「已停用」。"
+    }
+   ],
+   "seq": "4"
+  },
+  "Vo6bdyIckoR9Qdxspx5lsIc3gvb": {
+   "type": "image",
+   "parent_id": "MfSXdxvgRosCY2xY8q3l993ngOb",
+   "children": [],
+   "image": {
+    "token": "MCq1bgNTho0iRix7IDcl51tSgWg",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "O0Vjd6ABqoizL3xN7W2lHrj0g0f": {
+   "type": "grid",
+   "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
+   "children": [
+    "KWQVd2uvVo92J3xaHGLlh3Qsgvb",
+    "CAU5dmX5to8GhXxnziilQwkbgQb",
+    "Kq7OdRM2cogLg2xQw3PlPlaLgWf",
+    "JlwNdlADboBe5Hx7CZzlOkPggnh"
+   ]
+  },
+  "KWQVd2uvVo92J3xaHGLlh3Qsgvb": {
+   "type": "grid_column",
+   "parent_id": "O0Vjd6ABqoizL3xN7W2lHrj0g0f",
+   "children": [
+    "Qsrdd6R6fo4MvvxNp6ElfUPCgtc",
+    "AqFYdE7FtooAurxXbtYlB09Hgef"
+   ]
+  },
+  "Qsrdd6R6fo4MvvxNp6ElfUPCgtc": {
+   "type": "text",
+   "parent_id": "KWQVd2uvVo92J3xaHGLlh3Qsgvb",
+   "children": [],
+   "runs": [
+    {
+     "s": "關閉失敗時：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n自動扣款仍會繼續，點擊【重新關閉】。\n"
+    },
+    {
+     "s": "仍無法關閉時，點擊【聯絡客服】。"
+    }
+   ]
+  },
+  "AqFYdE7FtooAurxXbtYlB09Hgef": {
+   "type": "image",
+   "parent_id": "KWQVd2uvVo92J3xaHGLlh3Qsgvb",
+   "children": [],
+   "image": {
+    "token": "R8XEbeZDsogHUkxEC2blP5Nsgkb",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "CAU5dmX5to8GhXxnziilQwkbgQb": {
+   "type": "grid_column",
+   "parent_id": "O0Vjd6ABqoizL3xN7W2lHrj0g0f",
+   "children": [
+    "S4WhdijxRo5r8Tx1rvolKOPhg3b",
+    "PfXAdhXRzoiVyXxHbVAlrrT7g4d"
+   ]
+  },
+  "S4WhdijxRo5r8Tx1rvolKOPhg3b": {
+   "type": "text",
+   "parent_id": "CAU5dmX5to8GhXxnziilQwkbgQb",
+   "children": [],
+   "runs": [
+    {
+     "s": "關閉結果確認中：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n畫面顯示「關閉結果確認中」時，仍可能自動扣款。\n"
+    },
+    {
+     "s": "需要協助時，點擊【聯絡客服】。"
+    }
+   ]
+  },
+  "PfXAdhXRzoiVyXxHbVAlrrT7g4d": {
+   "type": "image",
+   "parent_id": "CAU5dmX5to8GhXxnziilQwkbgQb",
+   "children": [],
+   "image": {
+    "token": "SEBpbOXZMoFTQzx25ojlPwU6grd",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "Kq7OdRM2cogLg2xQw3PlPlaLgWf": {
+   "type": "grid_column",
+   "parent_id": "O0Vjd6ABqoizL3xN7W2lHrj0g0f",
+   "children": [
+    "EsWZd60i3oH7hzxzctql7R2mgKb",
+    "YmPTdlOkqoQIjzxJd88lGubjgnh"
+   ]
+  },
+  "EsWZd60i3oH7hzxzctql7R2mgKb": {
+   "type": "text",
+   "parent_id": "Kq7OdRM2cogLg2xQw3PlPlaLgWf",
+   "children": [],
+   "runs": [
+    {
+     "s": "無法移除付款方式時：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n自動扣款啟用期間，需保留至少一種付款方式。\n"
+    },
+    {
+     "s": "點擊【新增付款方式】，新增後再移除原本的付款方式。"
+    }
+   ]
+  },
+  "YmPTdlOkqoQIjzxJd88lGubjgnh": {
+   "type": "image",
+   "parent_id": "Kq7OdRM2cogLg2xQw3PlPlaLgWf",
+   "children": [],
+   "image": {
+    "token": "NlKWbBUGYoCKHvxp73JlYsBNgmc",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "JlwNdlADboBe5Hx7CZzlOkPggnh": {
+   "type": "grid_column",
+   "parent_id": "O0Vjd6ABqoizL3xN7W2lHrj0g0f",
+   "children": [
+    "Y7zNdIsU5oFtTexp91ClMFFKg5f"
+   ]
+  },
+  "Y7zNdIsU5oFtTexp91ClMFFKg5f": {
+   "type": "text",
+   "parent_id": "JlwNdlADboBe5Hx7CZzlOkPggnh",
+   "children": [],
+   "runs": [
+    {
+     "s": ""
+    }
+   ]
+  },
+  "FGTjdfilRoZBFjxbTELlXZSRgvw": {
+   "type": "heading2",
+   "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
+   "children": [],
+   "runs": [
+    {
+     "s": "停車遇到問題"
+    }
+   ]
+  },
+  "UcuUdq2mSodul6xHzZ1lbJxZgsO": {
+   "type": "text",
+   "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
+   "children": [],
+   "runs": [
+    {
+     "s": "停車期間遇到問題時，可以在「停車中」畫面回報。"
+    }
+   ]
+  },
+  "ZUawdEtTGo5DYKxMAuQlYVaugMc": {
+   "type": "grid",
+   "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
+   "children": [
+    "LoDsdSPaxotT6px9GgUl28tEgoa",
+    "PmSedhYAbosLXSxbD0Slzw25gmd",
+    "Jp5uddUTQo3GcTxZSo0lOH6kgvf",
+    "GtUKdJBmeobingxCfs2lo49mgqd"
+   ]
+  },
+  "LoDsdSPaxotT6px9GgUl28tEgoa": {
+   "type": "grid_column",
+   "parent_id": "ZUawdEtTGo5DYKxMAuQlYVaugMc",
+   "children": [
+    "JLvpd6pF5oKwc7xeBhslGzaDgye",
+    "D6BfdptGloMFslxc3MClGG4ogfc"
+   ]
+  },
+  "JLvpd6pF5oKwc7xeBhslGzaDgye": {
+   "type": "ordered",
+   "parent_id": "LoDsdSPaxotT6px9GgUl28tEgoa",
+   "children": [],
+   "runs": [
+    {
+     "s": "選擇問題：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n"
+    },
+    {
+     "s": "在「停車中」畫面點擊【停車遇到問題】，再選擇遇到的狀況。"
+    }
+   ],
+   "seq": "1"
+  },
+  "D6BfdptGloMFslxc3MClGG4ogfc": {
+   "type": "image",
+   "parent_id": "LoDsdSPaxotT6px9GgUl28tEgoa",
+   "children": [],
+   "image": {
+    "token": "QuhUbEq02o76ihxVqN8l2s6ngtb",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "PmSedhYAbosLXSxbD0Slzw25gmd": {
+   "type": "grid_column",
+   "parent_id": "ZUawdEtTGo5DYKxMAuQlYVaugMc",
+   "children": [
+    "LBnPdWUuxo4zBRx43o9l8ZSNg8f",
+    "UCbKdXW3poCG3DxV1gdlqD2rgKc"
+   ]
+  },
+  "LBnPdWUuxo4zBRx43o9l8ZSNg8f": {
+   "type": "text",
+   "parent_id": "PmSedhYAbosLXSxbD0Slzw25gmd",
+   "children": [],
+   "runs": [
+    {
+     "s": "出口未放行時：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n請找現場人員，或撥打停車場的電話求助。\n"
+    },
+    {
+     "s": "依現場指示繳費離場，並保留繳費憑證。"
+    }
+   ]
+  },
+  "UCbKdXW3poCG3DxV1gdlqD2rgKc": {
+   "type": "image",
+   "parent_id": "PmSedhYAbosLXSxbD0Slzw25gmd",
+   "children": [],
+   "image": {
+    "token": "OEXKbR1ldoen5jxAK0RlQaoegeb",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "Jp5uddUTQo3GcTxZSo0lOH6kgvf": {
+   "type": "grid_column",
+   "parent_id": "ZUawdEtTGo5DYKxMAuQlYVaugMc",
+   "children": [
+    "IgwydeVwlox1CcxIhjulXbSqgec",
+    "HqSodXeVhoQQClx87oylQMEcgUh"
+   ]
+  },
+  "IgwydeVwlox1CcxIhjulXbSqgec": {
+   "type": "text",
+   "parent_id": "Jp5uddUTQo3GcTxZSo0lOH6kgvf",
+   "children": [],
+   "runs": [
+    {
+     "s": "已離場仍顯示停車中時：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n點擊【我已離場，仍顯示停車中】，再點擊【確認已離場】，即可停止計時。\n"
+    },
+    {
+     "s": "後續收到停車場的有效請款時，仍可能自動扣款。"
+    }
+   ]
+  },
+  "HqSodXeVhoQQClx87oylQMEcgUh": {
+   "type": "image",
+   "parent_id": "Jp5uddUTQo3GcTxZSo0lOH6kgvf",
+   "children": [],
+   "image": {
+    "token": "PRYNbwYuponP1CxcxihlR540gHb",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "GtUKdJBmeobingxCfs2lo49mgqd": {
+   "type": "grid_column",
+   "parent_id": "ZUawdEtTGo5DYKxMAuQlYVaugMc",
+   "children": [
+    "BqbWd8lido4xIMxyaIqltMQOgUd",
+    "EglAdx6c6oX04rxtY7vlhWpAgjc"
+   ]
+  },
+  "BqbWd8lido4xIMxyaIqltMQOgUd": {
+   "type": "text",
+   "parent_id": "GtUKdJBmeobingxCfs2lo49mgqd",
+   "children": [],
+   "runs": [
+    {
+     "s": "回報完成後：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n訂單會移至「一年內使用紀錄」。\n"
+    },
+    {
+     "s": "收到停車場的正式帳單後，系統會自動扣款。"
+    }
+   ]
+  },
+  "EglAdx6c6oX04rxtY7vlhWpAgjc": {
+   "type": "image",
+   "parent_id": "GtUKdJBmeobingxCfs2lo49mgqd",
+   "children": [],
+   "image": {
+    "token": "IhIrbbhX1oTNfCxIGREl2VB7gjc",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "Ngl5duLjwoooszx3BhnlkrvQgLc": {
+   "type": "grid",
+   "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
+   "children": [
+    "LFUMdj5VXov3qGxrXoylLQjDgVb",
+    "YrXGd6pJpoqrSsx1Ky9lKOzRgRh",
+    "Cueud2rgwocghExJejBl9CY7g5t",
+    "GDpIdnrJ5oxZzUxnDjElzedvgPg"
+   ]
+  },
+  "LFUMdj5VXov3qGxrXoylLQjDgVb": {
+   "type": "grid_column",
+   "parent_id": "Ngl5duLjwoooszx3BhnlkrvQgLc",
+   "children": [
+    "LiFTdhmwrokJiwxTTrHlCXYOg4f",
+    "SQEid8eQ8omaT5xZJICl9Bv7gYc"
+   ]
+  },
+  "LiFTdhmwrokJiwxTTrHlCXYOg4f": {
+   "type": "text",
+   "parent_id": "LFUMdj5VXov3qGxrXoylLQjDgVb",
+   "children": [],
+   "runs": [
+    {
+     "s": "回報失敗時：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n點擊【再試一次】。\n"
+    },
+    {
+     "s": "仍無法送出時，點擊【聯絡客服】。"
+    }
+   ]
+  },
+  "SQEid8eQ8omaT5xZJICl9Bv7gYc": {
+   "type": "image",
+   "parent_id": "LFUMdj5VXov3qGxrXoylLQjDgVb",
+   "children": [],
+   "image": {
+    "token": "XZHgbV6RioKNWmxgOiClcAYPg5d",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "YrXGd6pJpoqrSsx1Ky9lKOzRgRh": {
+   "type": "grid_column",
+   "parent_id": "Ngl5duLjwoooszx3BhnlkrvQgLc",
+   "children": [
+    "MoOSdbx6koOz1ix6VaalgT6egHe",
+    "JOBddzCbWoCs36xDTMwlQOalgKg"
+   ]
+  },
+  "MoOSdbx6koOz1ix6VaalgT6egHe": {
+   "type": "text",
+   "parent_id": "YrXGd6pJpoqrSsx1Ky9lKOzRgRh",
+   "children": [],
+   "runs": [
+    {
+     "s": "對訂單有疑問時：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n"
+    },
+    {
+     "s": "在付款明細點擊【我需要協助】，再選擇問題類型。"
+    }
+   ]
+  },
+  "JOBddzCbWoCs36xDTMwlQOalgKg": {
+   "type": "image",
+   "parent_id": "YrXGd6pJpoqrSsx1Ky9lKOzRgRh",
+   "children": [],
+   "image": {
+    "token": "Dh3QbYynfoMSOkx5IgFl35Iwghh",
+    "width": 1125,
+    "height": 2544
+   }
+  },
+  "Cueud2rgwocghExJejBl9CY7g5t": {
+   "type": "grid_column",
+   "parent_id": "Ngl5duLjwoooszx3BhnlkrvQgLc",
+   "children": [
+    "TVWOdzPIloNlsLxtL0Tl3Tn5gfe",
+    "JT9gdgjfmosxr4xhTBelGte9gTh"
+   ]
+  },
+  "TVWOdzPIloNlsLxtL0Tl3Tn5gfe": {
+   "type": "text",
+   "parent_id": "Cueud2rgwocghExJejBl9CY7g5t",
+   "children": [],
+   "runs": [
+    {
+     "s": "現場繳費後又自動扣款時：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n"
+    },
+    {
+     "s": "請保留現場的發票或收據，並在付款明細點擊【聯絡客服】。"
+    }
+   ]
+  },
+  "JT9gdgjfmosxr4xhTBelGte9gTh": {
+   "type": "image",
+   "parent_id": "Cueud2rgwocghExJejBl9CY7g5t",
+   "children": [],
+   "image": {
+    "token": "JAbkbP06GoIboaxCDialSJ71gVg",
+    "width": 1125,
+    "height": 2676
+   }
+  },
+  "GDpIdnrJ5oxZzUxnDjElzedvgPg": {
+   "type": "grid_column",
+   "parent_id": "Ngl5duLjwoooszx3BhnlkrvQgLc",
+   "children": [
+    "EqjAdXzE7oX9rExHwdZlnhVmgHh"
+   ]
+  },
+  "EqjAdXzE7oX9rExHwdZlnhVmgHh": {
+   "type": "text",
+   "parent_id": "GDpIdnrJ5oxZzUxnDjElzedvgPg",
+   "children": [],
+   "runs": [
+    {
+     "s": ""
+    }
+   ]
+  },
+  "NpThd7yoGo5tH2xzWghlOzvngXe": {
    "type": "text",
    "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
    "children": [],
