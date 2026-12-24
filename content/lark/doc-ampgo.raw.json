@@ -10151,7 +10151,7 @@
    "parent_id": "Af9ZdtAtxokW6lx6c5llAfmCgtg",
    "children": [
     "WdpxdywCGoMYP6x6WQxlEBjkgwe",
-    "R3RudMdS7oDR30xMX5jlvYELgDe"
+    "RySndfWieohaTJxr0gjlDWDEghf"
    ]
   },
   "WdpxdywCGoMYP6x6WQxlEBjkgwe": {
@@ -10174,12 +10174,12 @@
    ],
    "seq": "4"
   },
-  "R3RudMdS7oDR30xMX5jlvYELgDe": {
+  "RySndfWieohaTJxr0gjlDWDEghf": {
    "type": "image",
    "parent_id": "D4lZdjWO1ohzrGxPNG1lRCuXgEd",
    "children": [],
    "image": {
-    "token": "H3WSbWjIgoERz8xlRwYlsUpZgsg",
+    "token": "YYKpbcve7o4obdx3FOAl4ZSSgBc",
     "width": 1125,
     "height": 2436
    }
@@ -10485,7 +10485,7 @@
    "children": [
     "ETDvdrgMHoBtbRxqAh1lDNOmg4c",
     "F4Q5djgjioTINuxNVZwl4RWagme",
-    "V23PduDXyoWa4HxFJxDl9d3FgDf"
+    "S3lod1ETloV0BoxJAodlBnMggKb"
    ]
   },
   "ETDvdrgMHoBtbRxqAh1lDNOmg4c": {
@@ -10503,7 +10503,7 @@
      "s": "\n點擊地圖上的停車場，即可查看空位與費率；點擊【導航】可前往停車場。\n"
     },
     {
-     "s": "點擊資訊卡，可查看剩餘車位與各時段費率。"
+     "s": "點擊資訊卡，可查看營業時間、剩餘車位與各時段費率。"
     }
    ],
    "seq": "4"
@@ -10518,14 +10518,14 @@
     "height": 2436
    }
   },
-  "V23PduDXyoWa4HxFJxDl9d3FgDf": {
+  "S3lod1ETloV0BoxJAodlBnMggKb": {
    "type": "image",
    "parent_id": "JsgJdK256oG45KxUyx6lg1BRg1g",
    "children": [],
    "image": {
-    "token": "CV2gbKo18oQGpRx8ntnlXFmYghh",
+    "token": "SSvdbI7rWopfGIxWSRtlaiqzgBe",
     "width": 1125,
-    "height": 1726
+    "height": 2436
    }
   },
   "INRidOkonoI1FGxIFXvlGlZPgGf": {
@@ -10744,7 +10744,7 @@
    "parent_id": "QdVDdfIo2oBoARxsOqHlJo8Xgvd",
    "children": [
     "JgPMdSWpdoErYvxHsGcl5U5Jgfe",
-    "VI9zdgrnyocrJ4xseDVlMZQPgAc"
+    "A2YLdfEVfoNaEixkVo2lx4n2g1f"
    ]
   },
   "JgPMdSWpdoErYvxHsGcl5U5Jgfe": {
@@ -10767,12 +10767,12 @@
    ],
    "seq": "1"
   },
-  "VI9zdgrnyocrJ4xseDVlMZQPgAc": {
+  "A2YLdfEVfoNaEixkVo2lx4n2g1f": {
    "type": "image",
    "parent_id": "N07Nd1tmyoJWJMx2BShlslaagGd",
    "children": [],
    "image": {
-    "token": "XvH5bf64UoWKOsx5QAblUpBcgRb",
+    "token": "O1GtbjfSAoBOqDxkJb5lvnyAgdf",
     "width": 1125,
     "height": 2436
    }
@@ -10820,7 +10820,7 @@
    "parent_id": "QdVDdfIo2oBoARxsOqHlJo8Xgvd",
    "children": [
     "QgcidGTYgoFvdExH66Alco7Bgzg",
-    "Bygyd3ftsoegYYxGLnalSzuHgrb"
+    "Q7EadWim5oz5xxxXMjml2mzOgIc"
    ]
   },
   "QgcidGTYgoFvdExH66Alco7Bgzg": {
@@ -10843,12 +10843,12 @@
    ],
    "seq": "3"
   },
-  "Bygyd3ftsoegYYxGLnalSzuHgrb": {
+  "Q7EadWim5oz5xxxXMjml2mzOgIc": {
    "type": "image",
    "parent_id": "TJjIdvxhMomFsXx2B5SlixOZggb",
    "children": [],
    "image": {
-    "token": "JHhubVu1eokVi2xBYm5laNWwg3f",
+    "token": "Gu4gb1Uoqo1idcxno7Ol0HTrgNz",
     "width": 1125,
     "height": 2436
    }
@@ -10859,7 +10859,7 @@
    "children": [
     "DlHIdqhLnoYaJHxAzv2lfayKgWb",
     "VfcVdvqO4oUNgWxBvUQlZx5DgSc",
-    "SZ3Vd9hNWoCoIExsfFHlB2gJgGh"
+    "ACRndLW12oQ2bdxR5vqlzdTwgAf"
    ]
   },
   "DlHIdqhLnoYaJHxAzv2lfayKgWb": {
@@ -10891,12 +10891,12 @@
     "height": 2658
    }
   },
-  "SZ3Vd9hNWoCoIExsfFHlB2gJgGh": {
+  "ACRndLW12oQ2bdxR5vqlzdTwgAf": {
    "type": "image",
    "parent_id": "ZMEDdotrToMQMfxxc9Qli0Iagje",
    "children": [],
    "image": {
-    "token": "Wg98bcVNdomUGWxSSxAlfXrTgph",
+    "token": "Imy7bsYMToXCzEx4xSClY84cgJb",
     "width": 1125,
     "height": 2676
    }
@@ -11053,7 +11053,7 @@
    "parent_id": "JvfId49xloIyGExFpBDlk3OMgsb",
    "children": [
     "Vc7NdCfyloDVylxWl4rl7n3Jgxe",
-    "PHk5dbQIto0R2fxhEFbl6dSugcG"
+    "VgBadVL0MoiVjfxpMrFlLR1Xg0o"
    ]
   },
   "Vc7NdCfyloDVylxWl4rl7n3Jgxe": {
@@ -11076,12 +11076,12 @@
    ],
    "seq": "4"
   },
-  "PHk5dbQIto0R2fxhEFbl6dSugcG": {
+  "VgBadVL0MoiVjfxpMrFlLR1Xg0o": {
    "type": "image",
    "parent_id": "HFw5dGzmlokriMxneyglOscQgle",
    "children": [],
    "image": {
-    "token": "YyS4becnpolcsQxqc9dl9nYCgyb",
+    "token": "PSrmbjEyVoVV1bxwSgbl6iWSgUg",
     "width": 1125,
     "height": 2436
    }
@@ -11102,7 +11102,7 @@
    "children": [
     "OhjXdKkybohKnMxSf2Gl8tRTgKV",
     "S5lgdRojlonk3jxyp6KlHkAvgYb",
-    "OdmadLVABofR8lxMtBElIUqSgwh"
+    "PqpjdQ65EoC0RHxkdIxlArirgAy"
    ]
   },
   "OhjXdKkybohKnMxSf2Gl8tRTgKV": {
@@ -11135,12 +11135,12 @@
     "height": 2436
    }
   },
-  "OdmadLVABofR8lxMtBElIUqSgwh": {
+  "PqpjdQ65EoC0RHxkdIxlArirgAy": {
    "type": "image",
    "parent_id": "SCtNdBcYWoRd6nxhZ5rlll2Gghn",
    "children": [],
    "image": {
-    "token": "FMFVbPoCcowiz7xl1v5l9QqXg18",
+    "token": "GNwdbNtVOoEZ2zx4nCtlSO9agvf",
     "width": 1125,
     "height": 2436
    }
@@ -11536,7 +11536,8 @@
    "type": "grid_column",
    "parent_id": "MY6QdIXeSoms4yxGLSnlirzCgNd",
    "children": [
-    "CrLZd0txRo0RCkxgPXflWoJigxd"
+    "CrLZd0txRo0RCkxgPXflWoJigxd",
+    "CE5Ld8NqRoJJ4bxZUG5lDnSDggb"
    ]
   },
   "CrLZd0txRo0RCkxgPXflWoJigxd": {
@@ -11545,9 +11546,28 @@
    "children": [],
    "runs": [
     {
-     "s": ""
+     "s": "從停車設定更換時：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n在【停車場】分頁，點擊已綁定的車牌。\n"
+    },
+    {
+     "s": "輸入新的車牌號碼後，點擊【確認啟用】。"
     }
    ]
+  },
+  "CE5Ld8NqRoJJ4bxZUG5lDnSDggb": {
+   "type": "image",
+   "parent_id": "SxfIdE9JMoLhlsxrpgPllvgZgXc",
+   "children": [],
+   "image": {
+    "token": "H0kgbylgToC9gRxw6xClV9DqgWg",
+    "width": 1125,
+    "height": 2436
+   }
   },
   "DwcXdviKdoZYX7xM8kMlepmXgKg": {
    "type": "grid_column",
@@ -11601,7 +11621,7 @@
    "parent_id": "XCV9dvh7JoPxgGxbxOil2HT9gkh",
    "children": [
     "QRQydkkvAok936xMI4Sla9migBg",
-    "RvQ7dDapPofFp8xHBqvlgtOigKg"
+    "GpeZdSCTTob6c3xmZB0lnfN4gvd"
    ]
   },
   "QRQydkkvAok936xMI4Sla9migBg": {
@@ -11619,17 +11639,17 @@
      "s": "\n依序點擊【會員】>【停車・功能設定與訂單】。\n"
     },
     {
-     "s": "在【停車場】分頁，點擊右側的啟用狀態。"
+     "s": "在【停車場】分頁，點擊右側的【已啟用】。"
     }
    ],
    "seq": "1"
   },
-  "RvQ7dDapPofFp8xHBqvlgtOigKg": {
+  "GpeZdSCTTob6c3xmZB0lnfN4gvd": {
    "type": "image",
    "parent_id": "TfMpdzFzOo5zHsxjCKzlqN6fgYc",
    "children": [],
    "image": {
-    "token": "XOVUbWlmloGWhfxXMfVlIffJg0e",
+    "token": "KkOZbQvLioE3ZoxxzYYlMqCqgYf",
     "width": 1125,
     "height": 2436
    }
@@ -11639,7 +11659,7 @@
    "parent_id": "XCV9dvh7JoPxgGxbxOil2HT9gkh",
    "children": [
     "NH6ZdTenFojYHLxJED1lhVHcgIY",
-    "IQQIddCypoFASlx1icGlvIkhgxo"
+    "QpQ2dVnxWop858xdPSFlig34gYb"
    ]
   },
   "NH6ZdTenFojYHLxJED1lhVHcgIY": {
@@ -11662,12 +11682,12 @@
    ],
    "seq": "2"
   },
-  "IQQIddCypoFASlx1icGlvIkhgxo": {
+  "QpQ2dVnxWop858xdPSFlig34gYb": {
    "type": "image",
    "parent_id": "VPLrd6eUDoK9aAxVtvcl9TGTgKg",
    "children": [],
    "image": {
-    "token": "C6MPbnZWMoIHidxthTQlOYhcgzc",
+    "token": "Dzttb7gmMoIobvxFKo6lwebJgFY",
     "width": 1125,
     "height": 2436
    }
@@ -11959,7 +11979,7 @@
    "parent_id": "ZUawdEtTGo5DYKxMAuQlYVaugMc",
    "children": [
     "LBnPdWUuxo4zBRx43o9l8ZSNg8f",
-    "UCbKdXW3poCG3DxV1gdlqD2rgKc"
+    "DRSEdsStNofTtPxOLtGlHWYugRb"
    ]
   },
   "LBnPdWUuxo4zBRx43o9l8ZSNg8f": {
@@ -11974,19 +11994,19 @@
      }
     },
     {
-     "s": "\n請找現場人員，或撥打停車場的電話求助。\n"
+     "s": "\n請找現場人員，或撥打本停車場的中控電話求助。\n"
     },
     {
      "s": "依現場指示繳費離場，並保留繳費憑證。"
     }
    ]
   },
-  "UCbKdXW3poCG3DxV1gdlqD2rgKc": {
+  "DRSEdsStNofTtPxOLtGlHWYugRb": {
    "type": "image",
    "parent_id": "PmSedhYAbosLXSxbD0Slzw25gmd",
    "children": [],
    "image": {
-    "token": "OEXKbR1ldoen5jxAK0RlQaoegeb",
+    "token": "YqxabDcVSoiFbDxiDLzlMPKGgHg",
     "width": 1125,
     "height": 2436
    }
