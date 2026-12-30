@@ -9992,7 +9992,7 @@
    "children": [],
    "runs": [
     {
-     "s": "前往 PARKING ONLINE 合作停車場，可使用車牌辨識入場、離場自動扣款，免取票卡。\n💡 停車自動扣款將隨新版 App 開放，開放時間以 AmpGO 官方公告為準。\n"
+     "s": "前往 PARKING ONLINE 合作停車場，可使用車牌辨識入場、離場自動扣款，免取票卡。\n💡 停車自動扣款自 2027 年 1 月 11 日（一）10:00 起開放，請先更新 App 再開通。\n💡 先前使用過停車自動付款的用戶，也需要重新開通。12 月 31 日起至完成開通前，離場時請依現場指示繳費。\n"
     },
     {
      "s": "💡 以下畫面為示意圖，停車場、金額與日期皆為範例，實際內容以 App 顯示為準。"
@@ -10015,10 +10015,10 @@
    "children": [],
    "runs": [
     {
-     "s": "開通前，需同意服務條款，並設定付款方式、發票載具與車牌。\n"
+     "s": "開通前，需同意服務條款，並設定付款方式、發票載具與車牌。\n💡 也可以依序點擊【會員】>【停車・功能設定與訂單】，在【停車場】分頁完成開通。\n"
     },
     {
-     "s": "💡 也可以依序點擊【會員】>【停車・功能設定與訂單】，在【停車場】分頁完成開通。"
+     "s": "💡 完成開通後再入場，停車費才會自動扣款；開通時已經在場內，這次離場請依現場指示繳費。"
     }
    ]
   },
@@ -10037,7 +10037,7 @@
    "parent_id": "Af9ZdtAtxokW6lx6c5llAfmCgtg",
    "children": [
     "GDEodUf83oVBfVxEvRxllJaTgYc",
-    "D4efdtJzkoDhQZxGxMKlxNdjgqf"
+    "GfxZd3sy5oqSdAxgfFWldBWhg6f"
    ]
   },
   "GDEodUf83oVBfVxEvRxllJaTgYc": {
@@ -10060,12 +10060,12 @@
    ],
    "seq": "1"
   },
-  "D4efdtJzkoDhQZxGxMKlxNdjgqf": {
+  "GfxZd3sy5oqSdAxgfFWldBWhg6f": {
    "type": "image",
    "parent_id": "Llnrd4Ch6oIwxQxLW25lMkchgGe",
    "children": [],
    "image": {
-    "token": "JElJbx2nRoWXLJxVcc5lvJQwgPh",
+    "token": "ClmxbJgMOojYMhxmwOClPohMgKe",
     "width": 1125,
     "height": 2436
    }
@@ -10237,7 +10237,7 @@
    "parent_id": "Rz3cdBfc7olpsGxICnmlJYlFgHc",
    "children": [
     "QpazdDsIFoGundx680KleZaHgme",
-    "GVmhd5Hu8octMJxeIVBlbDtdg2c"
+    "PUxVdtP16o0ij2xdLHVlAqdog9b"
    ]
   },
   "QpazdDsIFoGundx680KleZaHgme": {
@@ -10260,12 +10260,12 @@
    ],
    "seq": "6"
   },
-  "GVmhd5Hu8octMJxeIVBlbDtdg2c": {
+  "PUxVdtP16o0ij2xdLHVlAqdog9b": {
    "type": "image",
    "parent_id": "GKsFdmZaQogKCRxHRYelncm8gJf",
    "children": [],
    "image": {
-    "token": "LxTBbhq3xo6ewvxyPzBlQTSugdc",
+    "token": "JvGtb2G06oVR1Kx6QaqlQucXgIf",
     "width": 1125,
     "height": 2436
    }
@@ -10313,6 +10313,7 @@
    "parent_id": "Rz3cdBfc7olpsGxICnmlJYlFgHc",
    "children": [
     "UjAEdX3H3oteanxuuIzljarqgSd",
+    "J9kGdzolDop3U4xP0rolUUOagth",
     "LoPOdGHQDo8VDOxDesPlyThAgdf"
    ]
   },
@@ -10328,12 +10329,22 @@
      }
     },
     {
-     "s": "\n請核對車牌，需要更正時點擊【修改車牌】。\n"
+     "s": "\n畫面顯示「設定失敗，請再試一次」時，請核對車牌，再點擊【確認啟用】。\n畫面顯示「車牌無法啟用」時，請核對車牌，需要更正時點擊【修改車牌】。\n"
     },
     {
-     "s": "車牌正確但仍無法啟用時，點擊【聯絡客服】。"
+     "s": "車牌正確但仍無法啟用時，請聯絡客服。"
     }
    ]
+  },
+  "J9kGdzolDop3U4xP0rolUUOagth": {
+   "type": "image",
+   "parent_id": "KJ4Pd9e6Jof42rxzxeYlUzw3gwb",
+   "children": [],
+   "image": {
+    "token": "JFbAb29CMoVmmfx5gdllN5F2goe",
+    "width": 1125,
+    "height": 2436
+   }
   },
   "LoPOdGHQDo8VDOxDesPlyThAgdf": {
    "type": "image",
@@ -10385,10 +10396,10 @@
      }
     },
     {
-     "s": "\n點擊下方導覽列的【停車】，地圖會顯示附近停車場的費率與空位。\n"
+     "s": "\n點擊下方導覽列的【停車】，地圖會顯示附近停車場的費率與空位。\n綠色圖示的停車場支援自動扣款；灰色圖示不支援，請依現場指示繳費。\n"
     },
     {
-     "s": "帶有綠色圖示的停車場支援自動扣款，灰色圖示則不支援。"
+     "s": "地圖可查看全臺停車場，自動扣款支援範圍以 App 顯示為準。"
     }
    ],
    "seq": "1"
@@ -10485,7 +10496,7 @@
    "children": [
     "ETDvdrgMHoBtbRxqAh1lDNOmg4c",
     "F4Q5djgjioTINuxNVZwl4RWagme",
-    "S3lod1ETloV0BoxJAodlBnMggKb"
+    "G5EJdcl0ToULjPx1qz1lh4HTgIf"
    ]
   },
   "ETDvdrgMHoBtbRxqAh1lDNOmg4c": {
@@ -10500,10 +10511,10 @@
      }
     },
     {
-     "s": "\n點擊地圖上的停車場，即可查看空位與費率；點擊【導航】可前往停車場。\n"
+     "s": "\n點擊地圖上的停車場，即可查看空位與費率；點擊【導航】可前往停車場。\n點擊資訊卡，可查看營業時間、剩餘車位與各時段費率。\n"
     },
     {
-     "s": "點擊資訊卡，可查看營業時間、剩餘車位與各時段費率。"
+     "s": "車位資訊可能非即時，請以現場為準。"
     }
    ],
    "seq": "4"
@@ -10518,12 +10529,12 @@
     "height": 2436
    }
   },
-  "S3lod1ETloV0BoxJAodlBnMggKb": {
+  "G5EJdcl0ToULjPx1qz1lh4HTgIf": {
    "type": "image",
    "parent_id": "JsgJdK256oG45KxUyx6lg1BRg1g",
    "children": [],
    "image": {
-    "token": "SSvdbI7rWopfGIxWSRtlaiqzgBe",
+    "token": "Yb1Gb49DSonRwVxJAPIlStgTgBe",
     "width": 1125,
     "height": 2436
    }
@@ -10544,7 +10555,10 @@
    "children": [],
    "runs": [
     {
-     "s": "開通後，前往支援自動扣款的停車場，車牌辨識後即可入場。"
+     "s": "開通後，前往支援自動扣款的停車場，車牌辨識後即可入場。\n"
+    },
+    {
+     "s": "💡 特殊身分優惠（如部分縣市的電動車、計程車、身障優惠）無法透過自動扣款折抵，請在出場前聯絡現場人員消除紀錄，再離場。"
     }
    ]
   },
@@ -10677,7 +10691,8 @@
    "parent_id": "JQCWdNM7AoiOkgx0rlPlDa4Sgle",
    "children": [
     "Nrj6dh0fYo8JOgx6Ld7lrzuNg0f",
-    "DVsXdZ6cwoBbODxwWSqlUSASgzk"
+    "FNHCdN896oXy01x68xUl6QNzgod",
+    "Txfdd91tpohdc9x035alKim1gxh"
    ]
   },
   "Nrj6dh0fYo8JOgx6Ld7lrzuNg0f": {
@@ -10695,19 +10710,29 @@
      "s": "\n"
     },
     {
-     "s": "找電地圖下方會同時顯示充電與停車狀態，左右滑動即可切換。（圖片待補）"
+     "s": "找電地圖下方會同時顯示充電與停車狀態，左右滑動即可切換。"
     }
    ]
   },
-  "DVsXdZ6cwoBbODxwWSqlUSASgzk": {
-   "type": "text",
+  "FNHCdN896oXy01x68xUl6QNzgod": {
+   "type": "image",
    "parent_id": "AtEGdDzGHoJVwKxGGeTlsh2jgGd",
    "children": [],
-   "runs": [
-    {
-     "s": ""
-    }
-   ]
+   "image": {
+    "token": "EucTbqhLvoy1TExb06NlGXHHgGf",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "Txfdd91tpohdc9x035alKim1gxh": {
+   "type": "image",
+   "parent_id": "AtEGdDzGHoJVwKxGGeTlsh2jgGd",
+   "children": [],
+   "image": {
+    "token": "Isk3betlPooYEQxdd7zlSiVZg5d",
+    "width": 1125,
+    "height": 2436
+   }
   },
   "GqFNdIjH7o9jC7x4iSTlCzCygGb": {
    "type": "heading2",
@@ -11956,10 +11981,10 @@
      }
     },
     {
-     "s": "\n"
+     "s": "\n在「停車中」畫面點擊【停車遇到問題】，再選擇遇到的狀況。\n"
     },
     {
-     "s": "在「停車中」畫面點擊【停車遇到問題】，再選擇遇到的狀況。"
+     "s": "選擇「這不是我的停車紀錄」或「其他問題」時，請聯絡客服協助處理。"
     }
    ],
    "seq": "1"
@@ -12053,7 +12078,8 @@
    "parent_id": "ZUawdEtTGo5DYKxMAuQlYVaugMc",
    "children": [
     "BqbWd8lido4xIMxyaIqltMQOgUd",
-    "EglAdx6c6oX04rxtY7vlhWpAgjc"
+    "NqqBdBxZKoafm1x0m5RlEryMgdb",
+    "VXozdU1ZCoU7Q9xKSCJlfFtUgMb"
    ]
   },
   "BqbWd8lido4xIMxyaIqltMQOgUd": {
@@ -12068,19 +12094,29 @@
      }
     },
     {
-     "s": "\n訂單會移至「一年內使用紀錄」。\n"
+     "s": "\n停車地圖會顯示「已停止顯示停車資訊」，停車狀態也會移除。\n同時充電時，會顯示「已回報離場，停車計時已停止」，充電狀態仍會保留。\n"
     },
     {
-     "s": "收到停車場的正式帳單後，系統會自動扣款。"
+     "s": "收到停車場的有效請款後，仍可能自動扣款。"
     }
    ]
   },
-  "EglAdx6c6oX04rxtY7vlhWpAgjc": {
+  "NqqBdBxZKoafm1x0m5RlEryMgdb": {
    "type": "image",
    "parent_id": "GtUKdJBmeobingxCfs2lo49mgqd",
    "children": [],
    "image": {
-    "token": "IhIrbbhX1oTNfCxIGREl2VB7gjc",
+    "token": "CmKvblXkkorZnJxJXOwlIAMigEc",
+    "width": 1125,
+    "height": 2436
+   }
+  },
+  "VXozdU1ZCoU7Q9xKSCJlfFtUgMb": {
+   "type": "image",
+   "parent_id": "GtUKdJBmeobingxCfs2lo49mgqd",
+   "children": [],
+   "image": {
+    "token": "Db1KbYOHkoL7iUxasTElb3o7gkv",
     "width": 1125,
     "height": 2436
    }
@@ -12152,10 +12188,10 @@
      }
     },
     {
-     "s": "\n"
+     "s": "\n在付款明細點擊【我需要協助】，再選擇問題類型。\n"
     },
     {
-     "s": "在付款明細點擊【我需要協助】，再選擇問題類型。"
+     "s": "請依畫面說明處理；仍需要協助時，請聯絡客服。"
     }
    ]
   },

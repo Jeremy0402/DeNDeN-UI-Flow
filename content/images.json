@@ -1150,12 +1150,6 @@
   "doc": "ampgo",
   "sha1": "75a00419233b6a76e2539cc4c44b318edfa0531d"
  },
- "ampgo:JElJbx2nRoWXLJxVcc5lvJQwgPh": {
-  "file": "img/ampgo/JElJbx2nRoWXLJxVcc5lvJQwgPh.webp",
-  "bytes": 40816,
-  "doc": "ampgo",
-  "sha1": "6f56513be3b9d099c006b0e6962d1645a2ac609d"
- },
  "ampgo:NKIDbREn3ohNabxrd1MlaAiGgqe": {
   "file": "img/ampgo/NKIDbREn3ohNabxrd1MlaAiGgqe.webp",
   "bytes": 48496,
@@ -1173,12 +1167,6 @@
   "bytes": 39094,
   "doc": "ampgo",
   "sha1": "df423bed6b02c25c1847453a3f65f3ef01c5c91d"
- },
- "ampgo:LxTBbhq3xo6ewvxyPzBlQTSugdc": {
-  "file": "img/ampgo/LxTBbhq3xo6ewvxyPzBlQTSugdc.webp",
-  "bytes": 16396,
-  "doc": "ampgo",
-  "sha1": "44cd3bf2da064d27f66dc119576bc5137a9da0e2"
  },
  "ampgo:V4S0bF8Azo052IxT6tRlDRbGgDh": {
   "file": "img/ampgo/V4S0bF8Azo052IxT6tRlDRbGgDh.webp",
@@ -1366,12 +1354,6 @@
   "doc": "ampgo",
   "sha1": "b77546fe3ac656925592b0fd2de1602ebf87ed90"
  },
- "ampgo:IhIrbbhX1oTNfCxIGREl2VB7gjc": {
-  "file": "img/ampgo/IhIrbbhX1oTNfCxIGREl2VB7gjc.webp",
-  "bytes": 32540,
-  "doc": "ampgo",
-  "sha1": "964cbc449be6ec6e11b6465fda71350427c52579"
- },
  "ampgo:XZHgbV6RioKNWmxgOiClcAYPg5d": {
   "file": "img/ampgo/XZHgbV6RioKNWmxgOiClcAYPg5d.webp",
   "bytes": 26926,
@@ -1395,12 +1377,6 @@
   "bytes": 33458,
   "doc": "ampgo",
   "sha1": "95a2e04385796376afaddd727712ba022a928a13"
- },
- "ampgo:SSvdbI7rWopfGIxWSRtlaiqzgBe": {
-  "file": "img/ampgo/SSvdbI7rWopfGIxWSRtlaiqzgBe.webp",
-  "bytes": 61618,
-  "doc": "ampgo",
-  "sha1": "3214b8e0df781661e7091590613d8b7012a0f9d9"
  },
  "ampgo:O1GtbjfSAoBOqDxkJb5lvnyAgdf": {
   "file": "img/ampgo/O1GtbjfSAoBOqDxkJb5lvnyAgdf.webp",
@@ -1455,5 +1431,53 @@
   "bytes": 34092,
   "doc": "ampgo",
   "sha1": "6d86ccd007a433e4018d6c73a1b5c0ccfaf4be46"
+ },
+ "ampgo:ClmxbJgMOojYMhxmwOClPohMgKe": {
+  "file": "img/ampgo/ClmxbJgMOojYMhxmwOClPohMgKe.webp",
+  "bytes": 39070,
+  "doc": "ampgo",
+  "sha1": "b14070dd6b92a12d4fb06e6d013b40a6a7068d8f"
+ },
+ "ampgo:JvGtb2G06oVR1Kx6QaqlQucXgIf": {
+  "file": "img/ampgo/JvGtb2G06oVR1Kx6QaqlQucXgIf.webp",
+  "bytes": 12480,
+  "doc": "ampgo",
+  "sha1": "5258b4f617752126e99377c8c4fce4a5a74f35c5"
+ },
+ "ampgo:JFbAb29CMoVmmfx5gdllN5F2goe": {
+  "file": "img/ampgo/JFbAb29CMoVmmfx5gdllN5F2goe.webp",
+  "bytes": 31644,
+  "doc": "ampgo",
+  "sha1": "3db9ca741fa17098791e61e8061ef1c9c75b23ec"
+ },
+ "ampgo:Yb1Gb49DSonRwVxJAPIlStgTgBe": {
+  "file": "img/ampgo/Yb1Gb49DSonRwVxJAPIlStgTgBe.webp",
+  "bytes": 66394,
+  "doc": "ampgo",
+  "sha1": "17d1fd08c4efb36f018c1dbb72b37b7e7fd2805c"
+ },
+ "ampgo:EucTbqhLvoy1TExb06NlGXHHgGf": {
+  "file": "img/ampgo/EucTbqhLvoy1TExb06NlGXHHgGf.webp",
+  "bytes": 71414,
+  "doc": "ampgo",
+  "sha1": "d24b2fc24933ef8049200476990c31a15f291faf"
+ },
+ "ampgo:Isk3betlPooYEQxdd7zlSiVZg5d": {
+  "file": "img/ampgo/Isk3betlPooYEQxdd7zlSiVZg5d.webp",
+  "bytes": 68054,
+  "doc": "ampgo",
+  "sha1": "2a3760d1c76e57ed0d65e053f2b4ec92dc9098dc"
+ },
+ "ampgo:CmKvblXkkorZnJxJXOwlIAMigEc": {
+  "file": "img/ampgo/CmKvblXkkorZnJxJXOwlIAMigEc.webp",
+  "bytes": 66432,
+  "doc": "ampgo",
+  "sha1": "1b061d3f1f98a1cd615fa23e669e1156b5776603"
+ },
+ "ampgo:Db1KbYOHkoL7iUxasTElb3o7gkv": {
+  "file": "img/ampgo/Db1KbYOHkoL7iUxasTElb3o7gkv.webp",
+  "bytes": 74890,
+  "doc": "ampgo",
+  "sha1": "93eebf649f67feb5e22947d6ffb1da7242934c81"
  }
 }
