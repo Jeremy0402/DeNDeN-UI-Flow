@@ -240,6 +240,7 @@
     "INRidOkonoI1FGxIFXvlGlZPgGf",
     "V5nhdGXLTossW7xIftwlR9Bbgeg",
     "JQCWdNM7AoiOkgx0rlPlDa4Sgle",
+    "WnbZdAJf0oUnbox6VaclmSLEgCc",
     "GqFNdIjH7o9jC7x4iSTlCzCygGb",
     "Y0LCdGDFIoOUG1x2eJjlVwlxgNg",
     "QdVDdfIo2oBoARxsOqHlJo8Xgvd",
@@ -10015,10 +10016,10 @@
    "children": [],
    "runs": [
     {
-     "s": "開通前，需同意服務條款，並設定付款方式、發票載具與車牌。\n💡 也可以依序點擊【會員】>【停車・功能設定與訂單】，在【停車場】分頁完成開通。\n"
+     "s": "開通前，需同意服務條款，並設定付款方式、發票載具與車牌。\n"
     },
     {
-     "s": "💡 完成開通後再入場，停車費才會自動扣款；開通時已經在場內，這次離場請依現場指示繳費。"
+     "s": "💡 也可以依序點擊【會員】>【停車・功能設定與訂單】，在【停車場】分頁完成開通。"
     }
    ]
   },
@@ -10037,7 +10038,7 @@
    "parent_id": "Af9ZdtAtxokW6lx6c5llAfmCgtg",
    "children": [
     "GDEodUf83oVBfVxEvRxllJaTgYc",
-    "GfxZd3sy5oqSdAxgfFWldBWhg6f"
+    "RU81dTGByodwA2x7LTRlDmkyged"
    ]
   },
   "GDEodUf83oVBfVxEvRxllJaTgYc": {
@@ -10060,14 +10061,14 @@
    ],
    "seq": "1"
   },
-  "GfxZd3sy5oqSdAxgfFWldBWhg6f": {
+  "RU81dTGByodwA2x7LTRlDmkyged": {
    "type": "image",
    "parent_id": "Llnrd4Ch6oIwxQxLW25lMkchgGe",
    "children": [],
    "image": {
-    "token": "ClmxbJgMOojYMhxmwOClPohMgKe",
-    "width": 1125,
-    "height": 2436
+    "token": "JLy5bgxm3onLZzx3nSOl0apbgeg",
+    "width": 1500,
+    "height": 3248
    }
   },
   "FrJVdb6gOocb3vx0bWVldUTpgXc": {
@@ -10075,7 +10076,7 @@
    "parent_id": "Af9ZdtAtxokW6lx6c5llAfmCgtg",
    "children": [
     "EcvudMYVPo1PEyxDn9blReQyg6c",
-    "L0zZdqDCZoMCOKxv6XDlcGMIghe"
+    "FBpCdxekZof9Cdxa2ZplOCaBgpd"
    ]
   },
   "EcvudMYVPo1PEyxDn9blReQyg6c": {
@@ -10098,14 +10099,14 @@
    ],
    "seq": "2"
   },
-  "L0zZdqDCZoMCOKxv6XDlcGMIghe": {
+  "FBpCdxekZof9Cdxa2ZplOCaBgpd": {
    "type": "image",
    "parent_id": "FrJVdb6gOocb3vx0bWVldUTpgXc",
    "children": [],
    "image": {
-    "token": "NKIDbREn3ohNabxrd1MlaAiGgqe",
-    "width": 1125,
-    "height": 2436
+    "token": "FtpEbtW1YoJa3dxkRznlESd3g9d",
+    "width": 1500,
+    "height": 3248
    }
   },
   "HT3Ad67xOoYsadxYsuolCvuRgbh": {
@@ -10113,7 +10114,7 @@
    "parent_id": "Af9ZdtAtxokW6lx6c5llAfmCgtg",
    "children": [
     "KXJ6dwri9oEaoWxutcblh9A3gpb",
-    "WxQEdvjZgooLTVxgA45lKC8Kg9g"
+    "KbeAdxEMbojrtMxa2yBl1c1kgwh"
    ]
   },
   "KXJ6dwri9oEaoWxutcblh9A3gpb": {
@@ -10136,14 +10137,14 @@
    ],
    "seq": "3"
   },
-  "WxQEdvjZgooLTVxgA45lKC8Kg9g": {
+  "KbeAdxEMbojrtMxa2yBl1c1kgwh": {
    "type": "image",
    "parent_id": "HT3Ad67xOoYsadxYsuolCvuRgbh",
    "children": [],
    "image": {
-    "token": "AxbKbTflOovUg7xoFjdlrUV4gKd",
-    "width": 1125,
-    "height": 2436
+    "token": "FNIgbmyvNoh2LKx1hNmlgz8SgSc",
+    "width": 1500,
+    "height": 3248
    }
   },
   "D4lZdjWO1ohzrGxPNG1lRCuXgEd": {
@@ -10151,7 +10152,7 @@
    "parent_id": "Af9ZdtAtxokW6lx6c5llAfmCgtg",
    "children": [
     "WdpxdywCGoMYP6x6WQxlEBjkgwe",
-    "RySndfWieohaTJxr0gjlDWDEghf"
+    "HnvZdTaTQow4BzxQGPxlQ2aZgQg"
    ]
   },
   "WdpxdywCGoMYP6x6WQxlEBjkgwe": {
@@ -10174,14 +10175,14 @@
    ],
    "seq": "4"
   },
-  "RySndfWieohaTJxr0gjlDWDEghf": {
+  "HnvZdTaTQow4BzxQGPxlQ2aZgQg": {
    "type": "image",
    "parent_id": "D4lZdjWO1ohzrGxPNG1lRCuXgEd",
    "children": [],
    "image": {
-    "token": "YYKpbcve7o4obdx3FOAl4ZSSgBc",
-    "width": 1125,
-    "height": 2436
+    "token": "DeYNbAKqRoRfaqxqnfLlPI4CgUd",
+    "width": 1500,
+    "height": 3248
    }
   },
   "Rz3cdBfc7olpsGxICnmlJYlFgHc": {
@@ -10199,7 +10200,7 @@
    "parent_id": "Rz3cdBfc7olpsGxICnmlJYlFgHc",
    "children": [
     "ZgeNdPtnjotjFLxdCOVl97JPgVe",
-    "EsfzdLNzkoZqtMxtn7AlwI3dgOd"
+    "GKjIdxvoroybO7xiwb4lIl2Qg3g"
    ]
   },
   "ZgeNdPtnjotjFLxdCOVl97JPgVe": {
@@ -10222,14 +10223,14 @@
    ],
    "seq": "5"
   },
-  "EsfzdLNzkoZqtMxtn7AlwI3dgOd": {
+  "GKjIdxvoroybO7xiwb4lIl2Qg3g": {
    "type": "image",
    "parent_id": "STv8dOyaqostEPxyOAElFnIigdh",
    "children": [],
    "image": {
-    "token": "Xeo4b7xrWoLSLMxMwGalWMBIgIg",
-    "width": 1125,
-    "height": 2436
+    "token": "LeHsb6ILSoWSggxCBH9lv7Q6gQf",
+    "width": 1500,
+    "height": 3248
    }
   },
   "GKsFdmZaQogKCRxHRYelncm8gJf": {
@@ -10237,7 +10238,7 @@
    "parent_id": "Rz3cdBfc7olpsGxICnmlJYlFgHc",
    "children": [
     "QpazdDsIFoGundx680KleZaHgme",
-    "PUxVdtP16o0ij2xdLHVlAqdog9b"
+    "F1ROdu4rJoflTwxfJtRlAcvAgae"
    ]
   },
   "QpazdDsIFoGundx680KleZaHgme": {
@@ -10260,14 +10261,14 @@
    ],
    "seq": "6"
   },
-  "PUxVdtP16o0ij2xdLHVlAqdog9b": {
+  "F1ROdu4rJoflTwxfJtRlAcvAgae": {
    "type": "image",
    "parent_id": "GKsFdmZaQogKCRxHRYelncm8gJf",
    "children": [],
    "image": {
-    "token": "JvGtb2G06oVR1Kx6QaqlQucXgIf",
-    "width": 1125,
-    "height": 2436
+    "token": "Ni7tbcbyxoibNZxNSZel2Ek2gce",
+    "width": 1500,
+    "height": 3248
    }
   },
   "B8SKdA12Soo34fxRprMlFCSTgdU": {
@@ -10275,7 +10276,7 @@
    "parent_id": "Rz3cdBfc7olpsGxICnmlJYlFgHc",
    "children": [
     "Zc2ZdrJ7voX9KJxP4QXld2o1gZf",
-    "OoqXdop6poLJsCxAoN0lyA1PgKe"
+    "NvGsdQWymoWYXBx2IYNlaaD1gJb"
    ]
   },
   "Zc2ZdrJ7voX9KJxP4QXld2o1gZf": {
@@ -10298,14 +10299,14 @@
    ],
    "seq": "7"
   },
-  "OoqXdop6poLJsCxAoN0lyA1PgKe": {
+  "NvGsdQWymoWYXBx2IYNlaaD1gJb": {
    "type": "image",
    "parent_id": "B8SKdA12Soo34fxRprMlFCSTgdU",
    "children": [],
    "image": {
-    "token": "V4S0bF8Azo052IxT6tRlDRbGgDh",
-    "width": 1125,
-    "height": 2436
+    "token": "IlidbaSNGo5TwRxAonJlXGSZgNd",
+    "width": 1500,
+    "height": 3248
    }
   },
   "KJ4Pd9e6Jof42rxzxeYlUzw3gwb": {
@@ -10313,8 +10314,8 @@
    "parent_id": "Rz3cdBfc7olpsGxICnmlJYlFgHc",
    "children": [
     "UjAEdX3H3oteanxuuIzljarqgSd",
-    "J9kGdzolDop3U4xP0rolUUOagth",
-    "LoPOdGHQDo8VDOxDesPlyThAgdf"
+    "BWjUdrxyToYAeqxuYl3l0LcBgvb",
+    "UYqcdmJnDo2tkwxZN8Gl8DangSg"
    ]
   },
   "UjAEdX3H3oteanxuuIzljarqgSd": {
@@ -10329,31 +10330,31 @@
      }
     },
     {
-     "s": "\n畫面顯示「設定失敗，請再試一次」時，請核對車牌，再點擊【確認啟用】。\n畫面顯示「車牌無法啟用」時，請核對車牌，需要更正時點擊【修改車牌】。\n"
+     "s": "\n畫面顯示「設定失敗，請再試一次」時，請核對車牌，再點擊【確認啟用】（圖 1）。\n畫面顯示「車牌無法啟用」時，請核對車牌，需要更正時點擊【修改車牌】（圖 2）。\n"
     },
     {
-     "s": "車牌正確但仍無法啟用時，請聯絡客服。"
+     "s": "車牌正確但仍無法啟用時，點擊【聯絡客服】。"
     }
    ]
   },
-  "J9kGdzolDop3U4xP0rolUUOagth": {
+  "BWjUdrxyToYAeqxuYl3l0LcBgvb": {
    "type": "image",
    "parent_id": "KJ4Pd9e6Jof42rxzxeYlUzw3gwb",
    "children": [],
    "image": {
-    "token": "JFbAb29CMoVmmfx5gdllN5F2goe",
-    "width": 1125,
-    "height": 2436
+    "token": "RH4xbmozmoYF2pxILNNlmk3bgFc",
+    "width": 1500,
+    "height": 3248
    }
   },
-  "LoPOdGHQDo8VDOxDesPlyThAgdf": {
+  "UYqcdmJnDo2tkwxZN8Gl8DangSg": {
    "type": "image",
    "parent_id": "KJ4Pd9e6Jof42rxzxeYlUzw3gwb",
    "children": [],
    "image": {
-    "token": "ElqxbteW9od797xDLtXlS9sOgEb",
-    "width": 1125,
-    "height": 2436
+    "token": "GXnnb4JM6oOsXhxImMVlrIc4g3o",
+    "width": 1500,
+    "height": 3248
    }
   },
   "AStGdsQfSoKSocx4FqQlm6SmgQg": {
@@ -10381,7 +10382,7 @@
    "parent_id": "UdLpdW8YGop2wqxKoF7l38UCgXg",
    "children": [
     "P2lodIRAqonYaQxVczWlBWLQgLd",
-    "ChXBd0rkAovQu4x6O8clm70xgRd"
+    "PRCAdSm9DoZbYsxpD3rl1XWEg44"
    ]
   },
   "P2lodIRAqonYaQxVczWlBWLQgLd": {
@@ -10404,14 +10405,14 @@
    ],
    "seq": "1"
   },
-  "ChXBd0rkAovQu4x6O8clm70xgRd": {
+  "PRCAdSm9DoZbYsxpD3rl1XWEg44": {
    "type": "image",
    "parent_id": "YUlidukOxozHewxdwvRlAVO7gPe",
    "children": [],
    "image": {
-    "token": "A6tbbDUcQoCR7lxYlCelkF3Bg1S",
-    "width": 1125,
-    "height": 2436
+    "token": "AiSTbvjTqoW7BXx18ESlSDTZgXe",
+    "width": 1500,
+    "height": 3248
    }
   },
   "FXuydm1NOophf4xLLGil39ktgad": {
@@ -10419,7 +10420,7 @@
    "parent_id": "UdLpdW8YGop2wqxKoF7l38UCgXg",
    "children": [
     "Dh1zdVmCtolsyPxTjiHlku5mg8Q",
-    "KSPwdQXNno1G4pxqm9MloFOvgSd"
+    "BI4MdfJPYoyjIuxVz0IluOEtg5f"
    ]
   },
   "Dh1zdVmCtolsyPxTjiHlku5mg8Q": {
@@ -10442,14 +10443,14 @@
    ],
    "seq": "2"
   },
-  "KSPwdQXNno1G4pxqm9MloFOvgSd": {
+  "BI4MdfJPYoyjIuxVz0IluOEtg5f": {
    "type": "image",
    "parent_id": "FXuydm1NOophf4xLLGil39ktgad",
    "children": [],
    "image": {
-    "token": "UfWAbjuZook6iVx6mUrltb5TgSb",
-    "width": 1125,
-    "height": 2436
+    "token": "SogLbywFgoeVBzxNnpMlx8DMgWg",
+    "width": 1500,
+    "height": 3248
    }
   },
   "WaZgdLUk5o6pXox4bisloPnGg9g": {
@@ -10457,7 +10458,7 @@
    "parent_id": "UdLpdW8YGop2wqxKoF7l38UCgXg",
    "children": [
     "LSvAdKDNRoAgstxybNwlb2orgWe",
-    "OqkZddWCsocVaGx6SUflz81Sg5e"
+    "UmlLdfL6soGhJBx6eqdlO7bBgNe"
    ]
   },
   "LSvAdKDNRoAgstxybNwlb2orgWe": {
@@ -10480,14 +10481,14 @@
    ],
    "seq": "3"
   },
-  "OqkZddWCsocVaGx6SUflz81Sg5e": {
+  "UmlLdfL6soGhJBx6eqdlO7bBgNe": {
    "type": "image",
    "parent_id": "WaZgdLUk5o6pXox4bisloPnGg9g",
    "children": [],
    "image": {
-    "token": "WoWHb2KkNo54DJxeXnHlRvKqgtf",
-    "width": 1125,
-    "height": 2766
+    "token": "I7Tabj5lnowGM2xrKVRlRLNagqc",
+    "width": 1500,
+    "height": 3688
    }
   },
   "JsgJdK256oG45KxUyx6lg1BRg1g": {
@@ -10495,8 +10496,8 @@
    "parent_id": "UdLpdW8YGop2wqxKoF7l38UCgXg",
    "children": [
     "ETDvdrgMHoBtbRxqAh1lDNOmg4c",
-    "F4Q5djgjioTINuxNVZwl4RWagme",
-    "G5EJdcl0ToULjPx1qz1lh4HTgIf"
+    "TRo8d1oVboLF4lxvEP2ljiYsg9e",
+    "TQPzdInl5o5HekxV2xwl0dRcgNc"
    ]
   },
   "ETDvdrgMHoBtbRxqAh1lDNOmg4c": {
@@ -10511,7 +10512,7 @@
      }
     },
     {
-     "s": "\n點擊地圖上的停車場，即可查看空位與費率；點擊【導航】可前往停車場。\n點擊資訊卡，可查看營業時間、剩餘車位與各時段費率。\n"
+     "s": "\n點擊地圖上的停車場，即可查看空位與費率；點擊【導航】可前往停車場（圖 1）。\n點擊資訊卡，可查看營業時間、剩餘車位與各時段費率（圖 2）。\n"
     },
     {
      "s": "車位資訊可能非即時，請以現場為準。"
@@ -10519,24 +10520,24 @@
    ],
    "seq": "4"
   },
-  "F4Q5djgjioTINuxNVZwl4RWagme": {
+  "TRo8d1oVboLF4lxvEP2ljiYsg9e": {
    "type": "image",
    "parent_id": "JsgJdK256oG45KxUyx6lg1BRg1g",
    "children": [],
    "image": {
-    "token": "FubGbAbWPo7y4TxCC0QlxzdrgZf",
-    "width": 1125,
-    "height": 2436
+    "token": "WgWnbKQykoswlCxGV73lQG7Tg5f",
+    "width": 1500,
+    "height": 3248
    }
   },
-  "G5EJdcl0ToULjPx1qz1lh4HTgIf": {
+  "TQPzdInl5o5HekxV2xwl0dRcgNc": {
    "type": "image",
    "parent_id": "JsgJdK256oG45KxUyx6lg1BRg1g",
    "children": [],
    "image": {
-    "token": "Yb1Gb49DSonRwVxJAPIlStgTgBe",
-    "width": 1125,
-    "height": 2436
+    "token": "HROnbZBlRoaeZLxjLmBlVcLwgZc",
+    "width": 1500,
+    "height": 3248
    }
   },
   "INRidOkonoI1FGxIFXvlGlZPgGf": {
@@ -10577,7 +10578,7 @@
    "parent_id": "JQCWdNM7AoiOkgx0rlPlDa4Sgle",
    "children": [
     "JYqrdeozloiG4fxcKfqlySdJgHf",
-    "M313dzAFVoio4dxTqTDlRAopg2e"
+    "FCrGdo1fPoaPqHxLvZildYvPgyh"
    ]
   },
   "JYqrdeozloiG4fxcKfqlySdJgHf": {
@@ -10600,14 +10601,14 @@
    ],
    "seq": "1"
   },
-  "M313dzAFVoio4dxTqTDlRAopg2e": {
+  "FCrGdo1fPoaPqHxLvZildYvPgyh": {
    "type": "image",
    "parent_id": "WqX5dtdTvoeVz9xTE7BlrBh8g9e",
    "children": [],
    "image": {
-    "token": "T95Tb5wA3oEEwUxb4SmlNIS9gDf",
-    "width": 1125,
-    "height": 2436
+    "token": "VkApboQjhoWY9Hxh46Xln5KJgBb",
+    "width": 1500,
+    "height": 3248
    }
   },
   "PvGedzuopoAFjUxCmxVlCC0xgif": {
@@ -10615,7 +10616,7 @@
    "parent_id": "JQCWdNM7AoiOkgx0rlPlDa4Sgle",
    "children": [
     "GWYEdvbN8oPJg9xCbQllImKQgob",
-    "E5cmdTR65o5JnRxKlwXlzAtAgSh"
+    "SBZQdjEm3oFRrSxp1TglA1BugDd"
    ]
   },
   "GWYEdvbN8oPJg9xCbQllImKQgob": {
@@ -10638,14 +10639,14 @@
    ],
    "seq": "2"
   },
-  "E5cmdTR65o5JnRxKlwXlzAtAgSh": {
+  "SBZQdjEm3oFRrSxp1TglA1BugDd": {
    "type": "image",
    "parent_id": "PvGedzuopoAFjUxCmxVlCC0xgif",
    "children": [],
    "image": {
-    "token": "RD4bbHFOLo7Ramxsn8QlNNHmgce",
-    "width": 1125,
-    "height": 2436
+    "token": "D30Rb4OHVoxrIJxthlwlAHangAh",
+    "width": 1500,
+    "height": 3248
    }
   },
   "GPrzdht6hoJ4sqxwUEIlS3k7goe": {
@@ -10691,8 +10692,8 @@
    "parent_id": "JQCWdNM7AoiOkgx0rlPlDa4Sgle",
    "children": [
     "Nrj6dh0fYo8JOgx6Ld7lrzuNg0f",
-    "FNHCdN896oXy01x68xUl6QNzgod",
-    "Txfdd91tpohdc9x035alKim1gxh"
+    "L859dG2SxocqTIx3IuUlN68tgIc",
+    "AeEGdUdfKootGRx30vPlh7HNgWh"
    ]
   },
   "Nrj6dh0fYo8JOgx6Ld7lrzuNg0f": {
@@ -10707,32 +10708,141 @@
      }
     },
     {
-     "s": "\n"
+     "s": "\n找電地圖下方會顯示充電狀態（圖 1）。\n"
     },
     {
-     "s": "找電地圖下方會同時顯示充電與停車狀態，左右滑動即可切換。"
+     "s": "向左滑動，即可查看停車狀態（圖 2）。"
     }
    ]
   },
-  "FNHCdN896oXy01x68xUl6QNzgod": {
+  "L859dG2SxocqTIx3IuUlN68tgIc": {
    "type": "image",
    "parent_id": "AtEGdDzGHoJVwKxGGeTlsh2jgGd",
    "children": [],
    "image": {
-    "token": "EucTbqhLvoy1TExb06NlGXHHgGf",
-    "width": 1125,
-    "height": 2436
+    "token": "K73XbXnBaowzgzxXx9ol93Algcg",
+    "width": 1500,
+    "height": 3248
    }
   },
-  "Txfdd91tpohdc9x035alKim1gxh": {
+  "AeEGdUdfKootGRx30vPlh7HNgWh": {
    "type": "image",
    "parent_id": "AtEGdDzGHoJVwKxGGeTlsh2jgGd",
    "children": [],
    "image": {
-    "token": "Isk3betlPooYEQxdd7zlSiVZg5d",
-    "width": 1125,
-    "height": 2436
+    "token": "Au6PbWPTgoVeDJxGA4ulllFwgwe",
+    "width": 1500,
+    "height": 3248
    }
+  },
+  "WnbZdAJf0oUnbox6VaclmSLEgCc": {
+   "type": "grid",
+   "parent_id": "JCQpdZZcmojVijxSpnJlCS8TgKL",
+   "children": [
+    "DzF7dpRS5ojCWsxkyljlOt4rgdf",
+    "TWLOdjh9eoIsV6x1bhylCgyMg4c",
+    "NzbadS1Tso25jpxjoToljFZ7ged",
+    "OlRqdqHiloXNY2xr3BAlbwQogTc"
+   ]
+  },
+  "DzF7dpRS5ojCWsxkyljlOt4rgdf": {
+   "type": "grid_column",
+   "parent_id": "WnbZdAJf0oUnbox6VaclmSLEgCc",
+   "children": [
+    "Nhrbduc0corpctxshZTlAnmqgVU",
+    "MPiDdrvCSo972HxDyoBlkiaFgGc",
+    "DmDudiN9doh9LmxrmcMlTOQpgzh"
+   ]
+  },
+  "Nhrbduc0corpctxshZTlAnmqgVU": {
+   "type": "text",
+   "parent_id": "DzF7dpRS5ojCWsxkyljlOt4rgdf",
+   "children": [],
+   "runs": [
+    {
+     "s": "停車費與充電費合併收取時：",
+     "a": {
+      "bold": "true"
+     }
+    },
+    {
+     "s": "\n部分停車場（例如部分 City Charging 站點）會合併收取停車費與充電費，停車場頁面會顯示提醒（圖 1）。\n只停車、沒有充電：離場後照常自動扣款。\n"
+    },
+    {
+     "s": "有在場內充電：停車費不會自動扣款，離場前請到繳費機繳清停車費與充電費（圖 2）。"
+    }
+   ]
+  },
+  "MPiDdrvCSo972HxDyoBlkiaFgGc": {
+   "type": "image",
+   "parent_id": "DzF7dpRS5ojCWsxkyljlOt4rgdf",
+   "children": [],
+   "image": {
+    "token": "EDuzb3SUHoO3VqxjK48lN2neg0g",
+    "width": 1500,
+    "height": 3248
+   }
+  },
+  "DmDudiN9doh9LmxrmcMlTOQpgzh": {
+   "type": "image",
+   "parent_id": "DzF7dpRS5ojCWsxkyljlOt4rgdf",
+   "children": [],
+   "image": {
+    "token": "Tu2LbOwzGokaJwxtnSQlvNVggUb",
+    "width": 1500,
+    "height": 3248
+   }
+  },
+  "TWLOdjh9eoIsV6x1bhylCgyMg4c": {
+   "type": "grid_column",
+   "parent_id": "WnbZdAJf0oUnbox6VaclmSLEgCc",
+   "children": [
+    "VMtsdopEbojPPrxuC5Gl9N8dg6d"
+   ]
+  },
+  "VMtsdopEbojPPrxuC5Gl9N8dg6d": {
+   "type": "text",
+   "parent_id": "TWLOdjh9eoIsV6x1bhylCgyMg4c",
+   "children": [],
+   "runs": [
+    {
+     "s": ""
+    }
+   ]
+  },
+  "NzbadS1Tso25jpxjoToljFZ7ged": {
+   "type": "grid_column",
+   "parent_id": "WnbZdAJf0oUnbox6VaclmSLEgCc",
+   "children": [
+    "NNmLdEbnZofeDLxRlzElVOhggwb"
+   ]
+  },
+  "NNmLdEbnZofeDLxRlzElVOhggwb": {
+   "type": "text",
+   "parent_id": "NzbadS1Tso25jpxjoToljFZ7ged",
+   "children": [],
+   "runs": [
+    {
+     "s": ""
+    }
+   ]
+  },
+  "OlRqdqHiloXNY2xr3BAlbwQogTc": {
+   "type": "grid_column",
+   "parent_id": "WnbZdAJf0oUnbox6VaclmSLEgCc",
+   "children": [
+    "FV1YdpfPjoc9f9x6esjlwQBYgbe"
+   ]
+  },
+  "FV1YdpfPjoc9f9x6esjlwQBYgbe": {
+   "type": "text",
+   "parent_id": "OlRqdqHiloXNY2xr3BAlbwQogTc",
+   "children": [],
+   "runs": [
+    {
+     "s": ""
+    }
+   ]
   },
   "GqFNdIjH7o9jC7x4iSTlCzCygGb": {
    "type": "heading2",
@@ -10769,7 +10879,7 @@
    "parent_id": "QdVDdfIo2oBoARxsOqHlJo8Xgvd",
    "children": [
     "JgPMdSWpdoErYvxHsGcl5U5Jgfe",
-    "A2YLdfEVfoNaEixkVo2lx4n2g1f"
+    "P55Ld0EtJoFjItxqyXZlaEDZgzg"
    ]
   },
   "JgPMdSWpdoErYvxHsGcl5U5Jgfe": {
@@ -10792,14 +10902,14 @@
    ],
    "seq": "1"
   },
-  "A2YLdfEVfoNaEixkVo2lx4n2g1f": {
+  "P55Ld0EtJoFjItxqyXZlaEDZgzg": {
    "type": "image",
    "parent_id": "N07Nd1tmyoJWJMx2BShlslaagGd",
    "children": [],
    "image": {
-    "token": "O1GtbjfSAoBOqDxkJb5lvnyAgdf",
-    "width": 1125,
-    "height": 2436
+    "token": "Nxnab2c66oDgEDxRmgHl5W0wgpd",
+    "width": 1500,
+    "height": 3248
    }
   },
   "RpHRdfsyXou2HDxHImalnrtogZb": {
@@ -10807,7 +10917,7 @@
    "parent_id": "QdVDdfIo2oBoARxsOqHlJo8Xgvd",
    "children": [
     "QvIcdi5n9owmlmx1iOZlTie4gZe",
-    "FYXbdw1jIoFQ8uxGvv4lxbvTgZf"
+    "RsR2dhP6HobJPixJHIpl1NSxgoc"
    ]
   },
   "QvIcdi5n9owmlmx1iOZlTie4gZe": {
@@ -10830,14 +10940,14 @@
    ],
    "seq": "2"
   },
-  "FYXbdw1jIoFQ8uxGvv4lxbvTgZf": {
+  "RsR2dhP6HobJPixJHIpl1NSxgoc": {
    "type": "image",
    "parent_id": "RpHRdfsyXou2HDxHImalnrtogZb",
    "children": [],
    "image": {
-    "token": "W33mbEVAtouwC6xmpyqlznhWgPf",
-    "width": 1125,
-    "height": 2436
+    "token": "OiOKbt0ENoFDpPxgbYBlehqogcL",
+    "width": 1500,
+    "height": 3248
    }
   },
   "TJjIdvxhMomFsXx2B5SlixOZggb": {
@@ -10845,7 +10955,7 @@
    "parent_id": "QdVDdfIo2oBoARxsOqHlJo8Xgvd",
    "children": [
     "QgcidGTYgoFvdExH66Alco7Bgzg",
-    "Q7EadWim5oz5xxxXMjml2mzOgIc"
+    "Tl9ZdDWxToom2pxjL4LluU9zg9w"
    ]
   },
   "QgcidGTYgoFvdExH66Alco7Bgzg": {
@@ -10868,14 +10978,14 @@
    ],
    "seq": "3"
   },
-  "Q7EadWim5oz5xxxXMjml2mzOgIc": {
+  "Tl9ZdDWxToom2pxjL4LluU9zg9w": {
    "type": "image",
    "parent_id": "TJjIdvxhMomFsXx2B5SlixOZggb",
    "children": [],
    "image": {
-    "token": "Gu4gb1Uoqo1idcxno7Ol0HTrgNz",
-    "width": 1125,
-    "height": 2436
+    "token": "Bnd8bGcqroNnUExjdMblE4uqgYc",
+    "width": 1500,
+    "height": 3248
    }
   },
   "ZMEDdotrToMQMfxxc9Qli0Iagje": {
@@ -10884,7 +10994,7 @@
    "children": [
     "DlHIdqhLnoYaJHxAzv2lfayKgWb",
     "VfcVdvqO4oUNgWxBvUQlZx5DgSc",
-    "ACRndLW12oQ2bdxR5vqlzdTwgAf"
+    "Lo1Vdj0djowG7txnFsvldZaDg7i"
    ]
   },
   "DlHIdqhLnoYaJHxAzv2lfayKgWb": {
@@ -10899,10 +11009,10 @@
      }
     },
     {
-     "s": "\n退款申請受理後，付款狀態會顯示「退款處理中」。\n"
+     "s": "\n退款申請受理後，付款狀態會顯示「退款處理中」（圖 1）。\n"
     },
     {
-     "s": "退款完成後會顯示「已退款」，並列出退款時間與金額。"
+     "s": "退款完成後會顯示「已退款」，並列出退款時間與金額（圖 2）。"
     }
    ]
   },
@@ -10916,14 +11026,14 @@
     "height": 2658
    }
   },
-  "ACRndLW12oQ2bdxR5vqlzdTwgAf": {
+  "Lo1Vdj0djowG7txnFsvldZaDg7i": {
    "type": "image",
    "parent_id": "ZMEDdotrToMQMfxxc9Qli0Iagje",
    "children": [],
    "image": {
-    "token": "Imy7bsYMToXCzEx4xSClY84cgJb",
-    "width": 1125,
-    "height": 2676
+    "token": "GVgab6o7kor8x4xe9A7lt78Ngtf",
+    "width": 1500,
+    "height": 3568
    }
   },
   "B9tddribdoPzzExl37vld6S0gxg": {
@@ -10964,7 +11074,7 @@
    "parent_id": "JvfId49xloIyGExFpBDlk3OMgsb",
    "children": [
     "UpCZd1qxUoD5PBx8tHLlpEdlgbt",
-    "Iprgd2dUco8sIfxxwDmlWHeUgkY"
+    "BqiFdzYyMou0O0xBE5nloxKRgUe"
    ]
   },
   "UpCZd1qxUoD5PBx8tHLlpEdlgbt": {
@@ -10987,14 +11097,14 @@
    ],
    "seq": "1"
   },
-  "Iprgd2dUco8sIfxxwDmlWHeUgkY": {
+  "BqiFdzYyMou0O0xBE5nloxKRgUe": {
    "type": "image",
    "parent_id": "C6lsdwyeYoz8kGxExr6lzLBOgMh",
    "children": [],
    "image": {
-    "token": "SX4wbDrUYotT7KxgSailD0gLgAg",
-    "width": 1125,
-    "height": 2436
+    "token": "IYYzbC83jogJ9fxDSV1ljPfNgmg",
+    "width": 1500,
+    "height": 3248
    }
   },
   "HJk3dWE4ZogaN7x2nv0lNZ9jghg": {
@@ -11002,7 +11112,7 @@
    "parent_id": "JvfId49xloIyGExFpBDlk3OMgsb",
    "children": [
     "YS2LdBcamo1kmsxRAUclE90fgXY",
-    "N3BNdwPIHo6eQKxrHUul2JcZg7c"
+    "GcPRddkisohs2oxM0qOlTQPagf5"
    ]
   },
   "YS2LdBcamo1kmsxRAUclE90fgXY": {
@@ -11025,14 +11135,14 @@
    ],
    "seq": "2"
   },
-  "N3BNdwPIHo6eQKxrHUul2JcZg7c": {
+  "GcPRddkisohs2oxM0qOlTQPagf5": {
    "type": "image",
    "parent_id": "HJk3dWE4ZogaN7x2nv0lNZ9jghg",
    "children": [],
    "image": {
-    "token": "DUg3bGhkzoUFBDxjKD5luYE9gXg",
-    "width": 1125,
-    "height": 2436
+    "token": "MjiibqLigoN9UGxvO8rlAxXigxg",
+    "width": 1500,
+    "height": 3248
    }
   },
   "KSjNdTTIyo02Czx51anlnhTTgUb": {
@@ -11040,7 +11150,7 @@
    "parent_id": "JvfId49xloIyGExFpBDlk3OMgsb",
    "children": [
     "Y66udjQXrocMCGxJwzYlR2ChgMb",
-    "HcGCdL1qboyEYQxRTuqlRlmIgpB"
+    "HzYVdldnNoz0GExTtxOl1Bkdgfg"
    ]
   },
   "Y66udjQXrocMCGxJwzYlR2ChgMb": {
@@ -11063,14 +11173,14 @@
    ],
    "seq": "3"
   },
-  "HcGCdL1qboyEYQxRTuqlRlmIgpB": {
+  "HzYVdldnNoz0GExTtxOl1Bkdgfg": {
    "type": "image",
    "parent_id": "KSjNdTTIyo02Czx51anlnhTTgUb",
    "children": [],
    "image": {
-    "token": "PfTPb7IloopraNxcP63ln0yIgxc",
-    "width": 1125,
-    "height": 2610
+    "token": "Yq2KbwRj8oRaCzxTZQml1iZwgBh",
+    "width": 1500,
+    "height": 3480
    }
   },
   "HFw5dGzmlokriMxneyglOscQgle": {
@@ -11078,7 +11188,7 @@
    "parent_id": "JvfId49xloIyGExFpBDlk3OMgsb",
    "children": [
     "Vc7NdCfyloDVylxWl4rl7n3Jgxe",
-    "VgBadVL0MoiVjfxpMrFlLR1Xg0o"
+    "Ca0Xd4p74omS4QxrXnkljtQQgTb"
    ]
   },
   "Vc7NdCfyloDVylxWl4rl7n3Jgxe": {
@@ -11101,14 +11211,14 @@
    ],
    "seq": "4"
   },
-  "VgBadVL0MoiVjfxpMrFlLR1Xg0o": {
+  "Ca0Xd4p74omS4QxrXnkljtQQgTb": {
    "type": "image",
    "parent_id": "HFw5dGzmlokriMxneyglOscQgle",
    "children": [],
    "image": {
-    "token": "PSrmbjEyVoVV1bxwSgbl6iWSgUg",
-    "width": 1125,
-    "height": 2436
+    "token": "ArB0b3h5Uopk60xAgzQltf5Cgcf",
+    "width": 1500,
+    "height": 3248
    }
   },
   "UneydhuwpoxcGIxNXcElrvBDg1d": {
@@ -11126,8 +11236,8 @@
    "parent_id": "UneydhuwpoxcGIxNXcElrvBDg1d",
    "children": [
     "OhjXdKkybohKnMxSf2Gl8tRTgKV",
-    "S5lgdRojlonk3jxyp6KlHkAvgYb",
-    "PqpjdQ65EoC0RHxkdIxlArirgAy"
+    "Ih5wdmjwVoMjguxd1i2l9hIngDA",
+    "ItlndQgbGoK4IfxBl6WlbWJ9gQe"
    ]
   },
   "OhjXdKkybohKnMxSf2Gl8tRTgKV": {
@@ -11142,32 +11252,32 @@
      }
     },
     {
-     "s": "\n所有待付款帳單繳清後，系統會自動恢復自動扣款。\n"
+     "s": "\n所有待付款帳單繳清後，系統會重新啟用自動扣款。\n"
     },
     {
-     "s": "恢復期間會顯示「正在恢復自動扣款中」，完成後顯示「已啟用」。"
+     "s": "恢復期間會顯示「正在恢復自動扣款中」（圖 1），完成後顯示「已啟用」（圖 2）。"
     }
    ],
    "seq": "5"
   },
-  "S5lgdRojlonk3jxyp6KlHkAvgYb": {
+  "Ih5wdmjwVoMjguxd1i2l9hIngDA": {
    "type": "image",
    "parent_id": "SCtNdBcYWoRd6nxhZ5rlll2Gghn",
    "children": [],
    "image": {
-    "token": "Y9O5baP6tos0kDxPeALl22Ywgdb",
-    "width": 1125,
-    "height": 2436
+    "token": "DWpybM4vVo7vWoxstamlQaIkgyc",
+    "width": 1500,
+    "height": 3248
    }
   },
-  "PqpjdQ65EoC0RHxkdIxlArirgAy": {
+  "ItlndQgbGoK4IfxBl6WlbWJ9gQe": {
    "type": "image",
    "parent_id": "SCtNdBcYWoRd6nxhZ5rlll2Gghn",
    "children": [],
    "image": {
-    "token": "GNwdbNtVOoEZ2zx4nCtlSO9agvf",
-    "width": 1125,
-    "height": 2436
+    "token": "Nhu7bjmFto9aCOxyhspl895Jgge",
+    "width": 1500,
+    "height": 3248
    }
   },
   "Qpgld6bZloeEdbxYz7YlwNCcg5b": {
@@ -11175,7 +11285,7 @@
    "parent_id": "UneydhuwpoxcGIxNXcElrvBDg1d",
    "children": [
     "EnKwdK1YJofkCJxzmiWluCungsb",
-    "DEKZdkKzlooVAxxookolZFDjgGh"
+    "Kx0Vd7QHYoX0lgxAqYElCCGfgAf"
    ]
   },
   "EnKwdK1YJofkCJxzmiWluCungsb": {
@@ -11190,21 +11300,21 @@
      }
     },
     {
-     "s": "\n"
+     "s": "\n畫面顯示「自動扣款恢復失敗」時，點擊【重試】。\n"
     },
     {
-     "s": "畫面顯示「自動扣款恢復失敗」時，點擊【重試】。"
+     "s": "恢復前，停車請依現場指示繳費。"
     }
    ]
   },
-  "DEKZdkKzlooVAxxookolZFDjgGh": {
+  "Kx0Vd7QHYoX0lgxAqYElCCGfgAf": {
    "type": "image",
    "parent_id": "Qpgld6bZloeEdbxYz7YlwNCcg5b",
    "children": [],
    "image": {
-    "token": "UXqwbZVnsooor3xzlYJlQFprgKc",
-    "width": 1125,
-    "height": 2436
+    "token": "OA7ZbEGnBopebDxxjgQlaMkPg2f",
+    "width": 1500,
+    "height": 3248
    }
   },
   "BkDOd1MxYoDFpWx3SXmlfY9VgLf": {
@@ -11212,7 +11322,7 @@
    "parent_id": "UneydhuwpoxcGIxNXcElrvBDg1d",
    "children": [
     "B4rKdL3wdolisNxrc7llNenKgLf",
-    "UliZd7S7HomoFDxvtIylwSjigUh"
+    "F0JLd6DhpoqTwNx4q4xlN1Ozgqg"
    ]
   },
   "B4rKdL3wdolisNxrc7llNenKgLf": {
@@ -11227,21 +11337,21 @@
      }
     },
     {
-     "s": "\n"
+     "s": "\n畫面顯示「付款方式已失效」時，點擊【重新設定】。\n"
     },
     {
-     "s": "畫面顯示「付款方式已失效」時，點擊【重新設定】。"
+     "s": "設定完成前，停車請依現場指示繳費。"
     }
    ]
   },
-  "UliZd7S7HomoFDxvtIylwSjigUh": {
+  "F0JLd6DhpoqTwNx4q4xlN1Ozgqg": {
    "type": "image",
    "parent_id": "BkDOd1MxYoDFpWx3SXmlfY9VgLf",
    "children": [],
    "image": {
-    "token": "QDTTbzhRzoKGPLx5INRlcNrigZd",
-    "width": 1125,
-    "height": 2436
+    "token": "Dqf7bC71HowjFuxYEVolCSmpg1g",
+    "width": 1500,
+    "height": 3248
    }
   },
   "AuxjdsUc0oS17IxodwllIy2Lgth": {
@@ -11249,7 +11359,7 @@
    "parent_id": "UneydhuwpoxcGIxNXcElrvBDg1d",
    "children": [
     "HQD2dshNAokOQnxHNmWlOLlugAb",
-    "KiAidzrdVoCj9rxzvP4l8ED0gFb"
+    "UFnkdPMwDoRw0OxAEb9lvtgDgMh"
    ]
   },
   "HQD2dshNAokOQnxHNmWlOLlugAb": {
@@ -11271,14 +11381,14 @@
     }
    ]
   },
-  "KiAidzrdVoCj9rxzvP4l8ED0gFb": {
+  "UFnkdPMwDoRw0OxAEb9lvtgDgMh": {
    "type": "image",
    "parent_id": "AuxjdsUc0oS17IxodwllIy2Lgth",
    "children": [],
    "image": {
-    "token": "SWVbbekNFohXrbxK0DilP6vng6c",
-    "width": 1125,
-    "height": 2640
+    "token": "VPbbb96t2oF4yJxiU5FlbtbRgbd",
+    "width": 1500,
+    "height": 3520
    }
   },
   "NCYpd7bEwoNYqvx8XJ8lAKgdgYf": {
@@ -11326,7 +11436,7 @@
    "parent_id": "KElldy9EhogfGuxqFx0lew8ZgRf",
    "children": [
     "PDbidDXhmo54GgxzUbmlWLVcgNf",
-    "Eyh2drWXUorDAkxcfrllovwKg6c"
+    "Bb5VdxKS3opVHMxJb2Mlgy3GgLc"
    ]
   },
   "PDbidDXhmo54GgxzUbmlWLVcgNf": {
@@ -11349,14 +11459,14 @@
    ],
    "seq": "1"
   },
-  "Eyh2drWXUorDAkxcfrllovwKg6c": {
+  "Bb5VdxKS3opVHMxJb2Mlgy3GgLc": {
    "type": "image",
    "parent_id": "X5UJdo63goIQYZxGxyUl3pP6gjg",
    "children": [],
    "image": {
-    "token": "RknGbPLeWoAgmQxpWO7lNpZHgac",
-    "width": 1125,
-    "height": 2436
+    "token": "YdvKbCCa6ouBdIxudiflFcAGgyb",
+    "width": 1500,
+    "height": 3248
    }
   },
   "L5vkdJqiYo9ndjxyrszliEymgoh": {
@@ -11364,7 +11474,7 @@
    "parent_id": "KElldy9EhogfGuxqFx0lew8ZgRf",
    "children": [
     "DAqDdzesAowUYfxedk6lkurpgOb",
-    "XJ3Wd173tolDsdxGP3klRYIOgEd"
+    "Nes7dEQu2oRNHuxT4hWlW47Vggd"
    ]
   },
   "DAqDdzesAowUYfxedk6lkurpgOb": {
@@ -11387,14 +11497,14 @@
    ],
    "seq": "2"
   },
-  "XJ3Wd173tolDsdxGP3klRYIOgEd": {
+  "Nes7dEQu2oRNHuxT4hWlW47Vggd": {
    "type": "image",
    "parent_id": "L5vkdJqiYo9ndjxyrszliEymgoh",
    "children": [],
    "image": {
-    "token": "DdDgbvNCloeHgrx1tf6lu2ozggg",
-    "width": 1125,
-    "height": 2436
+    "token": "OOu2bT9EVo7nYzxFc8DlYHwDgcd",
+    "width": 1500,
+    "height": 3248
    }
   },
   "Z189dvADqo3BNrx2bEVlXYu3gUe": {
@@ -11402,7 +11512,7 @@
    "parent_id": "KElldy9EhogfGuxqFx0lew8ZgRf",
    "children": [
     "TF9hdn7M9oQtw3x1hTnlTKF2g3c",
-    "FLZMdO91soM2Zzxy4FZll7ILgwc"
+    "Jnurdd0J5ofojhxe0islZ5ACgVf"
    ]
   },
   "TF9hdn7M9oQtw3x1hTnlTKF2g3c": {
@@ -11425,14 +11535,14 @@
    ],
    "seq": "3"
   },
-  "FLZMdO91soM2Zzxy4FZll7ILgwc": {
+  "Jnurdd0J5ofojhxe0islZ5ACgVf": {
    "type": "image",
    "parent_id": "Z189dvADqo3BNrx2bEVlXYu3gUe",
    "children": [],
    "image": {
-    "token": "Vyr6bLWcLoPvpVxVGExljItVgwd",
-    "width": 1125,
-    "height": 2436
+    "token": "JEOYb1SiWoqUCNxw04dlZ3O7gof",
+    "width": 1500,
+    "height": 3248
    }
   },
   "Ui9edJ8nzo3vjCxH0hulRv1Rgdc": {
@@ -11440,7 +11550,7 @@
    "parent_id": "KElldy9EhogfGuxqFx0lew8ZgRf",
    "children": [
     "OtCId6eHIo2dGfxzEB1lxxfkgZd",
-    "DqODdUroco6RQFxhUwXlaoBzgNa"
+    "Qzydd1d4OotNjTxA44Slxo7ngsb"
    ]
   },
   "OtCId6eHIo2dGfxzEB1lxxfkgZd": {
@@ -11463,14 +11573,14 @@
    ],
    "seq": "4"
   },
-  "DqODdUroco6RQFxhUwXlaoBzgNa": {
+  "Qzydd1d4OotNjTxA44Slxo7ngsb": {
    "type": "image",
    "parent_id": "Ui9edJ8nzo3vjCxH0hulRv1Rgdc",
    "children": [],
    "image": {
-    "token": "Vm2Hb35yGonalJxXNQWlLtGRgma",
-    "width": 1125,
-    "height": 2436
+    "token": "DxmsbSKeRobmlFxp7SYlPwrDgwh",
+    "width": 1500,
+    "height": 3248
    }
   },
   "MY6QdIXeSoms4yxGLSnlirzCgNd": {
@@ -11488,7 +11598,7 @@
    "parent_id": "MY6QdIXeSoms4yxGLSnlirzCgNd",
    "children": [
     "QCI2dicqNoiMmExyJijlBIzuguf",
-    "XvC1dA4TboToCmxdOMdlr85hg8b"
+    "OW6cdRuLwoXtuQxitHRl9PnCgKh"
    ]
   },
   "QCI2dicqNoiMmExyJijlBIzuguf": {
@@ -11510,14 +11620,14 @@
     }
    ]
   },
-  "XvC1dA4TboToCmxdOMdlr85hg8b": {
+  "OW6cdRuLwoXtuQxitHRl9PnCgKh": {
    "type": "image",
    "parent_id": "QFIGdzxh5oNUGSxPQFUloZNGgSe",
    "children": [],
    "image": {
-    "token": "CwPyblh0JojhOHxPBdalcrcfg8b",
-    "width": 1125,
-    "height": 2436
+    "token": "RBUfbyHzMonmSex2APPlXw03gNh",
+    "width": 1500,
+    "height": 3248
    }
   },
   "XGMadahIFoOciVxUGHelLWBLg6e": {
@@ -11525,7 +11635,7 @@
    "parent_id": "MY6QdIXeSoms4yxGLSnlirzCgNd",
    "children": [
     "XO5sdZAdpod4IFxA05vlwEepg4e",
-    "YYcRdXOzjoNtJHxCbYzlMMVag2d"
+    "AyENdqO0ioKzC1xkffWltdYlgSd"
    ]
   },
   "XO5sdZAdpod4IFxA05vlwEepg4e": {
@@ -11540,21 +11650,21 @@
      }
     },
     {
-     "s": "\n原車牌已移除，但新車牌尚未啟用。\n"
+     "s": "\n原車牌已移除，但新車牌尚未啟用，停車請依現場指示繳費。\n"
     },
     {
      "s": "點擊【重新設定車牌】，或點擊【聯絡客服】。"
     }
    ]
   },
-  "YYcRdXOzjoNtJHxCbYzlMMVag2d": {
+  "AyENdqO0ioKzC1xkffWltdYlgSd": {
    "type": "image",
    "parent_id": "XGMadahIFoOciVxUGHelLWBLg6e",
    "children": [],
    "image": {
-    "token": "Mf5WbniZNocz26x5PSqlZgMagwY",
-    "width": 1125,
-    "height": 2436
+    "token": "ZySMbPdvUoDTklxTvLqlBrFSgRh",
+    "width": 1500,
+    "height": 3248
    }
   },
   "SxfIdE9JMoLhlsxrpgPllvgZgXc": {
@@ -11562,7 +11672,8 @@
    "parent_id": "MY6QdIXeSoms4yxGLSnlirzCgNd",
    "children": [
     "CrLZd0txRo0RCkxgPXflWoJigxd",
-    "CE5Ld8NqRoJJ4bxZUG5lDnSDggb"
+    "R1HOdWtQuo8Y6HxPVstlnvTYgoT",
+    "Agm1dDZXcoy7z8xTZFjlI92OgNc"
    ]
   },
   "CrLZd0txRo0RCkxgPXflWoJigxd": {
@@ -11577,21 +11688,31 @@
      }
     },
     {
-     "s": "\n在【停車場】分頁，點擊已綁定的車牌。\n"
+     "s": "\n在【停車場】分頁，點擊已綁定的車牌（圖 1）。\n"
     },
     {
-     "s": "輸入新的車牌號碼後，點擊【確認啟用】。"
+     "s": "輸入新的車牌號碼後，點擊【確認啟用】（圖 2）。"
     }
    ]
   },
-  "CE5Ld8NqRoJJ4bxZUG5lDnSDggb": {
+  "R1HOdWtQuo8Y6HxPVstlnvTYgoT": {
    "type": "image",
    "parent_id": "SxfIdE9JMoLhlsxrpgPllvgZgXc",
    "children": [],
    "image": {
-    "token": "H0kgbylgToC9gRxw6xClV9DqgWg",
-    "width": 1125,
-    "height": 2436
+    "token": "NHCxboBisogcPDxqlzBlJjRJgtd",
+    "width": 1500,
+    "height": 3248
+   }
+  },
+  "Agm1dDZXcoy7z8xTZFjlI92OgNc": {
+   "type": "image",
+   "parent_id": "SxfIdE9JMoLhlsxrpgPllvgZgXc",
+   "children": [],
+   "image": {
+    "token": "GUvebDATOos5zdxrF7Wlig1AgRh",
+    "width": 1500,
+    "height": 3248
    }
   },
   "DwcXdviKdoZYX7xM8kMlepmXgKg": {
@@ -11646,7 +11767,7 @@
    "parent_id": "XCV9dvh7JoPxgGxbxOil2HT9gkh",
    "children": [
     "QRQydkkvAok936xMI4Sla9migBg",
-    "GpeZdSCTTob6c3xmZB0lnfN4gvd"
+    "OWdjdHOdpo9hMsxq2jilsbE8g34"
    ]
   },
   "QRQydkkvAok936xMI4Sla9migBg": {
@@ -11669,14 +11790,14 @@
    ],
    "seq": "1"
   },
-  "GpeZdSCTTob6c3xmZB0lnfN4gvd": {
+  "OWdjdHOdpo9hMsxq2jilsbE8g34": {
    "type": "image",
    "parent_id": "TfMpdzFzOo5zHsxjCKzlqN6fgYc",
    "children": [],
    "image": {
-    "token": "KkOZbQvLioE3ZoxxzYYlMqCqgYf",
-    "width": 1125,
-    "height": 2436
+    "token": "ZYPybt9SWoHjeVxHxlUl4QUugNg",
+    "width": 1500,
+    "height": 3248
    }
   },
   "VPLrd6eUDoK9aAxVtvcl9TGTgKg": {
@@ -11684,7 +11805,7 @@
    "parent_id": "XCV9dvh7JoPxgGxbxOil2HT9gkh",
    "children": [
     "NH6ZdTenFojYHLxJED1lhVHcgIY",
-    "QpQ2dVnxWop858xdPSFlig34gYb"
+    "I5fUdEEdSoJPczxMKBklsUfxgId"
    ]
   },
   "NH6ZdTenFojYHLxJED1lhVHcgIY": {
@@ -11707,14 +11828,14 @@
    ],
    "seq": "2"
   },
-  "QpQ2dVnxWop858xdPSFlig34gYb": {
+  "I5fUdEEdSoJPczxMKBklsUfxgId": {
    "type": "image",
    "parent_id": "VPLrd6eUDoK9aAxVtvcl9TGTgKg",
    "children": [],
    "image": {
-    "token": "Dzttb7gmMoIobvxFKo6lwebJgFY",
-    "width": 1125,
-    "height": 2436
+    "token": "D6Z6b2IHVosjvOxXrD8lGDxCgwe",
+    "width": 1500,
+    "height": 3248
    }
   },
   "RMV9dOviPosPGnxqnAvlXepwgSh": {
@@ -11722,7 +11843,7 @@
    "parent_id": "XCV9dvh7JoPxgGxbxOil2HT9gkh",
    "children": [
     "EFK0dHoQ7oc7NRx0xBnlRRIkgke",
-    "WRzFdRfKJocFYSxLmfXlzBTUg1e"
+    "OgmSd6fkYonQ8DxkzBtlVUm1gqU"
    ]
   },
   "EFK0dHoQ7oc7NRx0xBnlRRIkgke": {
@@ -11745,14 +11866,14 @@
    ],
    "seq": "3"
   },
-  "WRzFdRfKJocFYSxLmfXlzBTUg1e": {
+  "OgmSd6fkYonQ8DxkzBtlVUm1gqU": {
    "type": "image",
    "parent_id": "RMV9dOviPosPGnxqnAvlXepwgSh",
    "children": [],
    "image": {
-    "token": "LsgKbAPA6ozBLwxatggl9UeygOe",
-    "width": 1125,
-    "height": 2436
+    "token": "NJg5b4laqoWmgMxHvNjld7tMgsf",
+    "width": 1500,
+    "height": 3248
    }
   },
   "MfSXdxvgRosCY2xY8q3l993ngOb": {
@@ -11760,7 +11881,7 @@
    "parent_id": "XCV9dvh7JoPxgGxbxOil2HT9gkh",
    "children": [
     "I0vLdW6vdoWt5wx1jAglgFwVgrg",
-    "Vo6bdyIckoR9Qdxspx5lsIc3gvb"
+    "NmROdpGtGo5q1Xx3FTmlFgw0g6f"
    ]
   },
   "I0vLdW6vdoWt5wx1jAglgFwVgrg": {
@@ -11783,14 +11904,14 @@
    ],
    "seq": "4"
   },
-  "Vo6bdyIckoR9Qdxspx5lsIc3gvb": {
+  "NmROdpGtGo5q1Xx3FTmlFgw0g6f": {
    "type": "image",
    "parent_id": "MfSXdxvgRosCY2xY8q3l993ngOb",
    "children": [],
    "image": {
-    "token": "MCq1bgNTho0iRix7IDcl51tSgWg",
-    "width": 1125,
-    "height": 2436
+    "token": "YinpbJyaroB9Myxv4uIlcyGXgbg",
+    "width": 1500,
+    "height": 3248
    }
   },
   "O0Vjd6ABqoizL3xN7W2lHrj0g0f": {
@@ -11808,7 +11929,7 @@
    "parent_id": "O0Vjd6ABqoizL3xN7W2lHrj0g0f",
    "children": [
     "Qsrdd6R6fo4MvvxNp6ElfUPCgtc",
-    "AqFYdE7FtooAurxXbtYlB09Hgef"
+    "MgWjdVShQoKhNQxZoJTlYTLugRc"
    ]
   },
   "Qsrdd6R6fo4MvvxNp6ElfUPCgtc": {
@@ -11830,14 +11951,14 @@
     }
    ]
   },
-  "AqFYdE7FtooAurxXbtYlB09Hgef": {
+  "MgWjdVShQoKhNQxZoJTlYTLugRc": {
    "type": "image",
    "parent_id": "KWQVd2uvVo92J3xaHGLlh3Qsgvb",
    "children": [],
    "image": {
-    "token": "R8XEbeZDsogHUkxEC2blP5Nsgkb",
-    "width": 1125,
-    "height": 2436
+    "token": "NJ4HbmFUjouoH7xY76clgQgcgE4",
+    "width": 1500,
+    "height": 3248
    }
   },
   "CAU5dmX5to8GhXxnziilQwkbgQb": {
@@ -11845,7 +11966,7 @@
    "parent_id": "O0Vjd6ABqoizL3xN7W2lHrj0g0f",
    "children": [
     "S4WhdijxRo5r8Tx1rvolKOPhg3b",
-    "PfXAdhXRzoiVyXxHbVAlrrT7g4d"
+    "MxCzdCKH8oCEH7x3IBQlSCcwgqd"
    ]
   },
   "S4WhdijxRo5r8Tx1rvolKOPhg3b": {
@@ -11867,14 +11988,14 @@
     }
    ]
   },
-  "PfXAdhXRzoiVyXxHbVAlrrT7g4d": {
+  "MxCzdCKH8oCEH7x3IBQlSCcwgqd": {
    "type": "image",
    "parent_id": "CAU5dmX5to8GhXxnziilQwkbgQb",
    "children": [],
    "image": {
-    "token": "SEBpbOXZMoFTQzx25ojlPwU6grd",
-    "width": 1125,
-    "height": 2436
+    "token": "WfiPbkcr8orY1GxTXLRlCqYEgUg",
+    "width": 1500,
+    "height": 3248
    }
   },
   "Kq7OdRM2cogLg2xQw3PlPlaLgWf": {
@@ -11882,7 +12003,7 @@
    "parent_id": "O0Vjd6ABqoizL3xN7W2lHrj0g0f",
    "children": [
     "EsWZd60i3oH7hzxzctql7R2mgKb",
-    "YmPTdlOkqoQIjzxJd88lGubjgnh"
+    "BtCodcO3poLjkXx7fJXlVPTZgxh"
    ]
   },
   "EsWZd60i3oH7hzxzctql7R2mgKb": {
@@ -11904,14 +12025,14 @@
     }
    ]
   },
-  "YmPTdlOkqoQIjzxJd88lGubjgnh": {
+  "BtCodcO3poLjkXx7fJXlVPTZgxh": {
    "type": "image",
    "parent_id": "Kq7OdRM2cogLg2xQw3PlPlaLgWf",
    "children": [],
    "image": {
-    "token": "NlKWbBUGYoCKHvxp73JlYsBNgmc",
-    "width": 1125,
-    "height": 2436
+    "token": "GKXdbg4eYoVHDNxzS3JlwzgAgLe",
+    "width": 1500,
+    "height": 3248
    }
   },
   "JlwNdlADboBe5Hx7CZzlOkPggnh": {
@@ -11947,7 +12068,10 @@
    "children": [],
    "runs": [
     {
-     "s": "停車期間遇到問題時，可以在「停車中」畫面回報。"
+     "s": "停車期間遇到問題時，可以在「停車中」畫面回報。\n"
+    },
+    {
+     "s": "離場後對扣款有疑問時，可以在付款明細回報。"
     }
    ]
   },
@@ -11966,7 +12090,7 @@
    "parent_id": "ZUawdEtTGo5DYKxMAuQlYVaugMc",
    "children": [
     "JLvpd6pF5oKwc7xeBhslGzaDgye",
-    "D6BfdptGloMFslxc3MClGG4ogfc"
+    "QXaUdqKoxo5TdUx7RDWlQ11mg8c"
    ]
   },
   "JLvpd6pF5oKwc7xeBhslGzaDgye": {
@@ -11989,14 +12113,14 @@
    ],
    "seq": "1"
   },
-  "D6BfdptGloMFslxc3MClGG4ogfc": {
+  "QXaUdqKoxo5TdUx7RDWlQ11mg8c": {
    "type": "image",
    "parent_id": "LoDsdSPaxotT6px9GgUl28tEgoa",
    "children": [],
    "image": {
-    "token": "QuhUbEq02o76ihxVqN8l2s6ngtb",
-    "width": 1125,
-    "height": 2436
+    "token": "X1erb60Avo9XVQxyqSDlU3gSgEb",
+    "width": 1500,
+    "height": 3248
    }
   },
   "PmSedhYAbosLXSxbD0Slzw25gmd": {
@@ -12004,7 +12128,7 @@
    "parent_id": "ZUawdEtTGo5DYKxMAuQlYVaugMc",
    "children": [
     "LBnPdWUuxo4zBRx43o9l8ZSNg8f",
-    "DRSEdsStNofTtPxOLtGlHWYugRb"
+    "PY6rdCN3iovTImxHMBhlrD32ghm"
    ]
   },
   "LBnPdWUuxo4zBRx43o9l8ZSNg8f": {
@@ -12026,14 +12150,14 @@
     }
    ]
   },
-  "DRSEdsStNofTtPxOLtGlHWYugRb": {
+  "PY6rdCN3iovTImxHMBhlrD32ghm": {
    "type": "image",
    "parent_id": "PmSedhYAbosLXSxbD0Slzw25gmd",
    "children": [],
    "image": {
-    "token": "YqxabDcVSoiFbDxiDLzlMPKGgHg",
-    "width": 1125,
-    "height": 2436
+    "token": "YJw6bAFK6o96u4xnxvBllbLmgIc",
+    "width": 1500,
+    "height": 3248
    }
   },
   "Jp5uddUTQo3GcTxZSo0lOH6kgvf": {
@@ -12041,7 +12165,7 @@
    "parent_id": "ZUawdEtTGo5DYKxMAuQlYVaugMc",
    "children": [
     "IgwydeVwlox1CcxIhjulXbSqgec",
-    "HqSodXeVhoQQClx87oylQMEcgUh"
+    "Qx6Od0Morosl2Ix3STmlSOVLgPb"
    ]
   },
   "IgwydeVwlox1CcxIhjulXbSqgec": {
@@ -12063,14 +12187,14 @@
     }
    ]
   },
-  "HqSodXeVhoQQClx87oylQMEcgUh": {
+  "Qx6Od0Morosl2Ix3STmlSOVLgPb": {
    "type": "image",
    "parent_id": "Jp5uddUTQo3GcTxZSo0lOH6kgvf",
    "children": [],
    "image": {
-    "token": "PRYNbwYuponP1CxcxihlR540gHb",
-    "width": 1125,
-    "height": 2436
+    "token": "SFShbLSzSoWGwOxzBSSlmoyTgtl",
+    "width": 1500,
+    "height": 3248
    }
   },
   "GtUKdJBmeobingxCfs2lo49mgqd": {
@@ -12078,8 +12202,8 @@
    "parent_id": "ZUawdEtTGo5DYKxMAuQlYVaugMc",
    "children": [
     "BqbWd8lido4xIMxyaIqltMQOgUd",
-    "NqqBdBxZKoafm1x0m5RlEryMgdb",
-    "VXozdU1ZCoU7Q9xKSCJlfFtUgMb"
+    "KH7hdMOGloYMSPxE9L8lj3B6gJf",
+    "RzWQdLtd3oIfhox3h27lQnDMgbb"
    ]
   },
   "BqbWd8lido4xIMxyaIqltMQOgUd": {
@@ -12094,31 +12218,31 @@
      }
     },
     {
-     "s": "\n停車地圖會顯示「已停止顯示停車資訊」，停車狀態也會移除。\n同時充電時，會顯示「已回報離場，停車計時已停止」，充電狀態仍會保留。\n"
+     "s": "\n停車地圖會顯示「已停止顯示停車資訊」，停車狀態也會移除（圖 1）。\n同時充電時，會顯示「已回報離場，停車計時已停止」，充電狀態仍會保留（圖 2）。\n"
     },
     {
      "s": "收到停車場的有效請款後，仍可能自動扣款。"
     }
    ]
   },
-  "NqqBdBxZKoafm1x0m5RlEryMgdb": {
+  "KH7hdMOGloYMSPxE9L8lj3B6gJf": {
    "type": "image",
    "parent_id": "GtUKdJBmeobingxCfs2lo49mgqd",
    "children": [],
    "image": {
-    "token": "CmKvblXkkorZnJxJXOwlIAMigEc",
-    "width": 1125,
-    "height": 2436
+    "token": "BpBRbu5weoJUShx12DjlmlKvgue",
+    "width": 1500,
+    "height": 3248
    }
   },
-  "VXozdU1ZCoU7Q9xKSCJlfFtUgMb": {
+  "RzWQdLtd3oIfhox3h27lQnDMgbb": {
    "type": "image",
    "parent_id": "GtUKdJBmeobingxCfs2lo49mgqd",
    "children": [],
    "image": {
-    "token": "Db1KbYOHkoL7iUxasTElb3o7gkv",
-    "width": 1125,
-    "height": 2436
+    "token": "PBf4bw0S1o876Ax8yntltCeDgKh",
+    "width": 1500,
+    "height": 3248
    }
   },
   "Ngl5duLjwoooszx3BhnlkrvQgLc": {
@@ -12136,7 +12260,7 @@
    "parent_id": "Ngl5duLjwoooszx3BhnlkrvQgLc",
    "children": [
     "LiFTdhmwrokJiwxTTrHlCXYOg4f",
-    "SQEid8eQ8omaT5xZJICl9Bv7gYc"
+    "NNnHdws3HoScNUxD7aolufGDgD6"
    ]
   },
   "LiFTdhmwrokJiwxTTrHlCXYOg4f": {
@@ -12158,14 +12282,14 @@
     }
    ]
   },
-  "SQEid8eQ8omaT5xZJICl9Bv7gYc": {
+  "NNnHdws3HoScNUxD7aolufGDgD6": {
    "type": "image",
    "parent_id": "LFUMdj5VXov3qGxrXoylLQjDgVb",
    "children": [],
    "image": {
-    "token": "XZHgbV6RioKNWmxgOiClcAYPg5d",
-    "width": 1125,
-    "height": 2436
+    "token": "Mee3b90DRoQH74xUTwblvOg5gXc",
+    "width": 1500,
+    "height": 3248
    }
   },
   "YrXGd6pJpoqrSsx1Ky9lKOzRgRh": {
@@ -12173,7 +12297,7 @@
    "parent_id": "Ngl5duLjwoooszx3BhnlkrvQgLc",
    "children": [
     "MoOSdbx6koOz1ix6VaalgT6egHe",
-    "JOBddzCbWoCs36xDTMwlQOalgKg"
+    "XyOpdTjGToui6sxCzt0llG0ygOe"
    ]
   },
   "MoOSdbx6koOz1ix6VaalgT6egHe": {
@@ -12195,14 +12319,14 @@
     }
    ]
   },
-  "JOBddzCbWoCs36xDTMwlQOalgKg": {
+  "XyOpdTjGToui6sxCzt0llG0ygOe": {
    "type": "image",
    "parent_id": "YrXGd6pJpoqrSsx1Ky9lKOzRgRh",
    "children": [],
    "image": {
-    "token": "Dh3QbYynfoMSOkx5IgFl35Iwghh",
-    "width": 1125,
-    "height": 2544
+    "token": "BkaGbcatMot0HDxC1WylCBVOgxg",
+    "width": 1500,
+    "height": 3392
    }
   },
   "Cueud2rgwocghExJejBl9CY7g5t": {
@@ -12210,7 +12334,7 @@
    "parent_id": "Ngl5duLjwoooszx3BhnlkrvQgLc",
    "children": [
     "TVWOdzPIloNlsLxtL0Tl3Tn5gfe",
-    "JT9gdgjfmosxr4xhTBelGte9gTh"
+    "WdF2dGWEhoodTex73M2lk3T1g0g"
    ]
   },
   "TVWOdzPIloNlsLxtL0Tl3Tn5gfe": {
@@ -12225,21 +12349,21 @@
      }
     },
     {
-     "s": "\n"
+     "s": "\n在付款明細點擊【我需要協助】，再選擇【我已在現場繳費】。\n確認重複扣款時，請將扣款資料截圖，並保留現場的發票或收據。\n臺北市公有停車場：撥打 1999 或 02-27590666，向停管處申請退款。\n"
     },
     {
-     "s": "請保留現場的發票或收據，並在付款明細點擊【聯絡客服】。"
+     "s": "其他停車場：點擊【聯絡客服】。"
     }
    ]
   },
-  "JT9gdgjfmosxr4xhTBelGte9gTh": {
+  "WdF2dGWEhoodTex73M2lk3T1g0g": {
    "type": "image",
    "parent_id": "Cueud2rgwocghExJejBl9CY7g5t",
    "children": [],
    "image": {
-    "token": "JAbkbP06GoIboaxCDialSJ71gVg",
-    "width": 1125,
-    "height": 2676
+    "token": "OG3YbesZHoAvzWxzvsRlZe7ug9f",
+    "width": 1500,
+    "height": 3248
    }
   },
   "GDpIdnrJ5oxZzUxnDjElzedvgPg": {
