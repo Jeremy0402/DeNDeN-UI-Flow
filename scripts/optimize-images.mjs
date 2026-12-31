@@ -2,7 +2,7 @@
 /* =========================================================================
    整理 site/img 的截圖（只處理還沒整理過的 png / jpg）
    1. 內容完全一樣的圖片只留一張：images.json 裡的每個 token 都指到同一個檔案
-   2. 轉成 WebP 並限制尺寸（一般截圖高度最多 1600px；超長截圖寬度最多 750px），原始 png / jpg 刪掉
+   2. 轉成 WebP 並限制尺寸（一般截圖高度最多 2436px；超長截圖寬度最多 750px），原始 png / jpg 刪掉
    3. 看起來一樣、但檔案不同的截圖（同一個畫面用不同尺寸重複上傳）也只留最清楚的一張
    4. 產生 site/thumbs 底下的 WebP 縮圖（寬 360px）
 
@@ -22,7 +22,7 @@ const manifest = JSON.parse(fs.readFileSync(MANIFEST, 'utf8'));
 const has = (cmd) => { try { execFileSync('which', [cmd], { stdio: 'ignore' }); return true; } catch { return false; } };
 const sha1 = (file) => crypto.createHash('sha1').update(fs.readFileSync(file)).digest('hex');
 
-const MAX_H = 1600;        // 一般手機截圖：網站上最高顯示約 620px，放大看時 2 倍也夠清楚
+const MAX_H = 2436;        // 一般手機截圖：點開放大時寬度最多 480px，高解析螢幕要存到約 1100px 寬才清楚（375 × 812 的 3 倍）
 const LONG_W = 750;        // 超長截圖（高寬比 > 2.8）：限制寬度，高度跟著縮
 const THUMB = 480;
 
